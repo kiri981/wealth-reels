@@ -1,0 +1,121 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Gold-Woche: Alles hängt am *Freitag*",
+  "chart": "range"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Gold hat eine Woche Erholung hinter sich.",
+   "accent": "Freitag 14:30 kann alles kippen.",
+   "icon": "clock"
+  },
+  {
+   "type": "counter",
+   "dur": 3.2,
+   "label": "Gold im November (ca.)",
+   "from": 0,
+   "to": -6,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "sub": "Spot ~3.653 $ (27.11.) · laut FinanceFeeds"
+  },
+  {
+   "type": "cards",
+   "dur": 4.6,
+   "title": "Die Termine der Woche",
+   "items": [
+    {
+     "left": "Di 16:00",
+     "right": "ISM Industrie + JOLTS"
+    },
+    {
+     "left": "Mi 14:15",
+     "right": "ADP Jobs"
+    },
+    {
+     "left": "Do 16:00",
+     "right": "ISM Dienstleister"
+    },
+    {
+     "left": "Fr 14:30",
+     "right": "US-Arbeitsmarkt (NFP)",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "dur": 4.0,
+   "title": "Darauf schaut der Markt",
+   "items": [
+    {
+     "left": "NFP",
+     "right": "erw. ~90.000 Stellen",
+     "hot": true
+    },
+    {
+     "left": "Vormonat",
+     "right": "165.000 Stellen"
+    },
+    {
+     "left": "Quote",
+     "right": "erw. 4,1 %"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "dur": 3.4,
+   "label": "Zinserhöhung 9.12. eingepreist",
+   "from": 0,
+   "to": 94.5,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": " %",
+   "color": "gold",
+   "sub": "Polymarket, 29.11. · laut Rio Times"
+  },
+  {
+   "type": "words",
+   "dur": 3.4,
+   "kicker": "SZENARIEN",
+   "text": "Starke Daten stützen den Dollar. Schwache Daten geben Gold Luft."
+  },
+  {
+   "type": "notify",
+   "dur": 3.2,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Gold: November rund -6 %",
+     "time": "jetzt"
+    },
+    {
+     "text": "Fr 14:30: US-Arbeitsmarkt",
+     "time": "1 Min.",
+     "color": "gold"
+    },
+    {
+     "text": "Live-Updates in der Gruppe",
+     "time": "2 Min."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 3.0,
+   "title": "Termine kennen, bevor sie knallen.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
