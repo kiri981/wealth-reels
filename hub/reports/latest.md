@@ -1,4 +1,6 @@
-# Hub-Forschung 2026-11-28
+# Hub-Forschung 2026-11-29
+
+> ⚠️ Hinweis: In diesem Lauf konnten keine neuen Daten aus D1 übernommen werden (Datenbankzugang nicht verfügbar). Bewertung mit dem Datenstand bis 2026-11-19.
 
 - Gold: 5m 2026-02-15 – 2026-11-19 (181 Tage), Tageskerzen ab 2006-01-03
 - Silber: 5m 2026-09-28 – 2026-11-19 (39 Tage), Tageskerzen ab 2006-01-03
@@ -41,9 +43,9 @@
 - **Gold · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.38** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=0
 
 ## Suche nach neuen Strategien
-- sess: 1500 neue Varianten getestet (insgesamt 22100), bestanden: 0
-- rbo: 450 neue Varianten getestet (insgesamt 5526), bestanden: 0
-- swing: 300 neue Varianten getestet (insgesamt 3381), bestanden: 0
+- sess: 1500 neue Varianten getestet (insgesamt 23600), bestanden: 0
+- rbo: 450 neue Varianten getestet (insgesamt 5976), bestanden: 0
+- swing: 300 neue Varianten getestet (insgesamt 3681), bestanden: 0
 - deriv: 0 neue Varianten getestet (insgesamt 1728), bestanden: 0
 - fxs: 0 neue Varianten getestet (insgesamt 60), bestanden: 0
 - Heute keine neue Strategie, die alle Prüfungen besteht.
@@ -69,9 +71,9 @@
 - Gold · Kevins VIP-Trade-Ideen (Einstieg/SL/Ziele wie gepostet, Management wie angesagt) [paper]
 - Gold · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.38 [paper]
 
-_Laufzeit 12s_
+_Laufzeit 8s_
 
-## Lernmodelle 2026-11-28
+## Lernmodelle 2026-11-29
 - Gold Long Scalp 2 Std.: Validierung Ø -0.00R · TEST 87 Trades Ø 0.0R, t 0.0 → nein
 - Gold Short Scalp 2 Std.: Validierung Ø +0.02R · TEST 257 Trades Ø 0.06R, t 1.0 → nein
 - Gold Long Intraday 8 Std.: Validierung Ø +0.26R · TEST 14 Trades Ø 0.58R, t 1.4 → nein
@@ -93,7 +95,3 @@ _Laufzeit 12s_
 - XRP: noch zu wenig 5-Min.-Daten (< 60 Tage)
 - BNB: noch zu wenig 5-Min.-Daten (< 60 Tage)
 - Dogecoin: noch zu wenig 5-Min.-Daten (< 60 Tage)
-
-## Plausibilität (Agent)
-- Keine neu aufgenommene Strategie heute – nichts auszusortieren. Lernmodell Gold Short Intraday besteht erneut (352 Test-Trades), bleibt auf Papier.
-- ⚠️ Heute keine neuen Daten übernommen: Die Cloudflare-Verbindung des Forschungs-Agenten (D1-Zugriff) muss neu angemeldet werden. Bewertung und Suche liefen auf dem Stand bis 19.11.2026 (bekannte Datenlücke der Kerzen seit dem 19.11. besteht unabhängig davon).
