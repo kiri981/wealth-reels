@@ -1,0 +1,128 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "LEARN",
+  "title": "Trade the FVG *right*",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Chasing every impulse?",
+   "accent": "Pros wait for the pullback.",
+   "icon": "clock",
+   "say": "Chasing every impulse? Pros wait for the pullback."
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "TRADING THE FVG",
+   "text": "Don't buy the impulse – buy the pullback into the gap.",
+   "say": "You trade a Fair Value Gap on the pullback, not the impulse."
+  },
+  {
+   "type": "candles",
+   "dur": 5.2,
+   "pattern": "fvg",
+   "step": "STEP 01",
+   "title": "*Mark* the gap",
+   "caption": "From the wick of candle 1 to the wick of candle 3 – that's your zone.",
+   "say": "Step one: Mark the gap from wick to wick.",
+   "tags": [
+    {
+     "i": 5,
+     "price": 106.37203911972469,
+     "text": "FAIR VALUE GAP",
+     "color": "gold"
+    },
+    {
+     "i": 12,
+     "price": 104.14511983952085,
+     "text": "PULLBACK",
+     "color": "white"
+    }
+   ],
+   "footer": "Illustrative example"
+  },
+  {
+   "type": "candles",
+   "dur": 5.4,
+   "pattern": "fvg",
+   "seed": 11,
+   "step": "STEP 02",
+   "title": "Enter on the *pullback*",
+   "caption": "Only once price returns into the gap and reacts.",
+   "say": "Step two: Enter when price pulls back and reacts.",
+   "tags": [
+    {
+     "i": 5,
+     "price": 106.761017919779,
+     "text": "FAIR VALUE GAP",
+     "color": "gold"
+    },
+    {
+     "i": 12,
+     "price": 104.53833908000581,
+     "text": "PULLBACK",
+     "color": "white"
+    }
+   ],
+   "footer": "Illustrative example"
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "STEP 03",
+   "text": "Stop behind the gap. Target: at least the last high.",
+   "say": "Step three: Stop behind the gap, target the last high."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPICAL MISTAKE",
+   "text": "Stop in the middle of the gap. A normal pullback takes you out.",
+   "say": "Typical mistake: a stop in the middle of the gap."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "say": "No time to analyze it yourself?",
+   "items": [
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green",
+     "time": "now"
+    },
+    {
+     "text": "Pullback into FVG – entry",
+     "color": "gold",
+     "time": "now"
+    },
+    {
+     "text": "Update: SL to entry",
+     "color": "gold",
+     "time": "now"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Gap first. Then pullback.",
+   "button": "Comment GOLD",
+   "say": "I show setups like this live in my free group. Comment GOLD.",
+   "sub": "Gold trade ideas live on Telegram",
+   "disclaimer": "Not financial advice. Trading involves risk of loss."
+  }
+ ],
+ "lang": "en",
+ "footer": "Not financial advice · Trading involves risk of loss"
+}

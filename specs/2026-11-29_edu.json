@@ -1,0 +1,91 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "LERN-REEL",
+  "title": "FVG richtig *handeln*",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Du jagst jedem Impuls hinterher?",
+   "accent": "Profis warten auf den Rücklauf.",
+   "icon": "clock",
+   "say": "Du jagst jedem Impuls hinterher? Profis warten auf den Rücklauf."
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "FVG HANDELN",
+   "text": "Nicht den Impuls kaufen – sondern den Rücklauf in die Lücke.",
+   "say": "Ein Fair Value Gap handelst du im Rücklauf, nicht im Impuls."
+  },
+  {
+   "type": "candles",
+   "dur": 5.2,
+   "pattern": "fvg",
+   "step": "SCHRITT 01",
+   "title": "Die Lücke *markieren*",
+   "caption": "Von Docht Kerze 1 bis Docht Kerze 3 – das ist deine Zone.",
+   "say": "Schritt eins: Markiere die Lücke von Docht zu Docht."
+  },
+  {
+   "type": "candles",
+   "dur": 5.4,
+   "pattern": "fvg",
+   "seed": 11,
+   "step": "SCHRITT 02",
+   "title": "Einstieg im *Rücklauf*",
+   "caption": "Erst wenn der Preis in die Lücke zurückkommt und reagiert.",
+   "say": "Schritt zwei: Einstieg, wenn der Preis zurückläuft und reagiert."
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "SCHRITT 03",
+   "text": "Stop hinter die Lücke. Ziel: mindestens das letzte Hoch.",
+   "say": "Schritt drei: Stop hinter die Lücke, Ziel das letzte Hoch."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "Stop mitten ins Gap. Ein normaler Rücklauf holt dich dann raus.",
+   "say": "Typischer Fehler: der Stop mitten im Gap."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "say": "Keine Zeit, selbst zu analysieren?",
+   "items": [
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Rücklauf ins FVG – Einstieg",
+     "color": "gold"
+    },
+    {
+     "text": "Update: SL auf Einstieg",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Erst Lücke. Dann Rücklauf.",
+   "button": "Kommentiere GOLD",
+   "say": "Solche Setups zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}
