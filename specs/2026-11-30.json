@@ -1,0 +1,73 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Gold: Erholung oder *Falle*?",
+  "chart": "range"
+ },
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Gold ist vom 15-Monats-Tief abgeprallt.",
+   "accent": "Diese Woche zeigt, ob es hält.",
+   "icon": "alert"
+  },
+  {
+   "type": "counter",
+   "dur": 3.2,
+   "label": "Gold-Spot heute (ca.)",
+   "from": 3500,
+   "to": 3655,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " $",
+   "color": "gold",
+   "sub": "30.11. · laut Trading Economics"
+  },
+  {
+   "type": "cards",
+   "dur": 4.6,
+   "title": "Die Termine der Woche",
+   "items": [
+    {"left": "Di 16:00", "right": "ISM Industrie + JOLTS"},
+    {"left": "Mi 14:15", "right": "ADP Jobs"},
+    {"left": "Do 16:00", "right": "ISM Dienstleister"},
+    {"left": "Fr 14:30", "right": "US-Arbeitsmarkt (NFP)", "hot": true}
+   ]
+  },
+  {
+   "type": "cards",
+   "dur": 4.0,
+   "title": "Und danach wartet die Fed",
+   "items": [
+    {"left": "NFP Fr", "right": "erw. ~90.000 Stellen"},
+    {"left": "Mi 9.12.", "right": "Fed-Zinsentscheid 20:00", "hot": true},
+    {"left": "Markt", "right": "preist Zinserhöhung ein"}
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "SZENARIEN",
+   "text": "Über 3.700 $ wird es spannend. Unter 3.600 $ rückt das Tief wieder näher."
+  },
+  {
+   "type": "notify",
+   "dur": 3.2,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {"text": "Gold: Abprall vom Tief", "time": "jetzt"},
+    {"text": "Fr 14:30: US-Arbeitsmarkt", "time": "1 Min.", "color": "gold"},
+    {"text": "Live-Updates in der Gruppe", "time": "2 Min."}
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 3.0,
+   "title": "Erst die Daten, dann die Meinung.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
