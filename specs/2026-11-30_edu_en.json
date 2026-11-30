@@ -1,0 +1,139 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "FUNDAMENTALS",
+  "title": "What the *Fed* does to gold",
+  "chart": "sweep"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "text": "The Fed cuts rates –",
+   "accent": "and gold still drops?",
+   "icon": "alert",
+   "say": "The Fed cuts rates – and gold drops?"
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "FED RATE DECISION",
+   "text": "The US central bank sets the key rate. Eight times a year, usually 2 pm New York time.",
+   "say": "The Fed sets the US key rate. Eight times a year."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "STEP 01 · The logic",
+   "items": [
+    {
+     "left": "Cut",
+     "right": "often a tailwind for gold",
+     "hot": true
+    },
+    {
+     "left": "Hike",
+     "right": "often pressure on gold"
+    },
+    {
+     "left": "Why?",
+     "right": "Gold pays no interest"
+    }
+   ],
+   "say": "Step one: Falling rates often help gold."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "STEP 02",
+   "text": "The expectation is usually priced in. What counts is the surprise – and the outlook.",
+   "say": "Step two: The surprise is what counts."
+  },
+  {
+   "type": "candles",
+   "dur": 5.4,
+   "pattern": "sweep",
+   "step": "STEP 03",
+   "title": "The press conference *often flips it*",
+   "caption": "30 minutes later, the Fed chair speaks.",
+   "say": "Step three: Gold often turns during the press conference.",
+   "footer": "Illustrative example",
+   "levels": [
+    {
+     "price": 91.6990976848987,
+     "text": "OBVIOUS LOW",
+     "color": "white"
+    }
+   ],
+   "zone": {
+    "from": 90.09909768489871,
+    "to": 91.6990976848987,
+    "text": "LIQUIDITY"
+   },
+   "tags": [
+    {
+     "i": 25,
+     "price": 89.2990976848987,
+     "text": "SWEEP",
+     "color": "gold"
+    },
+    {
+     "i": 26,
+     "price": 93.50075573958655,
+     "text": "ENTRY",
+     "color": "white"
+    },
+    {
+     "i": 26,
+     "price": 88.7990976848987,
+     "text": "SL BELOW THE WICK",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPICAL MISTAKE",
+   "text": "Chasing the first spike at the release. The real move often comes later.",
+   "say": "Mistake: chasing the first spike."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "Heads-up: Fed today 2 pm ET",
+     "color": "gold"
+    },
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: SL to entry",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Fed first. Then the plan.",
+   "button": "Comment GOLD",
+   "say": "I walk through nights like this live in my free group. Comment GOLD.",
+   "sub": "Gold trade ideas live on Telegram",
+   "disclaimer": "Not financial advice. Trading involves risk of loss."
+  }
+ ],
+ "lang": "en",
+ "footer": "Not financial advice · Trading involves risk of loss"
+}

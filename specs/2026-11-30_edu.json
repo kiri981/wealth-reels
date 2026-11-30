@@ -1,0 +1,102 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "FUNDAMENTAL",
+  "title": "Was die *Fed* mit Gold macht",
+  "chart": "sweep"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "text": "Die Fed senkt die Zinsen –",
+   "accent": "und Gold fällt trotzdem?",
+   "icon": "alert",
+   "say": "Die Fed senkt die Zinsen – und Gold fällt?"
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "FED-ZINSENTSCHEID",
+   "text": "Die US-Notenbank legt den Leitzins fest. Achtmal im Jahr, meist 20:00 Uhr deutscher Zeit.",
+   "say": "Die Fed legt den US-Leitzins fest. Achtmal im Jahr."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "SCHRITT 01 · Die Logik",
+   "items": [
+    {
+     "left": "Senkung",
+     "right": "oft Rückenwind für Gold",
+     "hot": true
+    },
+    {
+     "left": "Erhöhung",
+     "right": "oft Druck auf Gold"
+    },
+    {
+     "left": "Warum?",
+     "right": "Gold bringt keine Zinsen"
+    }
+   ],
+   "say": "Schritt eins: Sinkende Zinsen helfen Gold oft."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "SCHRITT 02",
+   "text": "Die Erwartung ist meist schon eingepreist. Es zählt die Überraschung – und der Ausblick.",
+   "say": "Schritt zwei: Es zählt die Überraschung."
+  },
+  {
+   "type": "candles",
+   "dur": 5.4,
+   "pattern": "sweep",
+   "step": "SCHRITT 03",
+   "title": "Die Pressekonferenz *dreht oft*",
+   "caption": "30 Minuten später spricht der Fed-Chef.",
+   "say": "Schritt drei: Bei der Pressekonferenz dreht Gold oft."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "Den ersten Ausschlag um 20:00 jagen. Der echte Move kommt oft erst danach.",
+   "say": "Fehler: den ersten Ausschlag jagen."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Achtung: Fed heute 20:00",
+     "color": "gold"
+    },
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: SL auf Einstieg",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Erst die Fed. Dann der Plan.",
+   "button": "Kommentiere GOLD",
+   "say": "Solche Abende zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}
