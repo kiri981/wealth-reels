@@ -1,0 +1,113 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Gold verliert den *Schwung*",
+  "chart": "down"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Gold startete gestern stark.",
+   "accent": "Am Abend war alles weg.",
+   "icon": "down"
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "Was gestern passiert ist",
+   "items": [
+    {
+     "left": "Morgens",
+     "right": "Gold über 3.650 $"
+    },
+    {
+     "left": "Rückenwind",
+     "right": "Tech-Rally an der Börse"
+    },
+    {
+     "left": "Abends",
+     "right": "Gewinne abgegeben",
+     "hot": true
+    },
+    {
+     "left": "Heute früh",
+     "right": "unter 3.600 $"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "dur": 3.2,
+   "label": "Gold-Spot Montagabend",
+   "from": 0,
+   "to": -0.74,
+   "decimals": 2,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "sub": "ca. 3.626 $ · laut Kitco, 30.11."
+  },
+  {
+   "type": "cards",
+   "dur": 4.0,
+   "title": "Der Bremsklotz heißt Fed",
+   "items": [
+    {
+     "left": "Fed 9.12.",
+     "right": "Zinserhöhung eingepreist",
+     "hot": true
+    },
+    {
+     "left": "Markt",
+     "right": "Wahrscheinlichkeit ~92 %"
+    },
+    {
+     "left": "US-Dollar",
+     "right": "bleibt fest"
+    },
+    {
+     "left": "November",
+     "right": "3. Minusmonat in Folge"
+    }
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "SZENARIEN",
+   "text": "Dreht der Dollar, bekommt Gold Luft. Bleibt er stark, bleibt der Deckel drauf."
+  },
+  {
+   "type": "notify",
+   "dur": 3.0,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Gold: Plus wieder abgegeben",
+     "time": "jetzt"
+    },
+    {
+     "text": "Mi 9.12.: Fed-Zinsentscheid",
+     "time": "1 Min.",
+     "color": "gold"
+    },
+    {
+     "text": "Live-Updates in der Gruppe",
+     "time": "2 Min."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 2.8,
+   "title": "Erst die Fed, dann die Meinung.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
