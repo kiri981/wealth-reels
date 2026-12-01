@@ -1,6 +1,4 @@
-# Hub-Forschung 2026-11-30
-
-> ⚠️ Heute keine neuen Daten aus D1 übernommen (Zugang des Forschungs-Agenten zu Cloudflare fehlte). Bewertung auf dem vorhandenen Datenstand (5m bis 2026-11-19).
+# Hub-Forschung 2026-12-01
 
 - Gold: 5m 2026-02-15 – 2026-11-19 (181 Tage), Tageskerzen ab 2006-01-03
 - Silber: 5m 2026-09-28 – 2026-11-19 (39 Tage), Tageskerzen ab 2006-01-03
@@ -34,7 +32,7 @@
 - **S&P 500 · Turnaround Tuesday: Montag ≥ 0,5 % im Minus → Kauf; raus bei Schluss > Vortageshoch (max. 4 Tage)** [paper] Backtest (MT5, 4 J.) Ø +0.14R n=25, live n=0
 - **Dow Jones · Turnaround Tuesday: Montag ≥ 0,5 % im Minus → Kauf; raus bei Schluss > Vortageshoch (max. 4 Tage)** [paper] Backtest (MT5, 4 J.) Ø +0.08R n=28, live n=0
 - **Bitcoin · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.09R n=810, live n=1 Ø -1.02R
-- **Ethereum · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.03R n=807, live n=4 Ø -0.30R
+- **Ethereum · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.03R n=807, live n=6 Ø -0.26R
 - **Gold · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.07R n=673, live n=1 Ø +1.99R
 - **Nasdaq 100 · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.07R n=704, live n=0
 - **Gold · VIP-Zonen A: Einstieg erst bei CHoCH-Bestätigung aus dem VIP-Kanal, SL/Ziele wie angesagt (je 1/3), nach Ziel 1 Einstand** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=0
@@ -43,9 +41,9 @@
 - **Gold · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.38** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=0
 
 ## Suche nach neuen Strategien
-- sess: 1500 neue Varianten getestet (insgesamt 25100), bestanden: 0
-- rbo: 450 neue Varianten getestet (insgesamt 6426), bestanden: 0
-- swing: 300 neue Varianten getestet (insgesamt 3981), bestanden: 0
+- sess: 1500 neue Varianten getestet (insgesamt 26600), bestanden: 0
+- rbo: 450 neue Varianten getestet (insgesamt 6876), bestanden: 0
+- swing: 300 neue Varianten getestet (insgesamt 4281), bestanden: 0
 - deriv: 0 neue Varianten getestet (insgesamt 1728), bestanden: 0
 - fxs: 0 neue Varianten getestet (insgesamt 60), bestanden: 0
 - Heute keine neue Strategie, die alle Prüfungen besteht.
@@ -71,9 +69,9 @@
 - Gold · Kevins VIP-Trade-Ideen (Einstieg/SL/Ziele wie gepostet, Management wie angesagt) [paper]
 - Gold · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.38 [paper]
 
-_Laufzeit 13s_
+_Laufzeit 9s_
 
-## Lernmodelle 2026-11-30
+## Lernmodelle 2026-12-01
 - Gold Long Scalp 2 Std.: Validierung Ø -0.00R · TEST 87 Trades Ø 0.0R, t 0.0 → nein
 - Gold Short Scalp 2 Std.: Validierung Ø +0.02R · TEST 257 Trades Ø 0.06R, t 1.0 → nein
 - Gold Long Intraday 8 Std.: Validierung Ø +0.26R · TEST 14 Trades Ø 0.58R, t 1.4 → nein
@@ -95,3 +93,9 @@ _Laufzeit 13s_
 - XRP: noch zu wenig 5-Min.-Daten (< 60 Tage)
 - BNB: noch zu wenig 5-Min.-Daten (< 60 Tage)
 - Dogecoin: noch zu wenig 5-Min.-Daten (< 60 Tage)
+
+## Hinweise zum Lauf
+- Datenstand: Seit 19.11.2026 18:35 UTC liefert MetaApi keine neuen Kerzen (Gold, Silber, Bitcoin, Devisen; der Worker meldet 504-Fehler). Die Bewertungen beruhen daher auf dem Stand vom 19.11.
+- Neu übernommen: COT-Bericht vom 24.11., US-Realzins/10J-Rendite bis 30.11. und Papier-Trades bis 30.11.
+- Die neuen 5-Min.-Kerzen für ETH, SOL, XRP, BNB und DOGE (26.11.–01.12.) wurden in diesem Lauf nicht übernommen. Sie liegen weiter in D1, und die Symbole hätten auch damit noch weniger als 30 Tage Daten. Der nächste Lauf holt sie nach.
+- Keine neue Strategie aufgenommen, darum war keine Plausibilitätsprüfung nötig.
