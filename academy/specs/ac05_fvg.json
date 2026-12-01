@@ -1,0 +1,1023 @@
+{
+ "id": "ac05",
+ "title": "Fair Value Gaps bei *Gold*",
+ "yt_title": "Fair Value Gaps bei Gold – entstehen, füllen, Premium & Discount (XAUUSD einfach erklärt)",
+ "thumb": [
+  "FAIR VALUE GAPS",
+  "Entstehen · Füllen · Discount"
+ ],
+ "thumb_clip": "fvg-premium",
+ "tags": [
+  "Gold Trading",
+  "XAUUSD",
+  "Fair Value Gap",
+  "FVG",
+  "Smart Money",
+  "Trading lernen",
+  "Premium Discount",
+  "Price Action",
+  "Imbalance",
+  "Marktstruktur"
+ ],
+ "chapters": [
+  {
+   "kind": "intro",
+   "title": "Fair Value Gaps bei Gold",
+   "segs": [
+    {
+     "say": "Gold rast nach oben, du hast den Einstieg verpasst – und Stunden später kommt der Preis genau dorthin zurück, wo die Bewegung begonnen hat. Das ist oft kein Zufall. Der Grund heißt Fair Value Gap."
+    },
+    {
+     "say": "In diesem Video lernst du, wie eine Fair Value Gap entsteht, wie du sie erkennst, wie sie gefüllt wird – und warum Premium und Discount entscheiden, ob sie interessant ist.",
+     "agenda": [
+      "So entsteht eine FVG",
+      "FVGs richtig erkennen",
+      "Wie FVGs gefüllt werden",
+      "Premium & Discount"
+     ]
+    },
+    {
+     "say": "Wichtig vorab: Das ist Bildungsinhalt, keine Anlageberatung. Trading birgt Verlustrisiken. Übe neue Strategien zuerst auf einem Demokonto.",
+     "disclaimer": true
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "So entsteht eine *FVG*",
+   "clip": "fvg",
+   "hook": "Was ist eine Fair Value Gap? Einfach erklärt",
+   "segs": [
+    {
+     "say": "Eine Fair Value Gap, kurz FVG, ist eine Lücke im Chart, die durch eine sehr schnelle Bewegung entsteht. Auf dem Weg wurde kaum gehandelt.",
+     "step": -1
+    },
+    {
+     "say": "Schauen wir uns das an. Gold läuft hier zunächst ruhig seitwärts bis leicht nach oben.",
+     "step": 0
+    },
+    {
+     "say": "Dann kommt eine einzige große grüne Kerze. Käufer drücken den Preis in kurzer Zeit weit nach oben.",
+     "step": 1,
+     "point": "Eine *große* Impulskerze"
+    },
+    {
+     "say": "Jetzt betrachten wir drei Kerzen: die Kerze vor dem Impuls, den Impuls selbst und die Kerze danach. Zwischen dem Hoch der ersten und dem Tief der dritten Kerze bleibt ein Bereich, den keine Kerze überdeckt. Das ist die Fair Value Gap.",
+     "step": 2,
+     "point": "Lücke zwischen *Hoch K1* und *Tief K3*"
+    },
+    {
+     "say": "In dieser Zone ist der Markt aus dem Gleichgewicht. Deshalb kommt der Preis häufig zurück, um die Lücke zumindest teilweise zu füllen.",
+     "step": 3,
+     "point": "Preis kehrt oft *zurück*"
+    },
+    {
+     "say": "Und von dort setzt sich die Bewegung nicht selten fort. Eine Garantie ist das nie – die FVG ist eine Zone, kein fester Preis.",
+     "step": 4,
+     "point": "Zone, *kein* fester Preis"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "FVGs richtig *erkennen*",
+   "clip": "fvg-baerisch",
+   "hook": "Die 3-Kerzen-Regel für Fair Value Gaps",
+   "clip_data": {
+    "c": [
+     [
+      50,
+      51.2,
+      49.6,
+      51
+     ],
+     [
+      51,
+      52.6,
+      50.7,
+      52.3
+     ],
+     [
+      52.3,
+      53.4,
+      51.9,
+      53
+     ],
+     [
+      53,
+      54.2,
+      52.6,
+      53.8
+     ],
+     [
+      53.8,
+      54,
+      46.2,
+      46.6
+     ],
+     [
+      46.6,
+      47.4,
+      44.8,
+      45.3
+     ],
+     [
+      45.3,
+      45.8,
+      43.6,
+      44.1
+     ],
+     [
+      44.1,
+      46.9,
+      43.9,
+      46.6
+     ],
+     [
+      46.6,
+      49.5,
+      46.3,
+      49.2
+     ],
+     [
+      49.2,
+      51.3,
+      48.8,
+      50.4
+     ],
+     [
+      50.4,
+      50.7,
+      47.4,
+      47.8
+     ],
+     [
+      47.8,
+      48.1,
+      44.9,
+      45.3
+     ],
+     [
+      45.3,
+      45.6,
+      42.4,
+      42.8
+     ],
+     [
+      42.8,
+      43.4,
+      40.6,
+      41.2
+     ]
+    ],
+    "steps": [
+     {
+      "to": 4,
+      "add": {}
+     },
+     {
+      "to": 6,
+      "add": {
+       "a": [
+        [
+         4,
+         44.6,
+         "Abverkauf"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 6,
+      "add": {
+       "z": [
+        [
+         3,
+         14,
+         47.4,
+         52.6,
+         "Bärische FVG",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         9,
+         53.6,
+         "Rücklauf"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         39.4,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Fair Value Gaps gibt es in beide Richtungen. Hier ein bärisches Beispiel – und die Regeln, mit denen du eine echte Lücke erkennst.",
+     "step": -1
+    },
+    {
+     "say": "Gold steigt zunächst langsam an.",
+     "step": 0
+    },
+    {
+     "say": "Dann folgt ein kräftiger Abverkauf. Eine große rote Kerze, ohne nennenswerte Gegenbewegung.",
+     "step": 1,
+     "point": "Starker *Abverkauf*"
+    },
+    {
+     "say": "Die Regel ist dieselbe, nur gespiegelt: Zwischen dem Tief der ersten und dem Hoch der dritten Kerze liegt die bärische Fair Value Gap. Wichtig: Die Dochte von Kerze eins und drei dürfen sich nicht überlappen.",
+     "step": 2,
+     "point": "Dochte K1 und K3 *überlappen nicht*"
+    },
+    {
+     "say": "Achte außerdem auf die Größe. Eine winzige Lücke ist wenig aussagekräftig. Interessant wird es, wenn der Impuls deutlich größer ist als die Kerzen davor. Hier läuft der Preis zurück in die Zone.",
+     "step": 3,
+     "point": "Impuls deutlich *größer* als davor"
+    },
+    {
+     "say": "Und genau dort treffen Verkäufer wieder auf den Markt. Bei einer bärischen FVG sucht man also eher Verkaufsideen, bei einer bullischen eher Kaufideen.",
+     "step": 4,
+     "point": "Bärisch = *Verkaufsidee*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Wie FVGs *gefüllt* werden",
+   "clip": "fvg-fuellung",
+   "hook": "Warum der Preis zur Mitte der FVG läuft",
+   "clip_data": {
+    "c": [
+     [
+      40,
+      40.8,
+      39.4,
+      40.5
+     ],
+     [
+      40.5,
+      41.3,
+      39.9,
+      41
+     ],
+     [
+      41,
+      41.6,
+      40.3,
+      40.7
+     ],
+     [
+      40.7,
+      42.2,
+      40.4,
+      42
+     ],
+     [
+      42,
+      49.6,
+      41.8,
+      49.2
+     ],
+     [
+      49.2,
+      51,
+      48.4,
+      50.6
+     ],
+     [
+      50.6,
+      52.4,
+      50.2,
+      52
+     ],
+     [
+      52,
+      52.3,
+      49.8,
+      50.1
+     ],
+     [
+      50.1,
+      50.4,
+      47.6,
+      48
+     ],
+     [
+      48,
+      48.3,
+      45.1,
+      46.2
+     ],
+     [
+      46.2,
+      49.3,
+      45.9,
+      49
+     ],
+     [
+      49,
+      52,
+      48.8,
+      51.7
+     ],
+     [
+      51.7,
+      54.6,
+      51.4,
+      54.3
+     ],
+     [
+      54.3,
+      56.4,
+      53.9,
+      56
+     ]
+    ],
+    "steps": [
+     {
+      "to": 6,
+      "add": {
+       "z": [
+        [
+         3,
+         14,
+         42.2,
+         48.4,
+         "FVG",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 6,
+      "add": {
+       "tl": [
+        [
+         3,
+         45.3,
+         12,
+         45.3,
+         "",
+         "white"
+        ]
+       ],
+       "a": [
+        [
+         1,
+         45.3,
+         "CE 50 %"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         8,
+         52.8,
+         "Teilfüllung"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         9,
+         44.1,
+         "Docht bis 50 %"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         57.6,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Eine Lücke ist das eine. Die entscheidende Frage ist: Wie tief läuft der Preis in die Fair Value Gap hinein? Dafür gibt es drei Varianten.",
+     "step": -1
+    },
+    {
+     "say": "Hier ist eine bullische FVG nach einem starken Impuls nach oben.",
+     "step": 0
+    },
+    {
+     "say": "Viele Trader markieren die Mitte dieser Zone. Diese Fünfzig-Prozent-Linie heißt Consequent Encroachment, kurz CE – oft der fairste Preis in der Lücke.",
+     "step": 1,
+     "point": "Die Mitte = *CE (50 %)*"
+    },
+    {
+     "say": "Variante eins ist die Teilfüllung: Der Preis taucht nur in den oberen Teil der Lücke ein. Starke Trends machen das häufig.",
+     "step": 2,
+     "point": "Teilfüllung: nur die *Oberkante*"
+    },
+    {
+     "say": "Variante zwei: Der Preis läuft bis zur Mitte – so wie hier mit dem Docht. Testet eine Kerze die Zone nur mit dem Docht und schließt darüber, verteidigen Käufer die Lücke.",
+     "step": 3,
+     "point": "Docht bis *50 %*, Schluss darüber"
+    },
+    {
+     "say": "Und dann geht es weiter nach oben. Variante drei ist die komplette Füllung. Schließt eine Kerze aber klar unter der Unterkante, ist die FVG ungültig – für Kaufideen ist die Zone dann erledigt.",
+     "step": 4,
+     "point": "Schluss *unter* der Zone = ungültig"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Premium & *Discount*",
+   "clip": "fvg-premium",
+   "hook": "Nicht jede FVG ist gut: Premium vs. Discount",
+   "clip_data": {
+    "c": [
+     [
+      46,
+      46.4,
+      43.6,
+      44
+     ],
+     [
+      44,
+      44.3,
+      41.2,
+      41.6
+     ],
+     [
+      41.6,
+      42,
+      40,
+      41.2
+     ],
+     [
+      41.2,
+      44.4,
+      41,
+      44.1
+     ],
+     [
+      44.1,
+      50.8,
+      43.9,
+      50.4
+     ],
+     [
+      50.4,
+      52.6,
+      47.6,
+      52.2
+     ],
+     [
+      52.2,
+      55.8,
+      51.8,
+      55.4
+     ],
+     [
+      55.4,
+      58.2,
+      55,
+      57.8
+     ],
+     [
+      57.8,
+      60,
+      57.1,
+      58.4
+     ],
+     [
+      58.4,
+      58.7,
+      55.2,
+      55.6
+     ],
+     [
+      55.6,
+      55.9,
+      52.1,
+      52.5
+     ],
+     [
+      52.5,
+      52.8,
+      49.4,
+      49.8
+     ],
+     [
+      49.8,
+      50.1,
+      46.3,
+      47
+     ],
+     [
+      47,
+      50.6,
+      46.6,
+      50.3
+     ],
+     [
+      50.3,
+      54.6,
+      50,
+      54.2
+     ],
+     [
+      54.2,
+      58.5,
+      54,
+      58.1
+     ],
+     [
+      58.1,
+      61.4,
+      57.8,
+      61
+     ]
+    ],
+    "steps": [
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         2,
+         38.8,
+         "L_LOW"
+        ],
+        [
+         8,
+         61.2,
+         "L_HIGH"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "l": [
+        [
+         50,
+         "50 %",
+         "white"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "z": [
+        [
+         9,
+         13,
+         50.4,
+         60,
+         "Premium",
+         "red"
+        ],
+        [
+         9,
+         13,
+         38,
+         49.6,
+         "Discount",
+         "green"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "z": [
+        [
+         3,
+         9,
+         44.4,
+         47.6,
+         "FVG",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {}
+     },
+     {
+      "to": 17,
+      "add": {
+       "a": [
+        [
+         16,
+         62.6,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Jetzt kommt der Teil, den viele überspringen. Nicht jede Fair Value Gap ist gleich gut – entscheidend ist, wo sie in der Bewegung liegt.",
+     "step": -1
+    },
+    {
+     "say": "Nimm dafür die letzte klare Bewegung: vom Tief bis zum Hoch.",
+     "step": 0,
+     "point": "Bewegung von *Tief* bis *Hoch*"
+    },
+    {
+     "say": "Teile diese Strecke in der Mitte. Das ist das Gleichgewicht, die Fünfzig-Prozent-Marke.",
+     "step": 1,
+     "point": "Mitte = *Gleichgewicht*"
+    },
+    {
+     "say": "Alles darüber ist Premium – dort ist Gold relativ teuer. Alles darunter ist Discount – dort ist Gold relativ günstig. Im Aufwärtstrend kauft man lieber im Discount, im Abwärtstrend verkauft man lieber im Premium.",
+     "step": 2,
+     "point": "Kaufen im *Discount*, verkaufen im *Premium*"
+    },
+    {
+     "say": "Unsere FVG liegt unterhalb der Mitte, also im Discount. Das macht sie für Kaufideen deutlich interessanter als eine Lücke weit oben im Premium.",
+     "step": 3,
+     "point": "FVG im *Discount* = stärker"
+    },
+    {
+     "say": "Der Preis korrigiert, läuft durch das Gleichgewicht und erreicht die Fair Value Gap.",
+     "step": 4
+    },
+    {
+     "say": "Dort reagiert der Markt und steigt über das vorherige Hoch. Lücke plus Discount ist einer der wichtigsten Filter im Smart-Money-Trading.",
+     "step": 5,
+     "point": "FVG + Discount = *Filter*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Das FVG-Setup in der *Praxis*",
+   "clip": "fvg-setup",
+   "hook": "So handelst du eine Fair Value Gap bei Gold",
+   "clip_data": {
+    "c": [
+     [
+      58,
+      58.3,
+      55.4,
+      55.8
+     ],
+     [
+      55.8,
+      56.2,
+      52.6,
+      53
+     ],
+     [
+      53,
+      55,
+      52.7,
+      54.7
+     ],
+     [
+      54.7,
+      54.9,
+      51.2,
+      51.6
+     ],
+     [
+      51.6,
+      52.4,
+      50.1,
+      50.3
+     ],
+     [
+      50.3,
+      51.8,
+      50,
+      51.5
+     ],
+     [
+      51.5,
+      51.9,
+      48.6,
+      49.4
+     ],
+     [
+      49.4,
+      50.6,
+      49.1,
+      50.4
+     ],
+     [
+      50.4,
+      56.2,
+      50.2,
+      55.8
+     ],
+     [
+      55.8,
+      57.2,
+      53.4,
+      56.9
+     ],
+     [
+      56.9,
+      57.4,
+      55.2,
+      55.6
+     ],
+     [
+      55.6,
+      55.9,
+      53,
+      53.3
+     ],
+     [
+      53.3,
+      53.6,
+      51.9,
+      52.4
+     ],
+     [
+      52.4,
+      55.6,
+      52.2,
+      55.3
+     ],
+     [
+      55.3,
+      58.4,
+      55,
+      58.1
+     ],
+     [
+      58.1,
+      60.6,
+      57.8,
+      60.3
+     ]
+    ],
+    "steps": [
+     {
+      "to": 6,
+      "add": {
+       "l": [
+        [
+         50,
+         "",
+         "gold"
+        ]
+       ],
+       "a": [
+        [
+         4,
+         50.1,
+         "Gleiche Tiefs"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 7,
+      "add": {
+       "a": [
+        [
+         6,
+         47.4,
+         "Sweep"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "l": [
+        [
+         55,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         2,
+         55,
+         "CHoCH"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "z": [
+        [
+         7,
+         16,
+         50.6,
+         53.4,
+         "FVG",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {
+       "a": [
+        [
+         12,
+         50.9,
+         "Entry"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {
+       "l": [
+        [
+         48.2,
+         "Stop",
+         "red"
+        ],
+        [
+         58.3,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         0,
+         58.3,
+         "Ziel"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 16,
+      "add": {
+       "a": [
+        [
+         15,
+         61.6,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Zum Schluss setzen wir alles zusammen – so kann eine komplette Trade-Idee mit einer Fair Value Gap aussehen.",
+     "step": -1
+    },
+    {
+     "say": "Der Markt fällt und bildet zwei fast gleiche Tiefs. Darunter liegen viele Stops.",
+     "step": 0,
+     "point": "Gleiche Tiefs = *Liquidität*"
+    },
+    {
+     "say": "Eine Kerze sticht unter diese Tiefs und holt die Stops ab – ein Liquidity Sweep.",
+     "step": 1,
+     "point": "Erst der *Sweep*"
+    },
+    {
+     "say": "Danach kommt ein starker Impuls nach oben, der das letzte tiefere Hoch bricht. Das ist ein Change of Character, kurz CHoCH.",
+     "step": 2,
+     "point": "Dann der *CHoCH*"
+    },
+    {
+     "say": "Dieser Impuls hinterlässt eine Fair Value Gap – und die liegt im Discount der neuen Bewegung.",
+     "step": 3,
+     "point": "FVG im *Discount*"
+    },
+    {
+     "say": "Der Preis kommt zurück. Eine Möglichkeit ist eine Limit-Order an der Mitte der Lücke.",
+     "step": 4,
+     "point": "Entry an der *Mitte* der FVG"
+    },
+    {
+     "say": "Der Stop gehört unter das Sweep-Tief, das Ziel an das vorherige Hoch. Riskiere pro Trade nur ein bis zwei Prozent deines Kontos.",
+     "step": 5,
+     "point": "Stop unter dem *Sweep*, max. *1–2 %*"
+    },
+    {
+     "say": "In diesem Beispiel läuft der Preis Richtung Ziel. Das klappt nicht immer – deshalb gehört der Stop fest zu jeder Trade-Idee.",
+     "step": 6
+    }
+   ]
+  },
+  {
+   "kind": "remember",
+   "title": "Merke *dir*",
+   "cards": [
+    [
+     "Gültig",
+     "Reaktion in der *Lücke*"
+    ],
+    [
+     "Ungültig",
+     "Schluss *jenseits* der Zone"
+    ]
+   ],
+   "segs": [
+    {
+     "say": "Merke dir also:",
+     "card": -1
+    },
+    {
+     "say": "Eine Fair Value Gap ist gültig, solange der Preis in der Lücke reagiert.",
+     "card": 0
+    },
+    {
+     "say": "Schließt eine Kerze klar auf der anderen Seite der Zone, ist sie ungültig – und die Idee ist vom Tisch.",
+     "card": 1
+    }
+   ]
+  },
+  {
+   "kind": "summary",
+   "title": "Die *Zusammenfassung*",
+   "hook": "Fair Value Gaps in 5 Regeln",
+   "segs": [
+    {
+     "say": "Fassen wir zusammen.",
+     "bullet": null
+    },
+    {
+     "say": "Eine Fair Value Gap ist die Lücke zwischen Kerze eins und Kerze drei rund um einen starken Impuls.",
+     "bullet": "Lücke zwischen K1 und K3"
+    },
+    {
+     "say": "Sie zählt nur, wenn sich die Dochte nicht überlappen und der Impuls klar größer ist als davor.",
+     "bullet": "Kein Überlapp · klarer Impuls"
+    },
+    {
+     "say": "Der Preis kehrt oft zurück – teilweise, bis zur Mitte oder komplett.",
+     "bullet": "Teilfüllung · CE 50 % · komplett"
+    },
+    {
+     "say": "Die besten Lücken liegen im Discount für Kaufideen oder im Premium für Verkaufsideen.",
+     "bullet": "Kaufen im Discount, verkaufen im Premium"
+    },
+    {
+     "say": "Und jede Trade-Idee braucht einen Stop und ein festes Risiko von höchstens ein bis zwei Prozent.",
+     "bullet": "Immer Stop · max. 1–2 %"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "Wealth Club",
+   "segs": [
+    {
+     "say": "Wenn du sehen willst, wie wir Fair Value Gaps jeden Tag am Goldchart einzeichnen: Komm in unsere kostenlose Gold-Gruppe auf Telegram – der Link ist in der Beschreibung. Dort warten auch unser Bootcamp mit fünfundfünfzig Lektionen und tägliche Trade-Ideen. Bis zum nächsten Video!"
+    }
+   ]
+  }
+ ]
+}

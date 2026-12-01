@@ -1,0 +1,1024 @@
+{
+ "id": "ac05_en",
+ "title": "Fair Value Gaps on *Gold*",
+ "yt_title": "Fair Value Gaps on Gold – How They Form, Get Filled & Premium vs. Discount (XAUUSD Explained)",
+ "thumb": [
+  "FAIR VALUE GAPS",
+  "Form · Fill · Discount"
+ ],
+ "thumb_clip": "fvg-premium",
+ "tags": [
+  "Gold Trading",
+  "XAUUSD",
+  "Fair Value Gap",
+  "FVG",
+  "Smart Money",
+  "Learn Trading",
+  "Premium Discount",
+  "Price Action",
+  "Imbalance",
+  "Market Structure"
+ ],
+ "chapters": [
+  {
+   "kind": "intro",
+   "title": "Fair Value Gaps on Gold",
+   "segs": [
+    {
+     "say": "Gold shoots higher, you've missed the entry – and a few hours later, price comes right back to where the move started. That's often no coincidence. The reason is called a fair value gap."
+    },
+    {
+     "say": "In this video you'll learn how a fair value gap forms, how to spot one, how it gets filled – and why premium and discount decide whether it's worth your attention.",
+     "agenda": [
+      "How an FVG forms",
+      "Spotting FVGs correctly",
+      "How FVGs get filled",
+      "Premium & discount"
+     ]
+    },
+    {
+     "say": "Important up front: this is educational content, not investment advice. Trading involves risk of loss. Practise new strategies on a demo account first.",
+     "disclaimer": true
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "How an *FVG* forms",
+   "clip": "fvg",
+   "hook": "What is a fair value gap? Explained simply",
+   "segs": [
+    {
+     "say": "A fair value gap, or FVG for short, is a gap on the chart created by a very fast move. Hardly any trading happened along the way.",
+     "step": -1
+    },
+    {
+     "say": "Let's take a look. At first, gold drifts calmly sideways to slightly higher.",
+     "step": 0
+    },
+    {
+     "say": "Then a single big green candle appears. Buyers push price a long way up in a very short time.",
+     "step": 1,
+     "point": "One *big* impulse candle"
+    },
+    {
+     "say": "Now we look at three candles: the candle before the impulse, the impulse itself and the candle after it. Between the high of the first and the low of the third candle, there's an area no candle covers. That's the fair value gap.",
+     "step": 2,
+     "point": "Gap between *high C1* and *low C3*"
+    },
+    {
+     "say": "In this zone the market is out of balance. That's why price often comes back to fill the gap, at least partially.",
+     "step": 3,
+     "point": "Price often *returns*"
+    },
+    {
+     "say": "And from there, the move quite often continues. But it's never guaranteed – an FVG is a zone, not an exact price.",
+     "step": 4,
+     "point": "A zone, *not* an exact price"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Spotting FVGs *correctly*",
+   "clip": "fvg-baerisch",
+   "hook": "The 3-candle rule for fair value gaps",
+   "clip_data": {
+    "c": [
+     [
+      50,
+      51.2,
+      49.6,
+      51
+     ],
+     [
+      51,
+      52.6,
+      50.7,
+      52.3
+     ],
+     [
+      52.3,
+      53.4,
+      51.9,
+      53
+     ],
+     [
+      53,
+      54.2,
+      52.6,
+      53.8
+     ],
+     [
+      53.8,
+      54,
+      46.2,
+      46.6
+     ],
+     [
+      46.6,
+      47.4,
+      44.8,
+      45.3
+     ],
+     [
+      45.3,
+      45.8,
+      43.6,
+      44.1
+     ],
+     [
+      44.1,
+      46.9,
+      43.9,
+      46.6
+     ],
+     [
+      46.6,
+      49.5,
+      46.3,
+      49.2
+     ],
+     [
+      49.2,
+      51.3,
+      48.8,
+      50.4
+     ],
+     [
+      50.4,
+      50.7,
+      47.4,
+      47.8
+     ],
+     [
+      47.8,
+      48.1,
+      44.9,
+      45.3
+     ],
+     [
+      45.3,
+      45.6,
+      42.4,
+      42.8
+     ],
+     [
+      42.8,
+      43.4,
+      40.6,
+      41.2
+     ]
+    ],
+    "steps": [
+     {
+      "to": 4,
+      "add": {}
+     },
+     {
+      "to": 6,
+      "add": {
+       "a": [
+        [
+         4,
+         44.6,
+         "Sell-off"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 6,
+      "add": {
+       "z": [
+        [
+         3,
+         14,
+         47.4,
+         52.6,
+         "Bearish FVG",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         9,
+         53.6,
+         "Pullback"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         39.4,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Fair value gaps work in both directions. Here's a bearish example – and the rules that help you recognise a real gap.",
+     "step": -1
+    },
+    {
+     "say": "Gold rises slowly at first.",
+     "step": 0
+    },
+    {
+     "say": "Then comes a strong sell-off. One big red candle, with no meaningful counter-move.",
+     "step": 1,
+     "point": "Strong *sell-off*"
+    },
+    {
+     "say": "The rule is the same, just mirrored: between the low of the first and the high of the third candle lies the bearish fair value gap. Important: the wicks of candle one and three must not overlap.",
+     "step": 2,
+     "point": "Wicks C1 and C3 *don't overlap*"
+    },
+    {
+     "say": "Also pay attention to size. A tiny gap doesn't tell you much. It gets interesting when the impulse is clearly bigger than the candles before it. Here, price pulls back into the zone.",
+     "step": 3,
+     "point": "Impulse clearly *bigger* than before"
+    },
+    {
+     "say": "And right there, sellers step back into the market. So with a bearish FVG you'd rather look for sell ideas, with a bullish one for buy ideas.",
+     "step": 4,
+     "point": "Bearish = *sell idea*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "How FVGs get *filled*",
+   "clip": "fvg-fuellung",
+   "hook": "Why price runs to the middle of the FVG",
+   "clip_data": {
+    "c": [
+     [
+      40,
+      40.8,
+      39.4,
+      40.5
+     ],
+     [
+      40.5,
+      41.3,
+      39.9,
+      41
+     ],
+     [
+      41,
+      41.6,
+      40.3,
+      40.7
+     ],
+     [
+      40.7,
+      42.2,
+      40.4,
+      42
+     ],
+     [
+      42,
+      49.6,
+      41.8,
+      49.2
+     ],
+     [
+      49.2,
+      51,
+      48.4,
+      50.6
+     ],
+     [
+      50.6,
+      52.4,
+      50.2,
+      52
+     ],
+     [
+      52,
+      52.3,
+      49.8,
+      50.1
+     ],
+     [
+      50.1,
+      50.4,
+      47.6,
+      48
+     ],
+     [
+      48,
+      48.3,
+      45.1,
+      46.2
+     ],
+     [
+      46.2,
+      49.3,
+      45.9,
+      49
+     ],
+     [
+      49,
+      52,
+      48.8,
+      51.7
+     ],
+     [
+      51.7,
+      54.6,
+      51.4,
+      54.3
+     ],
+     [
+      54.3,
+      56.4,
+      53.9,
+      56
+     ]
+    ],
+    "steps": [
+     {
+      "to": 6,
+      "add": {
+       "z": [
+        [
+         3,
+         14,
+         42.2,
+         48.4,
+         "FVG",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 6,
+      "add": {
+       "tl": [
+        [
+         3,
+         45.3,
+         12,
+         45.3,
+         "",
+         "white"
+        ]
+       ],
+       "a": [
+        [
+         1,
+         45.3,
+         "CE 50 %"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         8,
+         52.8,
+         "Partial fill"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         9,
+         44.1,
+         "Wick to 50 %"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         57.6,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "A gap is one thing. The key question is: how deep does price run into the fair value gap? There are three variants.",
+     "step": -1
+    },
+    {
+     "say": "Here's a bullish FVG after a strong impulse higher.",
+     "step": 0
+    },
+    {
+     "say": "Many traders mark the middle of this zone. This fifty percent line is called consequent encroachment, or CE – often the fairest price inside the gap.",
+     "step": 1,
+     "point": "The middle = *CE (50 %)*"
+    },
+    {
+     "say": "Variant one is the partial fill: price only dips into the upper part of the gap. Strong trends do this a lot.",
+     "step": 2,
+     "point": "Partial fill: only the *top edge*"
+    },
+    {
+     "say": "Variant two: price runs to the middle – just like here with the wick. When a candle only tests the zone with its wick and closes above, buyers are defending the gap.",
+     "step": 3,
+     "point": "Wick to *50 %*, close above"
+    },
+    {
+     "say": "And then price moves higher. Variant three is the complete fill. But if a candle closes clearly below the bottom edge, the FVG is invalid – and the zone is done for buy ideas.",
+     "step": 4,
+     "point": "Close *below* the zone = invalid"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Premium & *discount*",
+   "clip": "fvg-premium",
+   "hook": "Not every FVG is good: premium vs. discount",
+   "clip_data": {
+    "c": [
+     [
+      46,
+      46.4,
+      43.6,
+      44
+     ],
+     [
+      44,
+      44.3,
+      41.2,
+      41.6
+     ],
+     [
+      41.6,
+      42,
+      40,
+      41.2
+     ],
+     [
+      41.2,
+      44.4,
+      41,
+      44.1
+     ],
+     [
+      44.1,
+      50.8,
+      43.9,
+      50.4
+     ],
+     [
+      50.4,
+      52.6,
+      47.6,
+      52.2
+     ],
+     [
+      52.2,
+      55.8,
+      51.8,
+      55.4
+     ],
+     [
+      55.4,
+      58.2,
+      55,
+      57.8
+     ],
+     [
+      57.8,
+      60,
+      57.1,
+      58.4
+     ],
+     [
+      58.4,
+      58.7,
+      55.2,
+      55.6
+     ],
+     [
+      55.6,
+      55.9,
+      52.1,
+      52.5
+     ],
+     [
+      52.5,
+      52.8,
+      49.4,
+      49.8
+     ],
+     [
+      49.8,
+      50.1,
+      46.3,
+      47
+     ],
+     [
+      47,
+      50.6,
+      46.6,
+      50.3
+     ],
+     [
+      50.3,
+      54.6,
+      50,
+      54.2
+     ],
+     [
+      54.2,
+      58.5,
+      54,
+      58.1
+     ],
+     [
+      58.1,
+      61.4,
+      57.8,
+      61
+     ]
+    ],
+    "steps": [
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         2,
+         38.8,
+         "L_LOW"
+        ],
+        [
+         8,
+         61.2,
+         "L_HIGH"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "l": [
+        [
+         50,
+         "50 %",
+         "white"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "z": [
+        [
+         9,
+         13,
+         50.4,
+         60,
+         "Premium",
+         "red"
+        ],
+        [
+         9,
+         13,
+         38,
+         49.6,
+         "Discount",
+         "green"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "z": [
+        [
+         3,
+         9,
+         44.4,
+         47.6,
+         "FVG",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {}
+     },
+     {
+      "to": 17,
+      "add": {
+       "a": [
+        [
+         16,
+         62.6,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Now comes the part many people skip. Not every fair value gap is equally good – what matters is where it sits within the move.",
+     "step": -1
+    },
+    {
+     "say": "Take the last clear move: from the low to the high.",
+     "step": 0,
+     "point": "Move from *low* to *high*"
+    },
+    {
+     "say": "Split that distance in half. That's the equilibrium, the fifty percent level.",
+     "step": 1,
+     "point": "Middle = *equilibrium*"
+    },
+    {
+     "say": "Everything above is premium – gold is relatively expensive there. Everything below is discount – gold is relatively cheap there. In an uptrend you'd rather buy in discount, in a downtrend you'd rather sell in premium.",
+     "step": 2,
+     "point": "Buy in *discount*, sell in *premium*"
+    },
+    {
+     "say": "Our FVG sits below the middle, so it's in discount. That makes it much more interesting for buy ideas than a gap high up in premium.",
+     "step": 3,
+     "point": "FVG in *discount* = stronger"
+    },
+    {
+     "say": "Price corrects, runs through equilibrium and reaches the fair value gap.",
+     "step": 4
+    },
+    {
+     "say": "There the market reacts and climbs above the previous high. Gap plus discount is one of the most important filters in smart money trading.",
+     "step": 5,
+     "point": "FVG + discount = *filter*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "The FVG setup in *practice*",
+   "clip": "fvg-setup",
+   "hook": "How to trade a fair value gap on gold",
+   "clip_data": {
+    "c": [
+     [
+      58,
+      58.3,
+      55.4,
+      55.8
+     ],
+     [
+      55.8,
+      56.2,
+      52.6,
+      53
+     ],
+     [
+      53,
+      55,
+      52.7,
+      54.7
+     ],
+     [
+      54.7,
+      54.9,
+      51.2,
+      51.6
+     ],
+     [
+      51.6,
+      52.4,
+      50.1,
+      50.3
+     ],
+     [
+      50.3,
+      51.8,
+      50,
+      51.5
+     ],
+     [
+      51.5,
+      51.9,
+      48.6,
+      49.4
+     ],
+     [
+      49.4,
+      50.6,
+      49.1,
+      50.4
+     ],
+     [
+      50.4,
+      56.2,
+      50.2,
+      55.8
+     ],
+     [
+      55.8,
+      57.2,
+      53.4,
+      56.9
+     ],
+     [
+      56.9,
+      57.4,
+      55.2,
+      55.6
+     ],
+     [
+      55.6,
+      55.9,
+      53,
+      53.3
+     ],
+     [
+      53.3,
+      53.6,
+      51.9,
+      52.4
+     ],
+     [
+      52.4,
+      55.6,
+      52.2,
+      55.3
+     ],
+     [
+      55.3,
+      58.4,
+      55,
+      58.1
+     ],
+     [
+      58.1,
+      60.6,
+      57.8,
+      60.3
+     ]
+    ],
+    "steps": [
+     {
+      "to": 6,
+      "add": {
+       "l": [
+        [
+         50,
+         "",
+         "gold"
+        ]
+       ],
+       "a": [
+        [
+         4,
+         50.1,
+         "Equal lows"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 7,
+      "add": {
+       "a": [
+        [
+         6,
+         47.4,
+         "Sweep"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "l": [
+        [
+         55,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         2,
+         55,
+         "CHoCH"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "z": [
+        [
+         7,
+         16,
+         50.6,
+         53.4,
+         "FVG",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {
+       "a": [
+        [
+         12,
+         50.9,
+         "Entry"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {
+       "l": [
+        [
+         48.2,
+         "Stop",
+         "red"
+        ],
+        [
+         58.3,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         0,
+         58.3,
+         "Target"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 16,
+      "add": {
+       "a": [
+        [
+         15,
+         61.6,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Finally, let's put it all together – this is what a complete trade idea with a fair value gap can look like.",
+     "step": -1
+    },
+    {
+     "say": "The market falls and forms two almost equal lows. Lots of stops sit below them.",
+     "step": 0,
+     "point": "Equal lows = *liquidity*"
+    },
+    {
+     "say": "One candle pokes below these lows and takes out the stops – a liquidity sweep.",
+     "step": 1,
+     "point": "First the *sweep*"
+    },
+    {
+     "say": "Then comes a strong impulse higher that breaks the last lower high. That's a change of character, or CHoCH.",
+     "step": 2,
+     "point": "Then the *CHoCH*"
+    },
+    {
+     "say": "This impulse leaves behind a fair value gap – and it sits in the discount of the new move.",
+     "step": 3,
+     "point": "FVG in *discount*"
+    },
+    {
+     "say": "Price comes back. One option is a limit order at the middle of the gap.",
+     "step": 4,
+     "point": "Entry at the *middle* of the FVG"
+    },
+    {
+     "say": "The stop goes below the sweep low, the target at the previous high. Risk only one to two percent of your account per trade.",
+     "step": 5,
+     "point": "Stop below the *sweep*, max. *1–2 %*"
+    },
+    {
+     "say": "In this example, price runs toward the target. It doesn't always work – that's why the stop is a fixed part of every trade idea.",
+     "step": 6
+    }
+   ]
+  },
+  {
+   "kind": "remember",
+   "title": "Remember *this*",
+   "cards": [
+    [
+     "Valid",
+     "Reaction in the *gap*"
+    ],
+    [
+     "Invalid",
+     "Close *beyond* the zone"
+    ]
+   ],
+   "segs": [
+    {
+     "say": "So remember:",
+     "card": -1
+    },
+    {
+     "say": "A fair value gap is valid as long as price reacts inside the gap.",
+     "card": 0
+    },
+    {
+     "say": "If a candle closes clearly on the other side of the zone, it's invalid – and the idea is off the table.",
+     "card": 1
+    }
+   ]
+  },
+  {
+   "kind": "summary",
+   "title": "The *summary*",
+   "hook": "Fair value gaps in 5 rules",
+   "segs": [
+    {
+     "say": "Let's sum up.",
+     "bullet": null
+    },
+    {
+     "say": "A fair value gap is the gap between candle one and candle three around a strong impulse.",
+     "bullet": "Gap between C1 and C3"
+    },
+    {
+     "say": "It only counts if the wicks don't overlap and the impulse is clearly bigger than before.",
+     "bullet": "No overlap · clear impulse"
+    },
+    {
+     "say": "Price often comes back – partially, to the middle or completely.",
+     "bullet": "Partial · CE 50 % · complete"
+    },
+    {
+     "say": "The best gaps sit in discount for buy ideas or in premium for sell ideas.",
+     "bullet": "Buy in discount, sell in premium"
+    },
+    {
+     "say": "And every trade idea needs a stop and a fixed risk of no more than one to two percent.",
+     "bullet": "Always a stop · max. 1–2 %"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "Wealth Club",
+   "segs": [
+    {
+     "say": "If you want to see how we mark fair value gaps on the gold chart every day: join our free gold group on Telegram – the link is in the description. You'll also find our bootcamp with fifty-five lessons and daily trade ideas there. See you in the next video!"
+    }
+   ]
+  }
+ ],
+ "lang": "en"
+}
