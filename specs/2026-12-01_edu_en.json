@@ -1,0 +1,113 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "PSYCHOLOGY",
+  "title": "No trade *is a trade too*",
+  "chart": "range"
+ },
+ "music": "chill",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "text": "Pros trade less than you.",
+   "accent": "And earn more.",
+   "icon": "clock",
+   "say": "Pros trade less than you. And they earn more."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "PATIENCE",
+   "text": "Your job isn't to trade all the time. Your job is to wait for your setup.",
+   "say": "Patience means: don't trade all the time. Wait for your setup."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "STEP 01",
+   "text": "Write down your setup: zone, trigger, stop. One point missing? No trade.",
+   "say": "One: Write down your setup. If one point is missing, no trade."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "STEP 02 · Example",
+   "from": 20,
+   "to": 6,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " trades",
+   "color": "gold",
+   "sub": "Instead of 20 random trades: only A-setups.",
+   "say": "Two: Only the best setups. For example, six instead of twenty."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "STEP 03 · While waiting",
+   "items": [
+    {
+     "left": "01",
+     "right": "Set an alert at the zone"
+    },
+    {
+     "left": "02",
+     "right": "Close the chart",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Come back on the alert"
+    }
+   ],
+   "say": "Three: Set an alert at the zone, close the chart, come back on the alert."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "REMEMBER",
+   "text": "No trade costs you nothing. A bad trade costs money and nerves.",
+   "say": "Remember: No trade costs nothing. A bad one costs money and nerves."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "No setup today – we wait",
+     "color": "gold",
+     "time": "now"
+    },
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green",
+     "time": "now"
+    },
+    {
+     "text": "Update: zone reached",
+     "color": "gold",
+     "time": "now"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Waiting is trading too.",
+   "button": "Comment GOLD",
+   "say": "I show when I wait live in my free group. Comment GOLD.",
+   "sub": "Gold trade ideas live on Telegram",
+   "disclaimer": "Not financial advice. Trading involves risk of loss."
+  }
+ ],
+ "lang": "en",
+ "footer": "Not financial advice · Trading involves risk of loss"
+}

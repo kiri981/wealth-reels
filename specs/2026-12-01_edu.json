@@ -1,0 +1,106 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "PSYCHOLOGIE",
+  "title": "Kein Trade ist *auch ein Trade*",
+  "chart": "range"
+ },
+ "music": "chill",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "text": "Profis traden weniger als du.",
+   "accent": "Und verdienen mehr.",
+   "icon": "clock",
+   "say": "Profis traden weniger als du. Und verdienen mehr."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "GEDULD",
+   "text": "Dein Job ist nicht, ständig zu traden. Dein Job ist, auf dein Setup zu warten.",
+   "say": "Geduld heißt: nicht ständig traden, sondern auf dein Setup warten."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "SCHRITT 01",
+   "text": "Schreib dein Setup auf: Zone, Auslöser, Stop. Fehlt ein Punkt? Kein Trade.",
+   "say": "Eins: Schreib dein Setup auf. Fehlt ein Punkt, kein Trade."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "SCHRITT 02 · Beispiel",
+   "from": 20,
+   "to": 6,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " Trades",
+   "color": "gold",
+   "sub": "Statt 20 Zufalls-Trades: nur A-Setups.",
+   "say": "Zwei: Nur die besten Setups. Zum Beispiel sechs statt zwanzig."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "SCHRITT 03 · Beim Warten",
+   "items": [
+    {
+     "left": "01",
+     "right": "Alarm an die Zone setzen"
+    },
+    {
+     "left": "02",
+     "right": "Chart schließen",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Erst beim Alarm zurück"
+    }
+   ],
+   "say": "Drei: Alarm an die Zone, Chart schließen, erst beim Alarm zurück."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "MERKE",
+   "text": "Kein Trade kostet dich nichts. Ein schlechter Trade kostet Geld und Nerven.",
+   "say": "Merke: Kein Trade kostet nichts. Ein schlechter kostet Geld und Nerven."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Heute kein Setup – wir warten",
+     "color": "gold"
+    },
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: Zone erreicht",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Warten ist auch Trading.",
+   "button": "Kommentiere GOLD",
+   "say": "Wann ich warte, zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}
