@@ -1,0 +1,113 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "RISK",
+  "title": "Two losses? *You stop.*",
+  "chart": "down"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "text": "Two losses today?",
+   "accent": "Then stop.",
+   "icon": "alert",
+   "say": "Two losses today? Then stop."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "DAILY LIMIT",
+   "text": "A fixed limit per day. Once you hit it, you're done – no matter what the market does.",
+   "say": "Daily limit: a fixed line. Hit it? You're done for the day."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "STEP 01 · Set it beforehand",
+   "items": [
+    {
+     "left": "01",
+     "right": "Max. 2 losses per day"
+    },
+    {
+     "left": "02",
+     "right": "Max. −2 % per day",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Write it down before trading"
+    }
+   ],
+   "say": "One: Set your limit before you open the chart."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "STEP 02 · Example",
+   "from": 0,
+   "to": -2,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "sub": "2 losses at 1 % risk = day over.",
+   "say": "Two: For example, two losses at one percent each. Day over."
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "STEP 03",
+   "text": "Limit reached? Close the platform. Tomorrow is a new market.",
+   "say": "Three: Limit reached? Close the platform."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "COMMON MISTAKE",
+   "text": "\"Just one more trade to win it back.\" That's how a bad day turns into a bad week.",
+   "say": "Mistake: one more trade to win it back. That ruins the whole week."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "No setup today – we wait",
+     "color": "gold",
+     "time": "now"
+    },
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green",
+     "time": "now"
+    },
+    {
+     "text": "Update: stop to entry",
+     "color": "gold",
+     "time": "now"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Two losses. Then stop.",
+   "button": "Comment GOLD",
+   "say": "I share my daily rules live in my free group. Comment GOLD.",
+   "sub": "Gold trade ideas live on Telegram",
+   "disclaimer": "Not financial advice. Trading involves risk of loss."
+  }
+ ],
+ "lang": "en",
+ "footer": "Not financial advice · Trading involves risk of loss"
+}

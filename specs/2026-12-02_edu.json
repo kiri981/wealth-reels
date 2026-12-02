@@ -1,0 +1,106 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "RISIKO",
+  "title": "Nach 2 Verlusten *ist Schluss*",
+  "chart": "down"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "text": "Zwei Verluste heute?",
+   "accent": "Dann hör auf.",
+   "icon": "alert",
+   "say": "Zwei Verluste heute? Dann hör auf."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TAGESLIMIT",
+   "text": "Eine feste Grenze pro Tag. Ist sie erreicht, ist Feierabend – egal, was der Markt macht.",
+   "say": "Tageslimit: eine feste Grenze. Erreicht? Feierabend."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "SCHRITT 01 · Vorher festlegen",
+   "items": [
+    {
+     "left": "01",
+     "right": "Max. 2 Verluste am Tag"
+    },
+    {
+     "left": "02",
+     "right": "Max. −2 % am Tag",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Vor der Session notieren"
+    }
+   ],
+   "say": "Eins: Leg dein Limit fest, bevor du den Chart öffnest."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "SCHRITT 02 · Beispiel",
+   "from": 0,
+   "to": -2,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "sub": "2 Verluste à 1 % Risiko = Tag beendet.",
+   "say": "Zwei: Zum Beispiel zwei Verluste à ein Prozent. Tag beendet."
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "SCHRITT 03",
+   "text": "Limit erreicht? Plattform schließen. Morgen ist ein neuer Markt.",
+   "say": "Drei: Limit erreicht? Plattform zu."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "„Nur noch ein Trade, um es zurückzuholen.“ So wird aus einem schlechten Tag eine schlechte Woche.",
+   "say": "Fehler: noch ein Trade zum Zurückholen. So wird die ganze Woche schlecht."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Heute kein Setup – wir warten",
+     "color": "gold"
+    },
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: Stop auf Einstieg",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Zwei Verluste. Dann Schluss.",
+   "button": "Kommentiere GOLD",
+   "say": "Meine Tagesregeln zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}
