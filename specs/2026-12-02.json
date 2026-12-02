@@ -1,0 +1,109 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Freitag 14:30: *Jobs-Test* für Gold",
+  "chart": "range"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Diese Zahl am Freitag",
+   "accent": "kann Gold neu sortieren.",
+   "icon": "clock"
+  },
+  {
+   "type": "counter",
+   "dur": 3.4,
+   "label": "US-Rendite 10 Jahre",
+   "from": 4.5,
+   "to": 5.05,
+   "decimals": 2,
+   "prefix": "über ",
+   "suffix": " %",
+   "color": "red",
+   "sub": "Gold fiel Richtung 3.605 $ · Kitco, 1.12."
+  },
+  {
+   "type": "cards",
+   "dur": 4.4,
+   "title": "US-Arbeitsmarkt diese Woche",
+   "items": [
+    {
+     "left": "Fr 14:30",
+     "right": "US-Arbeitsmarktbericht",
+     "hot": true
+    },
+    {
+     "left": "Erwartung",
+     "right": "ca. 90.000 Jobs"
+    },
+    {
+     "left": "Vormonat",
+     "right": "165.000 Jobs"
+    },
+    {
+     "left": "Mi 14:15",
+     "right": "ADP – erster Hinweis"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "dur": 4.4,
+   "title": "Was das für Gold bedeuten kann",
+   "items": [
+    {
+     "left": "Stärker",
+     "right": "mehr Zinsdruck auf Gold"
+    },
+    {
+     "left": "Schwächer",
+     "right": "Renditen können nachgeben"
+    },
+    {
+     "left": "Fed 9.12.",
+     "right": "Erhöhung ~91 % eingepreist",
+     "hot": true
+    }
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "WICHTIG",
+   "text": "Die ADP-Zahl von heute ist nur das Vorspiel. Freitag kommt der große Bericht."
+  },
+  {
+   "type": "notify",
+   "dur": 3.0,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "ADP: Zahl ist raus",
+     "time": "jetzt"
+    },
+    {
+     "text": "Fr 14:30: US-Arbeitsmarkt",
+     "time": "1 Min.",
+     "color": "gold"
+    },
+    {
+     "text": "Live-Updates in der Gruppe",
+     "time": "2 Min."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 2.8,
+   "title": "Erst die Zahl, dann die Meinung.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
