@@ -1,0 +1,104 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "LERN-REEL",
+  "title": "Order Block *oder* Unterstützung?",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Deine Unterstützung bricht?",
+   "accent": "Profis schauen woanders hin.",
+   "icon": "alert",
+   "say": "Deine Unterstützung bricht? Profis schauen woanders hin."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "ORDER BLOCK",
+   "text": "Die letzte Gegenkerze vor einem starken Impuls – dort lagen große Orders.",
+   "say": "Order Block: die letzte Gegenkerze vor einem starken Impuls."
+  },
+  {
+   "type": "candles",
+   "dur": 5.2,
+   "pattern": "sr",
+   "step": "SCHRITT 01",
+   "title": "Unterstützung: Preis prallt *mehrmals* ab",
+   "caption": "Jede Berührung schwächt sie – darunter sammelt sich Liquidität.",
+   "say": "Schritt eins: Unterstützung lebt von Berührungen. Jede schwächt sie."
+  },
+  {
+   "type": "candles",
+   "dur": 5.4,
+   "pattern": "orderblock",
+   "step": "SCHRITT 02",
+   "title": "Order Block: *eine Kerze*, dann der Impuls",
+   "caption": "Kleine, präzise Zone – vom Hoch bis zum Tief dieser Kerze.",
+   "say": "Schritt zwei: Beim Order Block zählt eine Kerze vor dem Impuls."
+  },
+  {
+   "type": "cards",
+   "dur": 4.4,
+   "title": "SCHRITT 03 · Der Unterschied",
+   "items": [
+    {
+     "left": "01",
+     "right": "Unterstützung: viele Berührungen"
+    },
+    {
+     "left": "02",
+     "right": "Order Block: ein starker Impuls",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Erster Rücklauf ist der beste"
+    }
+   ],
+   "say": "Drei: Berührungen gegen Impuls. Das ist der Unterschied."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "Jede rote Kerze als Order Block sehen. Ohne starken Impuls danach zählt sie nicht.",
+   "say": "Fehler: jede rote Kerze als Order Block sehen. Ohne Impuls zählt sie nicht."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Order Block H1 markiert",
+     "color": "gold"
+    },
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: Stop auf Einstieg",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Erst der Impuls. Dann die Zone.",
+   "button": "Kommentiere GOLD",
+   "say": "Solche Setups zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}
