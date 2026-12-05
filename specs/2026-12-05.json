@@ -1,0 +1,74 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Gold-Woche in *3 Fakten*",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Freitag früh fiel Gold über 2 %.",
+   "accent": "Am Abend stand es im Plus.",
+   "icon": "bolt"
+  },
+  {
+   "type": "counter",
+   "dur": 3.6,
+   "label": "Fakt 1: US-Jobs im November",
+   "from": 90000,
+   "to": -6000,
+   "decimals": 0,
+   "color": "red",
+   "sub": "Erwartet waren +90.000"
+  },
+  {
+   "type": "counter",
+   "dur": 3.4,
+   "label": "Fakt 2: Gold diese Woche",
+   "from": 0,
+   "to": 3.88,
+   "decimals": 2,
+   "prefix": "+",
+   "suffix": " %",
+   "color": "green",
+   "sub": "Spot-Gold · Quelle: Wallstreetcn, 4.12."
+  },
+  {
+   "type": "counter",
+   "dur": 3.4,
+   "label": "Fakt 3: Silber diese Woche",
+   "from": 0,
+   "to": 5.72,
+   "decimals": 2,
+   "prefix": "+",
+   "suffix": " %",
+   "color": "green",
+   "sub": "Spot-Silber · Quelle: Wallstreetcn, 4.12."
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "UND JETZT?",
+   "text": "Schwache Jobs, trotzdem wird für Mittwoch eine Fed-Erhöhung erwartet."
+  },
+  {
+   "type": "notify",
+   "dur": 3.0,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {"text": "Jobs-Zahl: −6.000", "time": "Fr"},
+    {"text": "Gold dreht ins Plus", "time": "Fr", "color": "gold"},
+    {"text": "Live-Updates in der Gruppe", "time": "jetzt"}
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 2.8,
+   "title": "Erst die Zahl, dann die Meinung.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
