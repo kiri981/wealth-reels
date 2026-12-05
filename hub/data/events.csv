@@ -47,6 +47,7 @@ id,t,cur,title,impact,forecast,previous,actual
 1795613400_USD_Prelim GDP q/q,1795613400,USD,Prelim GDP q/q,High,3.5%,3.4%,4.3%
 1795613400_USD_Prelim GDP Price Index q/q,1795613400,USD,Prelim GDP Price Index q/q,Medium,2.3%,2.3%,
 1795735800_JPY_Tokyo Core CPI y/y,1795735800,JPY,Tokyo Core CPI y/y,Medium,3.0%,2.6%,
+1795616100_GBP_Monetary Policy Report Hearings,1795616100,GBP,Monetary Policy Report Hearings,Medium,,,
 1795947300_All_OPEC-JMMC Meetings,1795947300,All,OPEC-JMMC Meetings,Medium,,,
 1795950900_All_OPEC Meetings,1795950900,All,OPEC Meetings,Medium,,,
 1796000700_JPY_BOJ Gov Ueda Speaks,1796000700,JPY,BOJ Gov Ueda Speaks,High,,,
@@ -67,7 +68,7 @@ id,t,cur,title,impact,forecast,previous,actual
 1796391000_CAD_Employment Change,1796391000,CAD,Employment Change,High,19.2K,-4.7K,
 1796391000_CAD_Unemployment Rate,1796391000,CAD,Unemployment Rate,High,6.7%,6.7%,
 1796391000_USD_Average Hourly Earnings m/m,1796391000,USD,Average Hourly Earnings m/m,High,0.3%,0.4%,
-1796391000_USD_Non-Farm Employment Change,1796391000,USD,Non-Farm Employment Change,High,94K,165K,
+1796391000_USD_Non-Farm Employment Change,1796391000,USD,Non-Farm Employment Change,High,92K,165K,
 1796391000_USD_Unemployment Rate,1796391000,USD,Unemployment Rate,High,4.1%,4.1%,
 1796396400_USD_Prelim UoM Consumer Sentiment,1796396400,USD,Prelim UoM Consumer Sentiment,Medium,53.4,51.0,
 1796396400_USD_Prelim UoM Inflation Expectations,1796396400,USD,Prelim UoM Inflation Expectations,Medium,,4.3%,
