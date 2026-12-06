@@ -419,11 +419,13 @@ async function syncRegistry(env) {
 //  · je Gruppe (Metalle = Gold+Silber, Krypto = alle Coins) höchstens RISK.maxGroup offen sind (die laufen oft gleich → doppeltes Risiko),
 //  · der Tag (Bukarest) nicht schon RISK.dayStop R im Minus ist (Tages-Stopp).
 // Positionsgröße: jeder Trade riskiert genau 1R (Stop-Abstand nach Volatilität) – das gleicht unterschiedliche Märkte automatisch aus.
-const RISK = { maxOpen: 8, maxGroup: 3, dayStop: -3 };   // v2.0: Kevin – mehr gleichzeitige Trades
+// v3.9d (06.12.): gelockert – 97 % der Papier-Trades wurden übersprungen. Außerdem zählen offene Trades, die älter als RISK.stale sind,
+// nicht mehr (hängende Trades haben seit Ende November alle Plätze blockiert).
+const RISK = { maxOpen: 16, maxGroup: 6, dayStop: -5, stale: 7 * 86400 };
 const GROUP = (sym) => (["XAUUSD", "XAGUSD"].includes(sym) ? "Metalle" : sym === "BTCUSD" || E.SYMS[sym]?._costp ? "Krypto" : /^(EUR|GBP|AUD|NZD|USD|CAD|CHF|JPY){2}$/.test(sym || "") ? "Devisen" : sym);
 const dayStartBuc = (now) => { const d = new Date(now * 1000); const loc = new Date(d.toLocaleString("en-US", { timeZone: "Europe/Bucharest" })); return now - (loc.getHours() * 3600 + loc.getMinutes() * 60 + loc.getSeconds()); };
 async function riskState(env, now) {
-  const open = (await env.DB.prepare("SELECT sym FROM hub_trades WHERE closed = 0 AND pf = 1").all()).results.map((x) => x.sym);
+  const open = (await env.DB.prepare("SELECT sym FROM hub_trades WHERE closed = 0 AND pf = 1 AND t > ?").bind(now - RISK.stale).all()).results.map((x) => x.sym);
   const day = (await env.DB.prepare("SELECT COALESCE(SUM(r), 0) s FROM hub_trades WHERE pf = 1 AND closed = 1 AND tx >= ?").bind(dayStartBuc(now)).first()).s;
   return { open, day };
 }
@@ -479,7 +481,10 @@ async function paper(env) {
     let tr; try { tr = E.trades(s.family, p, data); } catch (e) { console.log("Engine", s.id, e.message); continue; }
     if (BT) for (const x of tr.filter((x) => !x.open && x.r != null && isFinite(x.r)).slice(-400)) BT.push([s.id, x.t, x.dr, x.e, x.r, x.pair || sym]);   // v3.9 Historie für den Filter-Prüfer
     const born = Math.floor(new Date((s.created || "2000-01-01") + "T00:00:00Z").getTime() / 1000) + 86400;   // nur Trades NACH der Aufnahme zählen (echter Vorwärtstest)
-    for (const x of tr.filter((x) => (x.t >= recent || x.open) && x.t >= born && !inNews(x.t))) {
+    // v3.9d: Trades, die in der Datenbank noch offen sind, immer mit aktualisieren – sonst blieb ein Trade, der nach mehr als 4 Tagen
+    // schloss, für immer "offen" und blockierte den Risikomanager.
+    const OPEN = new Set((await env.DB.prepare("SELECT t FROM hub_trades WHERE sid = ? AND closed = 0").bind(s.id).all()).results.map((x) => x.t));
+    for (const x of tr.filter((x) => (x.t >= recent || x.open || OPEN.has(x.t)) && x.t >= born && (OPEN.has(x.t) || !inNews(x.t)))) {
       const tsym = x.pair || sym;   // Währungsstärke: das gehandelte Kreuzpaar
       const old = await env.DB.prepare("SELECT closed, notified, pf FROM hub_trades WHERE sid = ? AND t = ?").bind(s.id, x.t).first();
       const block = old ? "" : riskCheck(RS, tsym); const pf = old ? (old.pf ?? 1) : block ? 0 : 1;
