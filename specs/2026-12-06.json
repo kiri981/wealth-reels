@@ -1,0 +1,68 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Gold vor der *Fed-Woche*",
+  "chart": "range"
+ },
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Zwei Termine entscheiden diese Woche über Gold.",
+   "accent": "Kennst du beide?",
+   "icon": "clock"
+  },
+  {
+   "type": "counter",
+   "dur": 3.2,
+   "label": "Gold am Freitagabend",
+   "from": 3700,
+   "to": 3795,
+   "decimals": 0,
+   "suffix": " $",
+   "color": "gold",
+   "sub": "Spot-Gold · Quelle: Kitco, 4.12."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "Gold-Termine diese Woche",
+   "items": [
+    {"left": "Mi 15:45", "right": "Bank of Canada"},
+    {"left": "Mi 20:00", "right": "Fed-Zinsentscheid", "hot": true},
+    {"left": "Do 09:30", "right": "SNB-Zinsentscheid"},
+    {"left": "Do 14:30", "right": "US-Inflation (CPI)", "hot": true}
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "ERWARTET",
+   "text": "Die Märkte rechnen mit einer Fed-Zinserhöhung um 0,25 Punkte."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "ZWEI SZENARIEN",
+   "text": "Klingt die Fed härter, gerät Gold unter Druck. Bleibt sie vorsichtig, bekommt Gold Luft."
+  },
+  {
+   "type": "notify",
+   "dur": 3.0,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {"text": "Fed-Entscheid", "time": "Mi 20:00"},
+    {"text": "US-Inflation", "time": "Do 14:30", "color": "gold"},
+    {"text": "Live-Updates in der Gruppe", "time": "jetzt"}
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 2.8,
+   "title": "Termine kennen, bevor sie knallen.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
