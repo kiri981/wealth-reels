@@ -1,0 +1,108 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "FUNDAMENTAL",
+  "title": "Wer kauft *Gold* im großen Stil?",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Du wartest auf den Crash?",
+   "accent": "Die größten Käufer nicht.",
+   "icon": "alert",
+   "say": "Du wartest auf den Crash? Die größten Käufer nicht."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "ZENTRALBANKEN",
+   "text": "Staatliche Notenbanken halten Gold als Reserve – und kaufen seit Jahren kräftig zu.",
+   "say": "Zentralbanken halten Gold als Reserve – und kaufen kräftig zu."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "Käufe pro Jahr seit 2022",
+   "from": 0,
+   "to": 1000,
+   "decimals": 0,
+   "prefix": "über ",
+   "suffix": " t",
+   "color": "gold",
+   "sub": "Quelle: World Gold Council",
+   "say": "Seit zweitausendzweiundzwanzig über tausend Tonnen pro Jahr."
+  },
+  {
+   "type": "cards",
+   "dur": 4.4,
+   "title": "SCHRITT 02 · Warum sie kaufen",
+   "items": [
+    {
+     "left": "01",
+     "right": "Weniger Abhängigkeit vom Dollar",
+     "hot": true
+    },
+    {
+     "left": "02",
+     "right": "Schutz vor Sanktionen"
+    },
+    {
+     "left": "03",
+     "right": "Kein Ausfallrisiko"
+    }
+   ],
+   "say": "Warum? Weniger Dollar, Schutz vor Sanktionen, kein Ausfallrisiko."
+  },
+  {
+   "type": "candles",
+   "dur": 5.2,
+   "pattern": "sr",
+   "step": "SCHRITT 03",
+   "title": "Ruhige Käufer *stützen* Rücksetzer",
+   "caption": "Sie kaufen langfristig – nicht jede Kerze.",
+   "say": "Diese Käufer sind geduldig. Das stützt Gold bei Rücksetzern."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "Wegen der Zentralbanken blind kaufen. Für deinen Einstieg zählt trotzdem der Chart.",
+   "say": "Fehler: deswegen blind kaufen. Für den Einstieg zählt der Chart."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Zentralbank-Daten im Blick",
+     "color": "gold"
+    },
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: Stop auf Einstieg",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Großes Bild. Klarer Einstieg.",
+   "button": "Kommentiere GOLD",
+   "say": "Solche Setups zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}

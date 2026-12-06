@@ -1,0 +1,109 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "FUNDAMENTALS",
+  "title": "Who buys *gold* on a huge scale?",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Waiting for the crash?",
+   "accent": "The biggest buyers aren't.",
+   "icon": "alert",
+   "say": "Waiting for the crash? The biggest buyers aren't."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "CENTRAL BANKS",
+   "text": "National central banks hold gold as a reserve – and have been buying heavily for years.",
+   "say": "Central banks hold gold as a reserve – and they keep buying heavily."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "Purchases per year since 2022",
+   "from": 0,
+   "to": 1000,
+   "decimals": 0,
+   "prefix": "over ",
+   "suffix": " t",
+   "color": "gold",
+   "sub": "Source: World Gold Council",
+   "say": "Since twenty twenty-two, over one thousand tonnes per year."
+  },
+  {
+   "type": "cards",
+   "dur": 4.4,
+   "title": "STEP 02 · Why they buy",
+   "items": [
+    {
+     "left": "01",
+     "right": "Less dependence on the dollar",
+     "hot": true
+    },
+    {
+     "left": "02",
+     "right": "Protection from sanctions"
+    },
+    {
+     "left": "03",
+     "right": "No default risk"
+    }
+   ],
+   "say": "Why? Less dollar exposure, protection from sanctions, no default risk."
+  },
+  {
+   "type": "candles",
+   "dur": 5.2,
+   "pattern": "sr",
+   "step": "STEP 03",
+   "title": "Patient buyers *support* pullbacks",
+   "caption": "They buy long-term – not every candle.",
+   "say": "These buyers are patient. That supports gold on pullbacks."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "COMMON MISTAKE",
+   "text": "Buying blindly because of central banks. Your entry still depends on the chart.",
+   "say": "Mistake: buying blindly because of it. For your entry, the chart decides."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "Central bank data on watch",
+     "color": "gold"
+    },
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: stop to entry",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Big picture. Clear entry.",
+   "button": "Comment GOLD",
+   "say": "I share setups like this live in my free group. Comment GOLD."
+  }
+ ],
+ "lang": "en"
+}
