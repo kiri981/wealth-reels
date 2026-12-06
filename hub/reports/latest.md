@@ -1,8 +1,8 @@
-# Hub-Forschung 2026-12-05
+# Hub-Forschung 2026-12-06
 
 - Gold: 5m 2026-02-15 – 2026-12-04 (187 Tage), Tageskerzen ab 2006-01-03
 - Silber: 5m 2026-09-28 – 2026-12-04 (45 Tage), Tageskerzen ab 2006-01-03
-- Bitcoin: 5m 2026-09-28 – 2026-12-05 (44 Tage), Tageskerzen ab 2020-08-09
+- Bitcoin: 5m 2026-09-28 – 2026-12-06 (44 Tage), Tageskerzen ab 2020-08-09
 - Ethereum: 5m: noch zu wenig Daten (< 30 Tage), Tageskerzen ab 2021-01-01
 - Solana: 5m: noch zu wenig Daten (< 30 Tage), Tageskerzen ab 2021-01-01
 - EUR/USD: 5m 2026-10-01 – 2026-12-04 (40 Tage), Tageskerzen ab 2010-01-01
@@ -31,25 +31,24 @@
 - **Nasdaq 100 · Turnaround Tuesday: Montag ≥ 0,5 % im Minus → Kauf; raus bei Schluss > Vortageshoch (max. 4 Tage)** [paper] Backtest (MT5, 4 J.) Ø +0.14R n=38, live n=0
 - **S&P 500 · Turnaround Tuesday: Montag ≥ 0,5 % im Minus → Kauf; raus bei Schluss > Vortageshoch (max. 4 Tage)** [paper] Backtest (MT5, 4 J.) Ø +0.14R n=25, live n=0
 - **Dow Jones · Turnaround Tuesday: Montag ≥ 0,5 % im Minus → Kauf; raus bei Schluss > Vortageshoch (max. 4 Tage)** [paper] Backtest (MT5, 4 J.) Ø +0.08R n=28, live n=0
-- **Bitcoin · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.09R n=810, live n=6 Ø -0.02R
-- **Ethereum · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.03R n=807, live n=9 Ø +0.14R
+- **Bitcoin · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.09R n=810, live n=7 Ø -0.16R
+- **Ethereum · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.03R n=807, live n=10 Ø +0.03R
 - **Gold · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.07R n=673, live n=5 Ø -0.41R
 - **Nasdaq 100 · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.07R n=704, live n=0
 - **Gold · VIP-Zonen A: Einstieg erst bei CHoCH-Bestätigung aus dem VIP-Kanal, SL/Ziele wie angesagt (je 1/3), nach Ziel 1 Einstand** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=0
-- **Gold · VIP-Zonen B (Vergleich): Einstieg sofort bei Zonenberührung, SL wie angesagt, ganzes Ziel 1** [retired] Backtest Ø +0.00R (n=0, Holdout None), live n=44 Ø -0.12R → RETIRED: Live schwach: letzte 20 Papier-Trades Ø -0.16R
 - **Gold · Kevins VIP-Trade-Ideen (Einstieg/SL/Ziele wie gepostet, Management wie angesagt)** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=8 Ø +0.14R
-- **Gold · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.38** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=52 Ø -0.18R
-- **Gold · Lernmodell Short Scalp 2 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.53** [retired] Backtest Ø +0.00R (n=0, Holdout None), live n=32 Ø -0.32R → RETIRED: Live schwach: letzte 20 Papier-Trades Ø -0.18R
+- **AUD/USD · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.38** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=0
+- **EUR/USD · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.30** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=0
 
 ## Suche nach neuen Strategien
-- sess: 1500 neue Varianten getestet (insgesamt 29600), bestanden: 0
-- rbo: 149 neue Varianten getestet (insgesamt 7382), bestanden: 0
-- swing: 300 neue Varianten getestet (insgesamt 4881), bestanden: 0
+- sess: 1500 neue Varianten getestet (insgesamt 31100), bestanden: 0
+- rbo: 72 neue Varianten getestet (insgesamt 7454), bestanden: 0
+- swing: 300 neue Varianten getestet (insgesamt 5181), bestanden: 0
 - deriv: 0 neue Varianten getestet (insgesamt 1728), bestanden: 0
 - fxs: 0 neue Varianten getestet (insgesamt 60), bestanden: 0
 - Heute keine neue Strategie, die alle Prüfungen besteht.
 
-## Aktiv: 18 Strategien
+## Aktiv: 19 Strategien
 - Gold · Session-Ausbruch 03:15 Uhr (≈ 20:15 NY Vortag), Range 30m, Fenster 30m, Ziel 3.0R, SL Mitte, Range < 0.35σ [paper]
 - Gold · Session-Ausbruch 02:15 Uhr (≈ 19:15 NY Vortag), Range 60m, Fenster 120m, Ziel 2.0R, SL Gegenseite gegen Tagesrichtung [paper]
 - Gold · Ausbruch+Retest 5m N=36, Körper 0.5·ATR, Ziel 3.0R, BE 1R [paper]
@@ -67,11 +66,12 @@
 - Nasdaq 100 · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std. [paper]
 - Gold · VIP-Zonen A: Einstieg erst bei CHoCH-Bestätigung aus dem VIP-Kanal, SL/Ziele wie angesagt (je 1/3), nach Ziel 1 Einstand [paper]
 - Gold · Kevins VIP-Trade-Ideen (Einstieg/SL/Ziele wie gepostet, Management wie angesagt) [paper]
-- Gold · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.38 [paper]
+- AUD/USD · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.38 [paper]
+- EUR/USD · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.30 [paper]
 
-_Laufzeit 6s_
+_Laufzeit 7s_
 
-## Lernmodelle 2026-12-05
+## Lernmodelle 2026-12-06
 - Gold Long Scalp 2 Std.: Validierung Ø +0.01R · TEST 93 Trades Ø 0.01R, t 0.0 → nein
 - Gold Short Scalp 2 Std.: Validierung Ø +0.02R · TEST 582 Trades Ø 0.04R, t 1.0 → nein
 - Gold Long Intraday 8 Std.: Validierung Ø +0.27R · TEST 24 Trades Ø 0.4R, t 1.3 → nein
@@ -80,10 +80,10 @@ _Laufzeit 6s_
 - Silber Short Scalp 2 Std.: Validierung Ø +0.03R · TEST 39 Trades Ø -0.03R, t -0.2 → nein
 - Silber Long Intraday 8 Std.: Validierung Ø +0.30R · TEST 31 Trades Ø 0.01R, t 0.1 → nein
 - Silber Short Intraday 8 Std.: Validierung Ø +0.34R · TEST 19 Trades Ø -0.18R, t -0.6 → nein
-- Bitcoin Long Scalp 2 Std.: Validierung Ø -0.16R · TEST 276 Trades Ø -0.19R, t -3.3 → nein
-- Bitcoin Short Scalp 2 Std.: Validierung Ø -0.11R · TEST 83 Trades Ø 0.09R, t 0.9 → nein
-- Bitcoin Long Intraday 8 Std.: Validierung Ø -0.26R · TEST 125 Trades Ø -0.4R, t -3.6 → nein
-- Bitcoin Short Intraday 8 Std.: Validierung Ø -0.14R · TEST 143 Trades Ø 0.23R, t 1.8 → nein
+- Bitcoin Long Scalp 2 Std.: Validierung Ø -0.17R · TEST 190 Trades Ø -0.28R, t -4.1 → nein
+- Bitcoin Short Scalp 2 Std.: Validierung Ø +0.11R · TEST 76 Trades Ø 0.03R, t 0.3 → nein
+- Bitcoin Long Intraday 8 Std.: Validierung Ø -0.28R · TEST 131 Trades Ø -0.35R, t -3.1 → nein
+- Bitcoin Short Intraday 8 Std.: Validierung Ø -0.02R · TEST 124 Trades Ø 0.26R, t 2.0 → nein
 - Ethereum: noch zu wenig 5-Min.-Daten (< 60 Tage)
 - Solana: noch zu wenig 5-Min.-Daten (< 60 Tage)
 - EUR/USD Long Scalp 2 Std.: Validierung Ø -0.25R · TEST 217 Trades Ø -0.28R, t -4.4 → nein
@@ -123,5 +123,3 @@ _Laufzeit 6s_
 - XRP: noch zu wenig 5-Min.-Daten (< 60 Tage)
 - BNB: noch zu wenig 5-Min.-Daten (< 60 Tage)
 - Dogecoin: noch zu wenig 5-Min.-Daten (< 60 Tage)
-- **NEU auf Papier:** AUD/USD · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.38
-- **NEU auf Papier:** EUR/USD · Lernmodell Short Intraday 8 Std. (Struktur, Kerzen, Momentum, Session) ≥ 0.30
