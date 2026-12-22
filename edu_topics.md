@@ -1,4 +1,6 @@
 # Lern-Reels – Themenplan
+HOOK: Jeder Hook (Sprechsatz, Einblendung, Titelbild, erste Caption-Zeile) nach HOOKS.md bauen – Schichten-Formel Nutzen → kühne Aussage → Ergebnis → Zahl → ECHTER Beleg (nur Zahlen aus D1/Repo, sonst Beleg weglassen).
+
 Regeln für die Auswahl (wichtig):
 - Kategorien im Wechsel: TECHNIK → PSYCHOLOGIE → RISIKO → TECHNIK → FUNDAMENTAL → PSYCHOLOGIE → … (nie zweimal dieselbe Kategorie hintereinander).
 - Nie ein Thema, das einem der letzten 14 in edu_done.txt inhaltlich ähnelt (z. B. nicht zweimal „Stop wird abgeholt“).

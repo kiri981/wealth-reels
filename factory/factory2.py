@@ -4,6 +4,7 @@ python3 factory2.py spec.json out.mp4        (PREVIEW=1 -> Standbilder je Szene)
 
 Szenen (dur in Sekunden, Gesamt ideal 14–20 s):
   {"type":"hook",    "dur":2.2, "text":"Gold fällt 30 $.", "accent":"Und ich kaufe nicht.", "icon":"bolt"}
+      (Hook-Texte immer nach HOOKS.md im Repo-Hauptordner bauen: Nutzen → kühne Aussage → Ergebnis → Zahl → echter Beleg; keine erfundenen Belege)
       icon: bolt | up | down | alert | clock | check
       Wörter ploppen einzeln auf, leichter Zoom + Ruck.
   {"type":"counter", "dur":3.0, "label":"Gold diese Woche", "from":0, "to":1.8, "decimals":1, "prefix":"+", "suffix":" %", "color":"green", "sub":"Wochenhoch 4.081 $"}
