@@ -11,7 +11,7 @@ json: {
 Untertitel: 2–3 Wörter je Einblendung, unteres Drittel (Gesicht bleibt frei), Stil wie die übrigen Reels (Inter Black, weiß, Gold-Hervorhebung).
 Ton: Kevins Stimme in Einstieg/Abschluss, Musik durchgehend (leiser unter der Stimme).
 """
-import json, os, subprocess, sys, tempfile
+import json, os, re, subprocess, sys, tempfile
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -79,7 +79,27 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     return head + "\n".join(ev) + "\n"
 
 
-def clip(c, gold, out, tmp, disclaimer=None, tag="WEALTH CLUB"):
+RNN = os.path.join(HERE, "brand", "rnn_sh.rnnn")
+
+
+def voice_chain(target=-16.0):
+    """Handy-Ton aufbereiten (v2, 22.12.): KI-Rauschfilter (RNNoise) statt afftdn – afftdn erzeugte auf dem
+    von Telegram komprimierten Ton ein „blubberndes“ Klangbild. Dann Dröhnen raus (220 Hz), Sprachverständlichkeit
+    rein (3,2 kHz), Zischlaute zähmen, sanft komprimieren und auf die Lautheit des Reels angleichen (kein Lautstärkesprung)."""
+    nr = f"arnndn=m='{RNN}':mix=0.8," if os.path.exists(RNN) else "afftdn=nf=-20,"
+    return ("aresample=48000,highpass=f=90," + nr + "lowpass=f=12000,equalizer=f=220:t=q:w=1.2:g=-3,equalizer=f=3200:t=q:w=1.5:g=2.5,"
+            "deesser=i=0.4,acompressor=threshold=-22dB:ratio=2.5:attack=10:release=150:makeup=2,"
+            f"loudnorm=I={target:.1f}:TP=-1.5:LRA=9,aresample=44100")
+
+
+def lufs(path):
+    """Integrierte Lautheit (LUFS) einer Datei, None wenn kein Ton."""
+    r = subprocess.run(["ffmpeg", "-v", "info", "-i", path, "-vn", "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = re.findall(r"I:\s+(-?[0-9.]+) LUFS", r)
+    return float(m[-1]) if m else None
+
+
+def clip(c, gold, out, tmp, disclaimer=None, tag="WEALTH CLUB", target=-16.0):
     a, b = c["a"], c["b"]
     sub = os.path.join(tmp, os.path.basename(out) + ".ass")
     open(sub, "w").write(ass(c["words"], a, b, gold, c.get("button"), disclaimer, tag))
@@ -91,7 +111,7 @@ def clip(c, gold, out, tmp, disclaimer=None, tag="WEALTH CLUB"):
     if c.get("button"):   # Abschluss: kurz stehen lassen und weich ausblenden statt hart abzuschneiden
         vf += f",tpad=stop_mode=clone:stop_duration=0.6,fade=t=out:st={b - a + 0.25}:d=0.35"
     run(["ffmpeg", "-y", "-v", "error", "-ss", str(a), "-to", str(b), "-i", c["src"], "-vf", vf,
-         "-af", ("apad=pad_dur=0.6," if c.get("button") else "") + "aresample=44100,highpass=f=80,afftdn=nf=-25,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-15:TP=-1.5:LRA=11,afade=t=in:d=0.05",
+         "-af", ("apad=pad_dur=0.6," if c.get("button") else "") + voice_chain(target) + ",afade=t=in:d=0.05",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", "-ac", "2", out])
 
 
@@ -100,9 +120,12 @@ def main():
     gold = [g.lower() for g in J.get("gold", ["gold"])]
     with tempfile.TemporaryDirectory() as tmp:
         i_f, o_f, b_f = [os.path.join(tmp, n) for n in ("i.mp4", "o.mp4", "b.mp4")]
-        if J.get("intro"): clip(J["intro"], gold, i_f, tmp, tag=J.get("tag", "WEALTH CLUB"))
-        clip(J["outro"], gold, o_f, tmp, J.get("disclaimer", "Keine Anlageberatung."), tag=J.get("tag", "WEALTH CLUB"))
         ba, bb = J.get("body_a", 0), J.get("body_b", dur(body))
+        # Gesichts-Clips auf die Lautheit des Reels angleichen (vorher bis zu 8 dB lauter als George)
+        bl = lufs(body) if J.get("body_audio") else None
+        target = max(-20.0, min(-14.0, bl + 1.0)) if bl and bl > -40 else -16.0
+        if J.get("intro"): clip(J["intro"], gold, i_f, tmp, tag=J.get("tag", "WEALTH CLUB"), target=target)
+        clip(J["outro"], gold, o_f, tmp, J.get("disclaimer", "Keine Anlageberatung."), tag=J.get("tag", "WEALTH CLUB"), target=target)
         keep = bool(J.get("body_audio"))   # Reel mit Sprecherstimme: Ton des Reels behalten
         # Zwischenschnitte (Gesten-Clips): IMMER ohne Ton, liegen über dem Bild, die Stimme läuft weiter
         cuts = J.get("cutaways", [])
@@ -128,8 +151,8 @@ def main():
         run([sys.executable, os.path.join(HERE, "music.py"), J.get("music", "chill"), str(total + 1), mus])
         # Musik: unter der Stimme leise (0,12), im Mittelteil normal (0,55), weiche Übergänge
         mb = 0.0 if J.get("body_audio") else 0.55   # Reel bringt eigene Musik/Stimme mit -> darunter keine zweite Musik
-        vol = (f"volume='if(lt(t,{di - 0.3}),0.12,if(lt(t,{di + 0.3}),0.12+({mb}-0.12)*(t-{di - 0.3})/0.6,"
-               f"if(lt(t,{di + db - 0.3}),{mb},if(lt(t,{di + db + 0.3}),{mb}+(0.12-{mb})*(t-{di + db - 0.3})/0.6,0.12))))':eval=frame")
+        vol = (f"volume='if(lt(t,{di - 0.3}),0.07,if(lt(t,{di + 0.3}),0.07+({mb}-0.07)*(t-{di - 0.3})/0.6,"
+               f"if(lt(t,{di + db - 0.3}),{mb},if(lt(t,{di + db + 0.3}),{mb}+(0.07-{mb})*(t-{di + db - 0.3})/0.6,0.07))))':eval=frame")
         run(["ffmpeg", "-y", "-v", "error", "-i", cat, "-i", mus, "-filter_complex",
              f"[1:a]atrim=0:{total},asetpts=N/SR/TB,{vol},afade=t=out:st={total - 1.0}:d=1.0[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
              "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out])
