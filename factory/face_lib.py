@@ -20,7 +20,7 @@ def stt(path, lang="de"):
     mp3 = path + ".mp3"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-vn", "-ac", "1", "-ar", "16000", "-b:a", "48k", mp3], check=True)
     req = urllib.request.Request(f"https://welcome-bot.kheid645.workers.dev/stt?lang={lang}", data=open(mp3, "rb").read(), method="POST",
-                                 headers={"x-code": os.environ["WC_CODE"], "content-type": "audio/mpeg"})
+                                 headers={"x-code": os.environ["WC_CODE"], "content-type": "audio/mpeg", "User-Agent": "wealth-reels/1.0"})
     return json.loads(urllib.request.urlopen(req, timeout=90).read())
 
 
@@ -41,7 +41,7 @@ def main():
         typ = "abschluss" if re.search(r"abschluss|outro|ende|cta|zako", cap) else "geste" if re.search(r"gest|nick|zeig|broll", cap) else "chart" if "chart" in cap else "einstieg"
         if typ == "chart": continue
         f = os.path.join(lib, "clips", r["id"] + ".mp4")
-        urllib.request.urlretrieve(r["img"], f)
+        subprocess.run(["curl", "-sSfL", "-o", f, r["img"]], check=True)
         d = dur(f); e = {"id": r["id"], "type": typ, "file": os.path.relpath(f, os.path.dirname(LIB)), "dur": round(d, 2)}
         if typ == "geste":
             e.update(a=0.3, b=round(min(d, 2.4), 2), fits=[])   # Gesten: Ton wird nie benutzt

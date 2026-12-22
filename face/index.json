@@ -1430,6 +1430,532 @@
    ],
    "a": 0.83,
    "b": 3.33
+  },
+  {
+   "id": "fmxz93yp8",
+   "type": "einstieg",
+   "file": "face/clips/fmxz93yp8.mp4",
+   "dur": 3.73,
+   "text": "Das hier lernst du in keinem Kurs.",
+   "words": [
+    {
+     "word": " Das",
+     "start": 0.82,
+     "end": 1.38
+    },
+    {
+     "word": " hier",
+     "start": 1.38,
+     "end": 1.62
+    },
+    {
+     "word": " lernst",
+     "start": 1.62,
+     "end": 1.94
+    },
+    {
+     "word": " du",
+     "start": 1.94,
+     "end": 2.02
+    },
+    {
+     "word": " in",
+     "start": 2.02,
+     "end": 2.14
+    },
+    {
+     "word": " keinem",
+     "start": 2.14,
+     "end": 2.5
+    },
+    {
+     "word": " Kurs.",
+     "start": 2.5,
+     "end": 2.82
+    }
+   ],
+   "fits": [
+    "lern"
+   ],
+   "a": 0.67,
+   "b": 3.17
+  },
+  {
+   "id": "fmxz940n3",
+   "type": "einstieg",
+   "file": "face/clips/fmxz940n3.mp4",
+   "dur": 4.03,
+   "text": "Die meisten verlieren nicht wegen ihrer Strategie.",
+   "words": [
+    {
+     "word": " Die",
+     "start": 0.43,
+     "end": 0.89
+    },
+    {
+     "word": " meisten",
+     "start": 0.89,
+     "end": 1.21
+    },
+    {
+     "word": " verlieren",
+     "start": 1.21,
+     "end": 1.73
+    },
+    {
+     "word": " nicht",
+     "start": 1.73,
+     "end": 1.95
+    },
+    {
+     "word": " wegen",
+     "start": 1.95,
+     "end": 2.21
+    },
+    {
+     "word": " ihrer",
+     "start": 2.21,
+     "end": 2.47
+    },
+    {
+     "word": " Strategie.",
+     "start": 2.47,
+     "end": 3.11
+    }
+   ],
+   "fits": [
+    "markt",
+    "lern"
+   ],
+   "a": 0.28,
+   "b": 3.46
+  },
+  {
+   "id": "fmxz941xu",
+   "type": "einstieg",
+   "file": "face/clips/fmxz941xu.mp4",
+   "dur": 3.23,
+   "text": "Meine ehrliche Bilanz dieser Woche.",
+   "words": [
+    {
+     "word": " Meine",
+     "start": 0.43,
+     "end": 1.05
+    },
+    {
+     "word": " ehrliche",
+     "start": 1.05,
+     "end": 1.45
+    },
+    {
+     "word": " Bilanz",
+     "start": 1.45,
+     "end": 1.89
+    },
+    {
+     "word": " dieser",
+     "start": 1.89,
+     "end": 2.15
+    },
+    {
+     "word": " Woche.",
+     "start": 2.15,
+     "end": 2.39
+    }
+   ],
+   "fits": [
+    "woche"
+   ],
+   "a": 0.28,
+   "b": 2.74
+  },
+  {
+   "id": "fmxz9413q",
+   "type": "einstieg",
+   "file": "face/clips/fmxz9413q.mp4",
+   "dur": 4.7,
+   "text": "Wenn du gerade mit Trading anfängst, dann hör mir jetzt kurz zu.",
+   "words": [
+    {
+     "word": " Wenn",
+     "start": 0.4,
+     "end": 0.88
+    },
+    {
+     "word": " du",
+     "start": 0.88,
+     "end": 0.98
+    },
+    {
+     "word": " gerade",
+     "start": 0.98,
+     "end": 1.3
+    },
+    {
+     "word": " mit",
+     "start": 1.3,
+     "end": 1.46
+    },
+    {
+     "word": " Trading",
+     "start": 1.46,
+     "end": 1.78
+    },
+    {
+     "word": " anfängst,",
+     "start": 1.78,
+     "end": 2.42
+    },
+    {
+     "word": " dann",
+     "start": 2.64,
+     "end": 2.76
+    },
+    {
+     "word": " hör",
+     "start": 2.76,
+     "end": 2.92
+    },
+    {
+     "word": " mir",
+     "start": 2.92,
+     "end": 3.06
+    },
+    {
+     "word": " jetzt",
+     "start": 3.06,
+     "end": 3.28
+    },
+    {
+     "word": " kurz",
+     "start": 3.28,
+     "end": 3.54
+    },
+    {
+     "word": " zu.",
+     "start": 3.54,
+     "end": 3.82
+    }
+   ],
+   "fits": [
+    "markt",
+    "lern"
+   ],
+   "a": 0.25,
+   "b": 4.17
+  },
+  {
+   "id": "fmxz9419c",
+   "type": "einstieg",
+   "file": "face/clips/fmxz9419c.mp4",
+   "dur": 4.1,
+   "text": "Genau diesen Fehler habe ich am Anfang auch immer gemacht.",
+   "words": [
+    {
+     "word": " Genau",
+     "start": 0.4,
+     "end": 1
+    },
+    {
+     "word": " diesen",
+     "start": 1,
+     "end": 1.36
+    },
+    {
+     "word": " Fehler",
+     "start": 1.36,
+     "end": 1.72
+    },
+    {
+     "word": " habe",
+     "start": 1.72,
+     "end": 1.92
+    },
+    {
+     "word": " ich",
+     "start": 1.92,
+     "end": 2.02
+    },
+    {
+     "word": " am",
+     "start": 2.02,
+     "end": 2.14
+    },
+    {
+     "word": " Anfang",
+     "start": 2.14,
+     "end": 2.44
+    },
+    {
+     "word": " auch",
+     "start": 2.44,
+     "end": 2.64
+    },
+    {
+     "word": " immer",
+     "start": 2.64,
+     "end": 2.86
+    },
+    {
+     "word": " gemacht.",
+     "start": 2.86,
+     "end": 3.22
+    }
+   ],
+   "fits": [
+    "lern"
+   ],
+   "a": 0.25,
+   "b": 3.57
+  },
+  {
+   "id": "fmxz943wi",
+   "type": "einstieg",
+   "file": "face/clips/fmxz943wi.mp4",
+   "dur": 6.6,
+   "text": "Es ist wieder einmal Freitag, also Zeit für die Bilanz der Woche. Verluste inklusive.",
+   "words": [
+    {
+     "word": " Es",
+     "start": 0.46,
+     "end": 0.94
+    },
+    {
+     "word": " ist",
+     "start": 0.94,
+     "end": 1.12
+    },
+    {
+     "word": " wieder",
+     "start": 1.12,
+     "end": 1.28
+    },
+    {
+     "word": " einmal",
+     "start": 1.28,
+     "end": 1.58
+    },
+    {
+     "word": " Freitag,",
+     "start": 1.58,
+     "end": 2.2
+    },
+    {
+     "word": " also",
+     "start": 2.34,
+     "end": 2.54
+    },
+    {
+     "word": " Zeit",
+     "start": 2.54,
+     "end": 2.86
+    },
+    {
+     "word": " für",
+     "start": 2.86,
+     "end": 3.12
+    },
+    {
+     "word": " die",
+     "start": 3.12,
+     "end": 3.24
+    },
+    {
+     "word": " Bilanz",
+     "start": 3.24,
+     "end": 3.6
+    },
+    {
+     "word": " der",
+     "start": 3.6,
+     "end": 3.72
+    },
+    {
+     "word": " Woche.",
+     "start": 3.72,
+     "end": 4
+    },
+    {
+     "word": " Verluste",
+     "start": 4.38,
+     "end": 4.94
+    },
+    {
+     "word": " inklusive.",
+     "start": 4.94,
+     "end": 5.54
+    }
+   ],
+   "fits": [
+    "woche",
+    "replay_verlust"
+   ],
+   "a": 0.31,
+   "b": 5.89
+  },
+  {
+   "id": "fmxz94o1h",
+   "type": "einstieg",
+   "file": "face/clips/fmxz94o1h.mp4",
+   "dur": 4.67,
+   "text": "Dieser Trade lief nicht wie erwartet, aber das ist okay.",
+   "words": [
+    {
+     "word": " Dieser",
+     "start": 0.59,
+     "end": 1.17
+    },
+    {
+     "word": " Trade",
+     "start": 1.17,
+     "end": 1.49
+    },
+    {
+     "word": " lief",
+     "start": 1.49,
+     "end": 1.75
+    },
+    {
+     "word": " nicht",
+     "start": 1.75,
+     "end": 1.89
+    },
+    {
+     "word": " wie",
+     "start": 1.89,
+     "end": 2.05
+    },
+    {
+     "word": " erwartet,",
+     "start": 2.05,
+     "end": 2.55
+    },
+    {
+     "word": " aber",
+     "start": 2.97,
+     "end": 3.13
+    },
+    {
+     "word": " das",
+     "start": 3.13,
+     "end": 3.33
+    },
+    {
+     "word": " ist",
+     "start": 3.33,
+     "end": 3.45
+    },
+    {
+     "word": " okay.",
+     "start": 3.45,
+     "end": 3.71
+    }
+   ],
+   "fits": [
+    "markt",
+    "lern"
+   ],
+   "a": 0.44,
+   "b": 4.06
+  },
+  {
+   "id": "fmxz94q4m",
+   "type": "einstieg",
+   "file": "face/clips/fmxz94q4m.mp4",
+   "dur": 6.13,
+   "text": "Ich zeige dir nicht nur die Trades, die funktionieren, sondern auch die, die in den Verlust gehen.",
+   "words": [
+    {
+     "word": " Ich",
+     "start": 0.85,
+     "end": 1.37
+    },
+    {
+     "word": " zeige",
+     "start": 1.37,
+     "end": 1.63
+    },
+    {
+     "word": " dir",
+     "start": 1.63,
+     "end": 1.75
+    },
+    {
+     "word": " nicht",
+     "start": 1.75,
+     "end": 1.89
+    },
+    {
+     "word": " nur",
+     "start": 1.89,
+     "end": 2.05
+    },
+    {
+     "word": " die",
+     "start": 2.05,
+     "end": 2.19
+    },
+    {
+     "word": " Trades,",
+     "start": 2.19,
+     "end": 2.51
+    },
+    {
+     "word": " die",
+     "start": 2.65,
+     "end": 2.67
+    },
+    {
+     "word": " funktionieren,",
+     "start": 2.67,
+     "end": 3.31
+    },
+    {
+     "word": " sondern",
+     "start": 3.45,
+     "end": 3.77
+    },
+    {
+     "word": " auch",
+     "start": 3.77,
+     "end": 4.09
+    },
+    {
+     "word": " die,",
+     "start": 4.09,
+     "end": 4.31
+    },
+    {
+     "word": " die",
+     "start": 4.41,
+     "end": 4.65
+    },
+    {
+     "word": " in",
+     "start": 4.65,
+     "end": 4.77
+    },
+    {
+     "word": " den",
+     "start": 4.77,
+     "end": 4.87
+    },
+    {
+     "word": " Verlust",
+     "start": 4.87,
+     "end": 5.25
+    },
+    {
+     "word": " gehen.",
+     "start": 5.25,
+     "end": 5.45
+    }
+   ],
+   "fits": [
+    "replay_verlust"
+   ],
+   "a": 0.7,
+   "b": 5.8
   }
  ]
 }
