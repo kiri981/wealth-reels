@@ -1,0 +1,25 @@
+{
+ "cover": {"kicker": "TAGESAUSBLICK", "title": "Gold *bärisch* – Mi 23.12.", "chart": "down"},
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Mein Gold-Plan für Mittwoch steht.", "accent": "Hier sind meine Zonen.", "icon": "down"},
+  {"type": "shot", "dur": 4.5, "image": "https://raw.githubusercontent.com/kiri981/wealth-reels/main/outlooks/2026-12-23/1_4h.jpg", "kicker": "4H · RICHTUNG", "time": "4H abwärts – BOS bei 3613.61"},
+  {"type": "shot", "dur": 4.5, "image": "https://raw.githubusercontent.com/kiri981/wealth-reels/main/outlooks/2026-12-23/2_1h.jpg", "kicker": "1H · STRUKTUR", "time": "1H abwärts – Preis im Discount"},
+  {"type": "shot", "dur": 4.5, "image": "https://raw.githubusercontent.com/kiri981/wealth-reels/main/outlooks/2026-12-23/3_15m.jpg", "kicker": "15M · DETAIL", "time": "15m CHOCH nach oben – Gegenbewegung möglich"},
+  {"type": "cards", "dur": 4.6, "title": "Meine Zonen", "items": [
+    {"left": "Supply", "right": "1H FVG · 3597.81 – 3600.35", "hot": true},
+    {"left": "Supply", "right": "4H OB · 3612.14 – 3630.01"},
+    {"left": "Supply", "right": "4H FVG · 3631.63 – 3640.38", "hot": true},
+    {"left": "Demand", "right": "1H OB · 3572.09 – 3593.76"}
+  ]},
+  {"type": "cards", "dur": 4.6, "title": "Liquidität & Termine", "items": [
+    {"left": "Asia H ⬆️", "right": "3630.01"},
+    {"left": "Asia L ⬇️", "right": "3591.43"},
+    {"left": "Tagestief ⬇️", "right": "3567.95"},
+    {"left": "Mi 14:30", "right": "Core PCE & Final GDP", "hot": true}
+  ]},
+  {"type": "words", "dur": 4.8, "kicker": "MEIN PLAN", "text": "Pullback in die 1H FVG, CHOCH auf 5m, Short Richtung 3591.43. 1H-Schluss über 3630.01: Bild ungültig."},
+  {"type": "cta", "dur": 3.0, "title": "Erst die Zone, dann die Bestätigung.", "button": "Kommentiere GOLD"}
+ ]
+}
