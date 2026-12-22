@@ -877,6 +877,559 @@
    "dur": 3.93,
    "a": 0.3,
    "b": 2.4
+  },
+  {
+   "id": "vmxz7yjtz",
+   "type": "einstieg",
+   "file": "face/clips/vmxz7yjtz.mp4",
+   "dur": 4.27,
+   "text": "So bereite ich mich auf den Goldtag morgen vor.",
+   "words": [
+    {
+     "word": " So",
+     "start": 0.78,
+     "end": 1.28
+    },
+    {
+     "word": " bereite",
+     "start": 1.28,
+     "end": 1.72
+    },
+    {
+     "word": " ich",
+     "start": 1.72,
+     "end": 1.96
+    },
+    {
+     "word": " mich",
+     "start": 1.96,
+     "end": 2.2
+    },
+    {
+     "word": " auf",
+     "start": 2.2,
+     "end": 2.44
+    },
+    {
+     "word": " den",
+     "start": 2.44,
+     "end": 2.6
+    },
+    {
+     "word": " Goldtag",
+     "start": 2.6,
+     "end": 3.08
+    },
+    {
+     "word": " morgen",
+     "start": 3.08,
+     "end": 3.36
+    },
+    {
+     "word": " vor.",
+     "start": 3.36,
+     "end": 3.66
+    }
+   ],
+   "fits": [
+    "ausblick",
+    "markt"
+   ],
+   "a": 0.63,
+   "b": 4.01
+  },
+  {
+   "id": "vmxz7yk8e",
+   "type": "einstieg",
+   "file": "face/clips/vmxz7yk8e.mp4",
+   "dur": 4.87,
+   "text": "Bevor der Goldmarkt morgen öffnet, hier ist mein Plan.",
+   "words": [
+    {
+     "word": " Bevor",
+     "start": 0.88,
+     "end": 1.5
+    },
+    {
+     "word": " der",
+     "start": 1.5,
+     "end": 1.62
+    },
+    {
+     "word": " Goldmarkt",
+     "start": 1.62,
+     "end": 2.12
+    },
+    {
+     "word": " morgen",
+     "start": 2.12,
+     "end": 2.44
+    },
+    {
+     "word": " öffnet,",
+     "start": 2.44,
+     "end": 2.86
+    },
+    {
+     "word": " hier",
+     "start": 3.12,
+     "end": 3.26
+    },
+    {
+     "word": " ist",
+     "start": 3.26,
+     "end": 3.42
+    },
+    {
+     "word": " mein",
+     "start": 3.42,
+     "end": 3.6
+    },
+    {
+     "word": " Plan.",
+     "start": 3.6,
+     "end": 3.92
+    }
+   ],
+   "fits": [
+    "ausblick",
+    "markt"
+   ],
+   "a": 0.73,
+   "b": 4.27
+  },
+  {
+   "id": "vmxz7ykp3",
+   "type": "einstieg",
+   "file": "face/clips/vmxz7ykp3.mp4",
+   "dur": 4.87,
+   "text": "Morgen schaue ich bei Gold nur auf diese Zonen.",
+   "words": [
+    {
+     "word": " Morgen",
+     "start": 0.62,
+     "end": 1.22
+    },
+    {
+     "word": " schaue",
+     "start": 1.22,
+     "end": 1.48
+    },
+    {
+     "word": " ich",
+     "start": 1.48,
+     "end": 1.6
+    },
+    {
+     "word": " bei",
+     "start": 1.6,
+     "end": 1.78
+    },
+    {
+     "word": " Gold",
+     "start": 1.78,
+     "end": 2.06
+    },
+    {
+     "word": " nur",
+     "start": 2.06,
+     "end": 2.3
+    },
+    {
+     "word": " auf",
+     "start": 2.3,
+     "end": 2.44
+    },
+    {
+     "word": " diese",
+     "start": 2.44,
+     "end": 2.7
+    },
+    {
+     "word": " Zonen.",
+     "start": 2.7,
+     "end": 3.06
+    }
+   ],
+   "fits": [
+    "ausblick",
+    "markt"
+   ],
+   "a": 0.47,
+   "b": 3.41
+  },
+  {
+   "id": "fmxz7yktn",
+   "type": "einstieg",
+   "file": "face/clips/fmxz7yktn.mp4",
+   "dur": 3.27,
+   "text": "Das ist mein Goldplan für morgen.",
+   "words": [
+    {
+     "word": " Das",
+     "start": 0.82,
+     "end": 1.34
+    },
+    {
+     "word": " ist",
+     "start": 1.34,
+     "end": 1.54
+    },
+    {
+     "word": " mein",
+     "start": 1.54,
+     "end": 1.74
+    },
+    {
+     "word": " Goldplan",
+     "start": 1.74,
+     "end": 2.22
+    },
+    {
+     "word": " für",
+     "start": 2.22,
+     "end": 2.4
+    },
+    {
+     "word": " morgen.",
+     "start": 2.4,
+     "end": 2.66
+    }
+   ],
+   "fits": [
+    "ausblick",
+    "markt"
+   ],
+   "a": 0.67,
+   "b": 3.01
+  },
+  {
+   "id": "fmxz8fye1",
+   "type": "einstieg",
+   "file": "face/clips/fmxz8fye1.mp4",
+   "dur": 4.47,
+   "text": "Neue Woche, neues Glück, das hier ist mein Goldfahrplan.",
+   "words": [
+    {
+     "word": " Neue",
+     "start": 0.75,
+     "end": 1.35
+    },
+    {
+     "word": " Woche,",
+     "start": 1.35,
+     "end": 1.55
+    },
+    {
+     "word": " neues",
+     "start": 1.69,
+     "end": 1.87
+    },
+    {
+     "word": " Glück,",
+     "start": 1.87,
+     "end": 2.15
+    },
+    {
+     "word": " das",
+     "start": 2.49,
+     "end": 2.95
+    },
+    {
+     "word": " hier",
+     "start": 2.95,
+     "end": 3.09
+    },
+    {
+     "word": " ist",
+     "start": 3.09,
+     "end": 3.23
+    },
+    {
+     "word": " mein",
+     "start": 3.23,
+     "end": 3.43
+    },
+    {
+     "word": " Goldfahrplan.",
+     "start": 3.43,
+     "end": 4.07
+    }
+   ],
+   "fits": [
+    "ausblick",
+    "woche",
+    "markt"
+   ],
+   "a": 0.6,
+   "b": 4.42
+  },
+  {
+   "id": "fmxz8g0j2",
+   "type": "einstieg",
+   "file": "face/clips/fmxz8g0j2.mp4",
+   "dur": 3.97,
+   "text": "Diese Woche entscheidet sich bei Gold einiges.",
+   "words": [
+    {
+     "word": " Diese",
+     "start": 0.85,
+     "end": 1.39
+    },
+    {
+     "word": " Woche",
+     "start": 1.39,
+     "end": 1.67
+    },
+    {
+     "word": " entscheidet",
+     "start": 1.67,
+     "end": 2.19
+    },
+    {
+     "word": " sich",
+     "start": 2.19,
+     "end": 2.35
+    },
+    {
+     "word": " bei",
+     "start": 2.35,
+     "end": 2.53
+    },
+    {
+     "word": " Gold",
+     "start": 2.53,
+     "end": 2.79
+    },
+    {
+     "word": " einiges.",
+     "start": 2.79,
+     "end": 3.29
+    }
+   ],
+   "fits": [
+    "woche",
+    "markt"
+   ],
+   "a": 0.7,
+   "b": 3.64
+  },
+  {
+   "id": "fmxz8g0f0",
+   "type": "einstieg",
+   "file": "face/clips/fmxz8g0f0.mp4",
+   "dur": 4.97,
+   "text": "Das hier sind meine wichtigsten Zonen für diese Woche bei Gold.",
+   "words": [
+    {
+     "word": " Das",
+     "start": 0.75,
+     "end": 1.27
+    },
+    {
+     "word": " hier",
+     "start": 1.27,
+     "end": 1.45
+    },
+    {
+     "word": " sind",
+     "start": 1.45,
+     "end": 1.73
+    },
+    {
+     "word": " meine",
+     "start": 1.73,
+     "end": 2.01
+    },
+    {
+     "word": " wichtigsten",
+     "start": 2.01,
+     "end": 2.53
+    },
+    {
+     "word": " Zonen",
+     "start": 2.53,
+     "end": 2.87
+    },
+    {
+     "word": " für",
+     "start": 2.87,
+     "end": 3.09
+    },
+    {
+     "word": " diese",
+     "start": 3.09,
+     "end": 3.31
+    },
+    {
+     "word": " Woche",
+     "start": 3.31,
+     "end": 3.57
+    },
+    {
+     "word": " bei",
+     "start": 3.57,
+     "end": 3.77
+    },
+    {
+     "word": " Gold.",
+     "start": 3.77,
+     "end": 4.05
+    }
+   ],
+   "fits": [
+    "woche",
+    "markt"
+   ],
+   "a": 0.6,
+   "b": 4.4
+  },
+  {
+   "id": "fmxz8ivzt",
+   "type": "einstieg",
+   "file": "face/clips/fmxz8ivzt.mp4",
+   "dur": 4.57,
+   "text": "Gold hat sich gerade stark bewegt. Schau mal.",
+   "words": [
+    {
+     "word": " Gold",
+     "start": 0.66,
+     "end": 1.22
+    },
+    {
+     "word": " hat",
+     "start": 1.22,
+     "end": 1.42
+    },
+    {
+     "word": " sich",
+     "start": 1.42,
+     "end": 1.6
+    },
+    {
+     "word": " gerade",
+     "start": 1.6,
+     "end": 1.88
+    },
+    {
+     "word": " stark",
+     "start": 1.88,
+     "end": 2.26
+    },
+    {
+     "word": " bewegt.",
+     "start": 2.26,
+     "end": 2.74
+    },
+    {
+     "word": " Schau",
+     "start": 2.9,
+     "end": 3.34
+    },
+    {
+     "word": " mal.",
+     "start": 3.34,
+     "end": 3.5
+    }
+   ],
+   "fits": [
+    "markt"
+   ],
+   "a": 0.51,
+   "b": 3.85
+  },
+  {
+   "id": "fmxz8ixum",
+   "type": "einstieg",
+   "file": "face/clips/fmxz8ixum.mp4",
+   "dur": 4.13,
+   "text": "Kurzes Gold-Update, das solltest du wissen.",
+   "words": [
+    {
+     "word": " Kurzes",
+     "start": 0.69,
+     "end": 1.33
+    },
+    {
+     "word": " Gold",
+     "start": 1.33,
+     "end": 1.61
+    },
+    {
+     "word": "-Update,",
+     "start": 1.61,
+     "end": 2.07
+    },
+    {
+     "word": " das",
+     "start": 2.29,
+     "end": 2.59
+    },
+    {
+     "word": " solltest",
+     "start": 2.59,
+     "end": 2.99
+    },
+    {
+     "word": " du",
+     "start": 2.99,
+     "end": 3.09
+    },
+    {
+     "word": " wissen.",
+     "start": 3.09,
+     "end": 3.37
+    }
+   ],
+   "fits": [
+    "markt"
+   ],
+   "a": 0.54,
+   "b": 3.72
+  },
+  {
+   "id": "fmxz8ixyv",
+   "type": "einstieg",
+   "file": "face/clips/fmxz8ixyv.mp4",
+   "dur": 3.97,
+   "text": "Das ist gerade bei Gold passiert.",
+   "words": [
+    {
+     "word": " Das",
+     "start": 0.98,
+     "end": 1.52
+    },
+    {
+     "word": " ist",
+     "start": 1.52,
+     "end": 1.68
+    },
+    {
+     "word": " gerade",
+     "start": 1.68,
+     "end": 2.04
+    },
+    {
+     "word": " bei",
+     "start": 2.04,
+     "end": 2.3
+    },
+    {
+     "word": " Gold",
+     "start": 2.3,
+     "end": 2.56
+    },
+    {
+     "word": " passiert.",
+     "start": 2.56,
+     "end": 2.98
+    }
+   ],
+   "fits": [
+    "markt"
+   ],
+   "a": 0.83,
+   "b": 3.33
   }
  ]
 }
