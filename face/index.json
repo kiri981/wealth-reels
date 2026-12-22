@@ -1,0 +1,882 @@
+{
+ "clips": [
+  {
+   "id": "fmxysdhy3",
+   "type": "einstieg",
+   "fits": [
+    "markt",
+    "ausblick",
+    "replay"
+   ],
+   "file": "face/clips/fmxysdhy3.mp4",
+   "dur": 3.7,
+   "text": "Schau dir das mal bei Gold an.",
+   "words": [
+    {
+     "word": " Schau",
+     "start": 1.04,
+     "end": 1.58
+    },
+    {
+     "word": " dir",
+     "start": 1.58,
+     "end": 1.66
+    },
+    {
+     "word": " das",
+     "start": 1.66,
+     "end": 1.86
+    },
+    {
+     "word": " mal",
+     "start": 1.86,
+     "end": 2.04
+    },
+    {
+     "word": " bei",
+     "start": 2.04,
+     "end": 2.2
+    },
+    {
+     "word": " Gold",
+     "start": 2.2,
+     "end": 2.46
+    },
+    {
+     "word": " an.",
+     "start": 2.46,
+     "end": 2.7
+    }
+   ],
+   "a": 0.89,
+   "b": 3.05
+  },
+  {
+   "id": "fmxysf5aa",
+   "type": "einstieg",
+   "fits": [
+    "markt"
+   ],
+   "file": "face/clips/fmxysf5aa.mp4",
+   "dur": 3.2,
+   "text": "Das passiert gerade bei Gold.",
+   "words": [
+    {
+     "word": " Das",
+     "start": 0.66,
+     "end": 1.22
+    },
+    {
+     "word": " passiert",
+     "start": 1.22,
+     "end": 1.6
+    },
+    {
+     "word": " gerade",
+     "start": 1.6,
+     "end": 1.88
+    },
+    {
+     "word": " bei",
+     "start": 1.88,
+     "end": 2.16
+    },
+    {
+     "word": " Gold.",
+     "start": 2.16,
+     "end": 2.42
+    }
+   ],
+   "a": 0.51,
+   "b": 2.77
+  },
+  {
+   "id": "fmxysgt54",
+   "type": "einstieg",
+   "fits": [
+    "lern"
+   ],
+   "file": "face/clips/fmxysgt54.mp4",
+   "dur": 3.73,
+   "text": "Die meisten machen genau hier einen Fehler.",
+   "words": [
+    {
+     "word": " Die",
+     "start": 0.62,
+     "end": 1.08
+    },
+    {
+     "word": " meisten",
+     "start": 1.08,
+     "end": 1.44
+    },
+    {
+     "word": " machen",
+     "start": 1.44,
+     "end": 1.72
+    },
+    {
+     "word": " genau",
+     "start": 1.72,
+     "end": 2.14
+    },
+    {
+     "word": " hier",
+     "start": 2.14,
+     "end": 2.54
+    },
+    {
+     "word": " einen",
+     "start": 2.54,
+     "end": 2.82
+    },
+    {
+     "word": " Fehler.",
+     "start": 2.82,
+     "end": 3.12
+    }
+   ],
+   "a": 0.47,
+   "b": 3.47
+  },
+  {
+   "id": "fmxyshnca",
+   "type": "einstieg",
+   "fits": [
+    "markt",
+    "lern"
+   ],
+   "file": "face/clips/fmxyshnca.mp4",
+   "dur": 2.97,
+   "text": "Das solltest du heute wissen.",
+   "words": [
+    {
+     "word": " Das",
+     "start": 0.59,
+     "end": 1.13
+    },
+    {
+     "word": " solltest",
+     "start": 1.13,
+     "end": 1.47
+    },
+    {
+     "word": " du",
+     "start": 1.47,
+     "end": 1.59
+    },
+    {
+     "word": " heute",
+     "start": 1.59,
+     "end": 1.83
+    },
+    {
+     "word": " wissen.",
+     "start": 1.83,
+     "end": 2.17
+    }
+   ],
+   "a": 0.44,
+   "b": 2.52
+  },
+  {
+   "id": "vmxysi1ki",
+   "type": "einstieg",
+   "fits": [
+    "ausblick"
+   ],
+   "file": "face/clips/vmxysi1ki.mp4",
+   "dur": 3.4,
+   "text": "So sieht mein Plan für morgen aus.",
+   "words": [
+    {
+     "word": " So",
+     "start": 0.5,
+     "end": 0.98
+    },
+    {
+     "word": " sieht",
+     "start": 0.98,
+     "end": 1.26
+    },
+    {
+     "word": " mein",
+     "start": 1.26,
+     "end": 1.48
+    },
+    {
+     "word": " Plan",
+     "start": 1.48,
+     "end": 1.8
+    },
+    {
+     "word": " für",
+     "start": 1.8,
+     "end": 1.96
+    },
+    {
+     "word": " morgen",
+     "start": 1.96,
+     "end": 2.24
+    },
+    {
+     "word": " aus.",
+     "start": 2.24,
+     "end": 2.58
+    }
+   ],
+   "a": 0.35,
+   "b": 2.93
+  },
+  {
+   "id": "fmxysjx85",
+   "type": "einstieg",
+   "fits": [
+    "replay_verlust"
+   ],
+   "file": "face/clips/fmxysjx85.mp4",
+   "dur": 3.53,
+   "text": "Dieser Trade lief nicht so gut.",
+   "words": [
+    {
+     "word": " Dieser",
+     "start": 0.72,
+     "end": 1.34
+    },
+    {
+     "word": " Trade",
+     "start": 1.34,
+     "end": 1.68
+    },
+    {
+     "word": " lief",
+     "start": 1.68,
+     "end": 2.14
+    },
+    {
+     "word": " nicht",
+     "start": 2.14,
+     "end": 2.28
+    },
+    {
+     "word": " so",
+     "start": 2.28,
+     "end": 2.44
+    },
+    {
+     "word": " gut.",
+     "start": 2.44,
+     "end": 2.72
+    }
+   ],
+   "a": 0.57,
+   "b": 3.07
+  },
+  {
+   "id": "fmxyskygo",
+   "type": "einstieg",
+   "fits": [
+    "woche"
+   ],
+   "file": "face/clips/fmxyskygo.mp4",
+   "dur": 4.1,
+   "text": "Kurz, aber ehrlich, das war meine Woche.",
+   "words": [
+    {
+     "word": " Kurz,",
+     "start": 0.56,
+     "end": 1.28
+    },
+    {
+     "word": " aber",
+     "start": 1.4,
+     "end": 1.64
+    },
+    {
+     "word": " ehrlich,",
+     "start": 1.64,
+     "end": 2
+    },
+    {
+     "word": " das",
+     "start": 2.36,
+     "end": 2.66
+    },
+    {
+     "word": " war",
+     "start": 2.66,
+     "end": 2.9
+    },
+    {
+     "word": " meine",
+     "start": 2.9,
+     "end": 3.12
+    },
+    {
+     "word": " Woche.",
+     "start": 3.12,
+     "end": 3.36
+    }
+   ],
+   "a": 0.41,
+   "b": 3.71
+  },
+  {
+   "id": "fmxyslle5",
+   "type": "einstieg",
+   "fits": [
+    "lern"
+   ],
+   "file": "face/clips/fmxyslle5.mp4",
+   "dur": 3.7,
+   "text": "Das hier hat mir als Anfänger gefehlt.",
+   "words": [
+    {
+     "word": " Das",
+     "start": 0.59,
+     "end": 1.17
+    },
+    {
+     "word": " hier",
+     "start": 1.17,
+     "end": 1.35
+    },
+    {
+     "word": " hat",
+     "start": 1.35,
+     "end": 1.63
+    },
+    {
+     "word": " mir",
+     "start": 1.63,
+     "end": 1.77
+    },
+    {
+     "word": " als",
+     "start": 1.77,
+     "end": 1.97
+    },
+    {
+     "word": " Anfänger",
+     "start": 1.97,
+     "end": 2.35
+    },
+    {
+     "word": " gefehlt.",
+     "start": 2.35,
+     "end": 2.83
+    }
+   ],
+   "a": 0.44,
+   "b": 3.18
+  },
+  {
+   "id": "fmxysm5q3",
+   "type": "einstieg",
+   "fits": [
+    "termin"
+   ],
+   "file": "face/clips/fmxysm5q3.mp4",
+   "dur": 3.47,
+   "text": "Passt bei diesem Termin ganz genau auf.",
+   "words": [
+    {
+     "word": " Passt",
+     "start": 0.62,
+     "end": 1.22
+    },
+    {
+     "word": " bei",
+     "start": 1.22,
+     "end": 1.32
+    },
+    {
+     "word": " diesem",
+     "start": 1.32,
+     "end": 1.64
+    },
+    {
+     "word": " Termin",
+     "start": 1.64,
+     "end": 2.08
+    },
+    {
+     "word": " ganz",
+     "start": 2.08,
+     "end": 2.34
+    },
+    {
+     "word": " genau",
+     "start": 2.34,
+     "end": 2.6
+    },
+    {
+     "word": " auf.",
+     "start": 2.6,
+     "end": 2.98
+    }
+   ],
+   "a": 0.47,
+   "b": 3.33
+  },
+  {
+   "id": "fmxysmlaq",
+   "type": "einstieg",
+   "fits": [
+    "btc"
+   ],
+   "file": "face/clips/fmxysmlaq.mp4",
+   "dur": 4.07,
+   "text": "Bitcoin macht gerade etwas ganz interessantes.",
+   "words": [
+    {
+     "word": " Bitcoin",
+     "start": 0.75,
+     "end": 1.49
+    },
+    {
+     "word": " macht",
+     "start": 1.49,
+     "end": 1.77
+    },
+    {
+     "word": " gerade",
+     "start": 1.77,
+     "end": 2.03
+    },
+    {
+     "word": " etwas",
+     "start": 2.03,
+     "end": 2.39
+    },
+    {
+     "word": " ganz",
+     "start": 2.39,
+     "end": 2.59
+    },
+    {
+     "word": " interessantes.",
+     "start": 2.59,
+     "end": 3.37
+    }
+   ],
+   "a": 0.6,
+   "b": 3.72
+  },
+  {
+   "id": "fmxysn094",
+   "type": "einstieg",
+   "fits": [
+    "lern"
+   ],
+   "file": "face/clips/fmxysn094.mp4",
+   "dur": 3.3,
+   "text": "Das lernst du in keinem Kurs.",
+   "words": [
+    {
+     "word": " Das",
+     "start": 0.66,
+     "end": 1.24
+    },
+    {
+     "word": " lernst",
+     "start": 1.24,
+     "end": 1.62
+    },
+    {
+     "word": " du",
+     "start": 1.62,
+     "end": 1.7
+    },
+    {
+     "word": " in",
+     "start": 1.7,
+     "end": 1.82
+    },
+    {
+     "word": " keinem",
+     "start": 1.82,
+     "end": 2.2
+    },
+    {
+     "word": " Kurs.",
+     "start": 2.2,
+     "end": 2.52
+    }
+   ],
+   "a": 0.51,
+   "b": 2.87
+  },
+  {
+   "id": "fmxysneat",
+   "type": "einstieg",
+   "fits": [
+    "lern"
+   ],
+   "file": "face/clips/fmxysneat.mp4",
+   "dur": 3.2,
+   "text": "Drei Sekunden, die dir Geld sparen.",
+   "words": [
+    {
+     "word": " Drei",
+     "start": 0.27,
+     "end": 0.91
+    },
+    {
+     "word": " Sekunden,",
+     "start": 0.91,
+     "end": 1.41
+    },
+    {
+     "word": " die",
+     "start": 1.47,
+     "end": 1.57
+    },
+    {
+     "word": " dir",
+     "start": 1.57,
+     "end": 1.71
+    },
+    {
+     "word": " Geld",
+     "start": 1.71,
+     "end": 1.95
+    },
+    {
+     "word": " sparen.",
+     "start": 1.95,
+     "end": 2.37
+    }
+   ],
+   "a": 0.12,
+   "b": 2.72
+  },
+  {
+   "id": "fmxysoaaa",
+   "type": "abschluss",
+   "fits": [
+    "markt",
+    "lern",
+    "ausblick",
+    "replay",
+    "woche",
+    "btc",
+    "termin",
+    "replay_verlust"
+   ],
+   "file": "face/clips/fmxysoaaa.mp4",
+   "dur": 4.9,
+   "text": "Kommentiere Gold und ich schicke dir den Link zu meiner kostenlosen Gruppe.",
+   "words": [
+    {
+     "word": " Kommentiere",
+     "start": 0.99,
+     "end": 1.39
+    },
+    {
+     "word": " Gold",
+     "start": 1.39,
+     "end": 1.71
+    },
+    {
+     "word": " und",
+     "start": 1.71,
+     "end": 1.91
+    },
+    {
+     "word": " ich",
+     "start": 1.91,
+     "end": 2.05
+    },
+    {
+     "word": " schicke",
+     "start": 2.05,
+     "end": 2.33
+    },
+    {
+     "word": " dir",
+     "start": 2.33,
+     "end": 2.41
+    },
+    {
+     "word": " den",
+     "start": 2.41,
+     "end": 2.59
+    },
+    {
+     "word": " Link",
+     "start": 2.59,
+     "end": 2.79
+    },
+    {
+     "word": " zu",
+     "start": 2.79,
+     "end": 2.95
+    },
+    {
+     "word": " meiner",
+     "start": 2.95,
+     "end": 3.19
+    },
+    {
+     "word": " kostenlosen",
+     "start": 3.19,
+     "end": 3.79
+    },
+    {
+     "word": " Gruppe.",
+     "start": 3.79,
+     "end": 4.09
+    }
+   ],
+   "a": 0.84,
+   "b": 4.9
+  },
+  {
+   "id": "fmxyspwk0",
+   "type": "abschluss",
+   "fits": [
+    "markt",
+    "ausblick",
+    "replay",
+    "btc",
+    "termin"
+   ],
+   "file": "face/clips/fmxyspwk0.mp4",
+   "dur": 5.57,
+   "text": "Diese Trade Ideen gibt es live in meiner Gruppe. Kommentiere einfach mit Gold.",
+   "words": [
+    {
+     "word": " Diese",
+     "start": 0.46,
+     "end": 1.02
+    },
+    {
+     "word": " Trade",
+     "start": 1.02,
+     "end": 1.34
+    },
+    {
+     "word": " Ideen",
+     "start": 1.34,
+     "end": 1.68
+    },
+    {
+     "word": " gibt",
+     "start": 1.68,
+     "end": 1.86
+    },
+    {
+     "word": " es",
+     "start": 1.86,
+     "end": 2.04
+    },
+    {
+     "word": " live",
+     "start": 2.04,
+     "end": 2.28
+    },
+    {
+     "word": " in",
+     "start": 2.28,
+     "end": 2.44
+    },
+    {
+     "word": " meiner",
+     "start": 2.44,
+     "end": 2.64
+    },
+    {
+     "word": " Gruppe.",
+     "start": 2.64,
+     "end": 2.96
+    },
+    {
+     "word": " Kommentiere",
+     "start": 3.3,
+     "end": 3.78
+    },
+    {
+     "word": " einfach",
+     "start": 3.78,
+     "end": 4.14
+    },
+    {
+     "word": " mit",
+     "start": 4.14,
+     "end": 4.36
+    },
+    {
+     "word": " Gold.",
+     "start": 4.36,
+     "end": 4.6
+    }
+   ],
+   "a": 0.31,
+   "b": 5.5
+  },
+  {
+   "id": "fmxysr6tc",
+   "type": "abschluss",
+   "fits": [
+    "lern"
+   ],
+   "file": "face/clips/fmxysr6tc.mp4",
+   "dur": 4.57,
+   "text": "Speicher dir das jetzt ab und schreibe Gold in die Kommentare.",
+   "words": [
+    {
+     "word": " Speicher",
+     "start": 0.46,
+     "end": 1.08
+    },
+    {
+     "word": " dir",
+     "start": 1.08,
+     "end": 1.2
+    },
+    {
+     "word": " das",
+     "start": 1.2,
+     "end": 1.46
+    },
+    {
+     "word": " jetzt",
+     "start": 1.46,
+     "end": 1.74
+    },
+    {
+     "word": " ab",
+     "start": 1.74,
+     "end": 2.06
+    },
+    {
+     "word": " und",
+     "start": 2.06,
+     "end": 2.28
+    },
+    {
+     "word": " schreibe",
+     "start": 2.28,
+     "end": 2.66
+    },
+    {
+     "word": " Gold",
+     "start": 2.66,
+     "end": 2.86
+    },
+    {
+     "word": " in",
+     "start": 2.86,
+     "end": 3.08
+    },
+    {
+     "word": " die",
+     "start": 3.08,
+     "end": 3.2
+    },
+    {
+     "word": " Kommentare.",
+     "start": 3.2,
+     "end": 3.54
+    }
+   ],
+   "a": 0.31,
+   "b": 4.44
+  },
+  {
+   "id": "fmxysrzzp",
+   "type": "abschluss",
+   "fits": [
+    "markt",
+    "lern",
+    "ausblick",
+    "replay",
+    "woche",
+    "btc",
+    "termin",
+    "replay_verlust"
+   ],
+   "file": "face/clips/fmxysrzzp.mp4",
+   "dur": 3.97,
+   "text": "Mehr davon jeden Tag kostenlos in meiner Gruppe.",
+   "words": [
+    {
+     "word": " Mehr",
+     "start": 0.59,
+     "end": 1.15
+    },
+    {
+     "word": " davon",
+     "start": 1.15,
+     "end": 1.47
+    },
+    {
+     "word": " jeden",
+     "start": 1.47,
+     "end": 1.91
+    },
+    {
+     "word": " Tag",
+     "start": 1.91,
+     "end": 2.21
+    },
+    {
+     "word": " kostenlos",
+     "start": 2.21,
+     "end": 2.85
+    },
+    {
+     "word": " in",
+     "start": 2.85,
+     "end": 2.99
+    },
+    {
+     "word": " meiner",
+     "start": 2.99,
+     "end": 3.23
+    },
+    {
+     "word": " Gruppe.",
+     "start": 3.23,
+     "end": 3.55
+    }
+   ],
+   "a": 0.44,
+   "b": 3.97
+  },
+  {
+   "id": "fmxysu655",
+   "type": "geste",
+   "fits": [
+    "nicken"
+   ],
+   "file": "face/clips/fmxysu655.mp4",
+   "dur": 3.67,
+   "a": 0.3,
+   "b": 2.4
+  },
+  {
+   "id": "fmxysvdsn",
+   "type": "geste",
+   "fits": [
+    "kaffee"
+   ],
+   "file": "face/clips/fmxysvdsn.mp4",
+   "dur": 11.53,
+   "a": 0.3,
+   "b": 2.4
+  },
+  {
+   "id": "fmxyswenm",
+   "type": "geste",
+   "fits": [
+    "zeigen"
+   ],
+   "file": "face/clips/fmxyswenm.mp4",
+   "dur": 3.93,
+   "a": 0.3,
+   "b": 2.4
+  }
+ ]
+}

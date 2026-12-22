@@ -73,9 +73,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         ev.append(f"Dialogue: 0,{ts(s)},{ts(e)},Cap,,0,0,0,,{{\\fad(60,0)\\fscx104\\fscy104\\t(0,120,\\fscx100\\fscy100)}}" + " ".join(parts))
     ev.append(f"Dialogue: 0,{ts(0)},{ts(b - a)},Tag,,0,0,0,,WEALTH CLUB")
     if button:
-        ev.append(f"Dialogue: 1,{ts(0.3)},{ts(b - a)},Btn,,0,0,0,,{{\\fad(200,0)}}  {button}  ")
+        ev.append(f"Dialogue: 1,{ts(0.3)},{ts(b - a + 0.6)},Btn,,0,0,0,,{{\\fad(200,0)}}  {button}  ")
     if disclaimer:
-        ev.append(f"Dialogue: 1,{ts(0.3)},{ts(b - a)},Disc,,0,0,0,,{disclaimer}")
+        ev.append(f"Dialogue: 1,{ts(0.3)},{ts(b - a + 0.6)},Disc,,0,0,0,,{disclaimer}")
     return head + "\n".join(ev) + "\n"
 
 
@@ -85,8 +85,10 @@ def clip(c, gold, out, tmp, disclaimer=None):
     open(sub, "w").write(ass(c["words"], a, b, gold, c.get("button"), disclaimer))
     vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,fps={FPS},"
           f"eq=contrast=1.04:saturation=1.05,unsharp=5:5:0.6,ass={sub}:fontsdir=/usr/share/fonts/opentype/inter")
+    if c.get("button"):   # Abschluss: kurz stehen lassen und weich ausblenden statt hart abzuschneiden
+        vf += f",tpad=stop_mode=clone:stop_duration=0.6,fade=t=out:st={b - a + 0.25}:d=0.35"
     run(["ffmpeg", "-y", "-v", "error", "-ss", str(a), "-to", str(b), "-i", c["src"], "-vf", vf,
-         "-af", "aresample=44100,highpass=f=80,afftdn=nf=-25,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-15:TP=-1.5:LRA=11,afade=t=in:d=0.05",
+         "-af", ("apad=pad_dur=0.6," if c.get("button") else "") + "aresample=44100,highpass=f=80,afftdn=nf=-25,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-15:TP=-1.5:LRA=11,afade=t=in:d=0.05",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", "-ac", "2", out])
 
 
