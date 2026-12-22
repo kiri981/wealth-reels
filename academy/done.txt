@@ -3,3 +3,4 @@ ac02 Marktstruktur komplett
 ac03 Liquidität verstehen
 ac04 Order Blocks richtig handeln
 ac05 Fair Value Gaps bei Gold
+ac06 Risikomanagement für Gold

@@ -1,0 +1,1135 @@
+{
+ "id": "ac06_en",
+ "title": "Risk Management for *Gold*",
+ "yt_title": "Risk Management for Gold – Stop Loss, the 1–2 % Rule, Position Size, Risk-Reward & Daily Limit (XAUUSD)",
+ "thumb": [
+  "RISK MANAGEMENT",
+  "Stop · 1 % · Position Size"
+ ],
+ "thumb_clip": "rm-crv",
+ "tags": [
+  "Gold Trading",
+  "XAUUSD",
+  "Risk Management",
+  "Position Sizing",
+  "Learn Trading",
+  "Risk Reward Ratio",
+  "Stop Loss",
+  "Money Management",
+  "Smart Money",
+  "Trading Psychology"
+ ],
+ "chapters": [
+  {
+   "kind": "intro",
+   "title": "Risk Management for Gold",
+   "segs": [
+    {
+     "say": "Most traders don't fail because of their analysis – they fail because of risk. A single oversized trade can wipe out weeks of solid work. The good news: risk management isn't magic. It's just a few clear rules."
+    },
+    {
+     "say": "In this video you'll learn where your stop belongs, how much to risk per trade, how to calculate your position size on gold – and when to call it a day.",
+     "agenda": [
+      "Stop first, then the entry",
+      "The 1–2 % rule",
+      "Calculating position size",
+      "Risk-reward & daily limit"
+     ]
+    },
+    {
+     "say": "Important up front: this is educational content, not investment advice. Trading involves risk of loss. Practise new strategies on a demo account first.",
+     "disclaimer": true
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "*Stop* first, then the entry",
+   "clip": "rm-stop",
+   "hook": "Where does your stop belong on gold?",
+   "clip_data": {
+    "c": [
+     [
+      56,
+      56.4,
+      53.8,
+      54.2
+     ],
+     [
+      54.2,
+      55.2,
+      53.6,
+      54.9
+     ],
+     [
+      54.9,
+      55.1,
+      52.2,
+      52.6
+     ],
+     [
+      52.6,
+      53,
+      50.4,
+      50.9
+     ],
+     [
+      50.9,
+      52.2,
+      50.6,
+      51.8
+     ],
+     [
+      51.8,
+      52,
+      49.2,
+      49.6
+     ],
+     [
+      49.6,
+      50.3,
+      47.6,
+      49.9
+     ],
+     [
+      49.9,
+      52.8,
+      49.7,
+      52.5
+     ],
+     [
+      52.5,
+      54.6,
+      52.3,
+      54.3
+     ],
+     [
+      54.3,
+      55,
+      53.4,
+      54.6
+     ],
+     [
+      54.6,
+      54.8,
+      52.9,
+      53.2
+     ],
+     [
+      53.2,
+      53.5,
+      51.9,
+      52.3
+     ],
+     [
+      52.3,
+      52.6,
+      50.6,
+      51.4
+     ],
+     [
+      51.4,
+      53.6,
+      51.2,
+      53.4
+     ],
+     [
+      53.4,
+      55.6,
+      53.1,
+      55.3
+     ],
+     [
+      55.3,
+      57.4,
+      55,
+      57.1
+     ]
+    ],
+    "steps": [
+     {
+      "to": 6,
+      "add": {
+       "a": [
+        [
+         5,
+         49.0,
+         "L_LOW"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 7,
+      "add": {
+       "a": [
+        [
+         6,
+         47.4,
+         "Sweep"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "l": [
+        [
+         52.2,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         4,
+         52.4,
+         "CHoCH"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "a": [
+        [
+         11,
+         51.7,
+         "Entry"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "l": [
+        [
+         46.2,
+         "Stop",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "l": [
+        [
+         51.0,
+         "Too tight",
+         "white"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 16,
+      "add": {
+       "a": [
+        [
+         15,
+         57.6,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Rule number one: before you think about profit, decide where your idea is wrong. That's exactly where your stop belongs.",
+     "step": -1
+    },
+    {
+     "say": "Here, gold drops and forms a low.",
+     "step": 0
+    },
+    {
+     "say": "Then a candle spikes below it and closes back above – a liquidity sweep.",
+     "step": 1,
+     "point": "First the *sweep*"
+    },
+    {
+     "say": "A strong impulse breaks the last lower high. That's a change of character, or CHoCH for short.",
+     "step": 2,
+     "point": "Then the *CHoCH*"
+    },
+    {
+     "say": "Price pulls back, and we plan an entry on the retracement.",
+     "step": 3,
+     "point": "Entry on the *pullback*"
+    },
+    {
+     "say": "Where is this trade idea wrong? If price falls back below the sweep low. So the stop goes below that low with a little buffer – not wherever it feels comfortable.",
+     "step": 4,
+     "point": "Stop *below* the sweep low"
+    },
+    {
+     "say": "Many traders prefer a tight stop so the potential loss looks small. But a stop placed inside the normal pullback often just gets taken out.",
+     "step": 5,
+     "point": "Too tight = *noise* hits you"
+    },
+    {
+     "say": "That's exactly what happens here: the tight stop gets hit, yet the actual idea stays valid and price rises. Your stop follows the structure, not the loss you'd like to take.",
+     "step": 6,
+     "point": "Stop by *structure*, not by feel"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "The *1–2 %* rule",
+   "clip": "rm-regel",
+   "hook": "How much should you risk per trade?",
+   "clip_data": {
+    "c": [
+     [
+      44,
+      45.6,
+      43.6,
+      45.3
+     ],
+     [
+      45.3,
+      47.4,
+      45,
+      47.1
+     ],
+     [
+      47.1,
+      49.8,
+      46.8,
+      49.5
+     ],
+     [
+      49.5,
+      52.4,
+      49.2,
+      52
+     ],
+     [
+      52,
+      52.6,
+      50.4,
+      50.8
+     ],
+     [
+      50.8,
+      51.2,
+      49.6,
+      50.1
+     ],
+     [
+      50.1,
+      50.5,
+      48.2,
+      48.6
+     ],
+     [
+      48.6,
+      48.9,
+      46.2,
+      46.6
+     ],
+     [
+      46.6,
+      47.2,
+      44.8,
+      45.2
+     ],
+     [
+      45.2,
+      46,
+      44.4,
+      45.7
+     ],
+     [
+      45.7,
+      47.8,
+      45.5,
+      47.5
+     ],
+     [
+      47.5,
+      48,
+      46.6,
+      47.2
+     ],
+     [
+      47.2,
+      50.2,
+      47,
+      49.9
+     ],
+     [
+      49.9,
+      52.8,
+      49.6,
+      52.5
+     ]
+    ],
+    "steps": [
+     {
+      "to": 5,
+      "add": {
+       "a": [
+        [
+         3,
+         52.6,
+         "L_HIGH"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 6,
+      "add": {
+       "l": [
+        [
+         50,
+         "Entry",
+         "green"
+        ],
+        [
+         47,
+         "Stop",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {
+       "a": [
+        [
+         7,
+         46.0,
+         "Stop hit"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {}
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         53.0,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Now for the most important number in trading: how much of your account do you put on the line per trade?",
+     "step": -1
+    },
+    {
+     "say": "Gold climbs cleanly here and then pulls back.",
+     "step": 0
+    },
+    {
+     "say": "We plan a buy. The distance between entry and stop is our risk. The rule: this loss should be no more than one to two percent of your account.",
+     "step": 1,
+     "point": "Max. *1–2 %* risk per trade"
+    },
+    {
+     "say": "And this trade goes wrong – the stop is hit. With a ten thousand dollar account and one percent risk, that's one hundred dollars. Annoying, but manageable.",
+     "step": 2,
+     "point": "1 % of $10,000 = *$100*"
+    },
+    {
+     "say": "Why so little? Because losing streaks are normal. Ten losses in a row at one percent each cost you just under ten percent. At ten percent per trade, it would be around sixty-five percent – and hardly any account recovers from that.",
+     "step": 3,
+     "point": "10 losses: *−10 %* vs. *−65 %*"
+    },
+    {
+     "say": "Later on, the market does turn higher here. If you kept your risk small, you're still in the game and can approach the next trade idea calmly.",
+     "step": 4,
+     "point": "Small risk = *still in the game*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Calculating *position size*",
+   "clip": "rm-groesse",
+   "hook": "Gold position size in 3 steps",
+   "clip_data": {
+    "c": [
+     [
+      60,
+      60.4,
+      57.6,
+      58
+     ],
+     [
+      58,
+      58.3,
+      55.2,
+      55.6
+     ],
+     [
+      55.6,
+      57.2,
+      55.3,
+      56.9
+     ],
+     [
+      56.9,
+      57.1,
+      53.6,
+      54
+     ],
+     [
+      54,
+      54.3,
+      51.2,
+      51.6
+     ],
+     [
+      51.6,
+      53.4,
+      51.3,
+      53.1
+     ],
+     [
+      53.1,
+      55.2,
+      52.8,
+      54.9
+     ],
+     [
+      54.9,
+      56.6,
+      54.6,
+      56.2
+     ],
+     [
+      56.2,
+      56.4,
+      54.4,
+      54.7
+     ],
+     [
+      54.7,
+      55,
+      52.6,
+      53
+     ],
+     [
+      53,
+      53.3,
+      50.4,
+      50.8
+     ],
+     [
+      50.8,
+      52,
+      50.5,
+      51.7
+     ],
+     [
+      51.7,
+      51.9,
+      48.6,
+      49
+     ],
+     [
+      49,
+      49.3,
+      46.8,
+      47.2
+     ],
+     [
+      47.2,
+      47.6,
+      45,
+      45.4
+     ]
+    ],
+    "steps": [
+     {
+      "to": 8,
+      "add": {}
+     },
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         8,
+         54.2,
+         "Entry"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "l": [
+        [
+         57.4,
+         "Stop",
+         "red"
+        ]
+       ],
+       "z": [
+        [
+         8,
+         12,
+         55,
+         57.4,
+         "$10 distance",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {}
+     },
+     {
+      "to": 9,
+      "add": {}
+     },
+     {
+      "to": 15,
+      "add": {
+       "a": [
+        [
+         14,
+         44.8,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "The one to two percent rule only works if your position size matches your stop. And that's easier than it sounds.",
+     "step": -1
+    },
+    {
+     "say": "Gold drops, pulls back and runs into a selling zone.",
+     "step": 0
+    },
+    {
+     "say": "We plan a sell here and set our entry.",
+     "step": 1,
+     "point": "Step 1: set the *entry*"
+    },
+    {
+     "say": "The stop goes above the last high. In our example, the distance between entry and stop is ten dollars.",
+     "step": 2,
+     "point": "Step 2: measure the *stop distance*"
+    },
+    {
+     "say": "Now the math: risk in dollars divided by stop distance times the value per dollar move. With many brokers, one lot of gold is one hundred ounces – so a one dollar move is worth one hundred dollars per lot. Always check this with your broker.",
+     "step": 3,
+     "point": "Step 3: risk *÷* (distance × value)"
+    },
+    {
+     "say": "With one hundred dollars of risk, that means one hundred divided by ten times one hundred – so zero point one lots. If the stop were twenty dollars away, it would be just zero point zero five lots. The risk stays the same.",
+     "step": 4,
+     "point": "$100 ÷ (10 × 100) = *0.1 lot*"
+    },
+    {
+     "say": "Here, price falls afterwards. But whatever the outcome, you know in advance what the trade costs you in the worst case. Only during major news can price jump past your stop.",
+     "step": 5,
+     "point": "Wider stop = *smaller* position"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Risk-reward *ratio*",
+   "clip": "rm-crv",
+   "hook": "Risk-reward: why 1:2 matters so much",
+   "clip_data": {
+    "c": [
+     [
+      47,
+      49.2,
+      46.8,
+      48.9
+     ],
+     [
+      48.9,
+      51.6,
+      48.6,
+      51.3
+     ],
+     [
+      51.3,
+      54.2,
+      51,
+      53.8
+     ],
+     [
+      53.8,
+      54,
+      52.2,
+      52.5
+     ],
+     [
+      52.5,
+      52.8,
+      50.6,
+      51
+     ],
+     [
+      51,
+      51.4,
+      49.4,
+      49.8
+     ],
+     [
+      49.8,
+      50.6,
+      48.6,
+      50.3
+     ],
+     [
+      50.3,
+      50.8,
+      49.6,
+      50.1
+     ],
+     [
+      50.1,
+      51.8,
+      49.9,
+      51.5
+     ],
+     [
+      51.5,
+      51.9,
+      50.8,
+      51.2
+     ],
+     [
+      51.2,
+      52.9,
+      51,
+      52.6
+     ],
+     [
+      52.6,
+      53.4,
+      52.1,
+      53.1
+     ],
+     [
+      53.1,
+      54.3,
+      52.8,
+      54.1
+     ],
+     [
+      54.1,
+      54.5,
+      53.3,
+      53.7
+     ]
+    ],
+    "steps": [
+     {
+      "to": 3,
+      "add": {
+       "a": [
+        [
+         2,
+         54.4,
+         "L_HIGH"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {
+       "a": [
+        [
+         7,
+         49.4,
+         "Entry"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {
+       "z": [
+        [
+         7,
+         12,
+         48,
+         50,
+         "Risk 1R",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {
+       "z": [
+        [
+         7,
+         12,
+         50,
+         54,
+         "Reward 2R",
+         "green"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {}
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         12,
+         54.5,
+         "Target"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "You now know your risk. But is the trade even worth it? That's what the risk-reward ratio tells you.",
+     "step": -1
+    },
+    {
+     "say": "Gold rises and forms a high. That's where our target will be later.",
+     "step": 0
+    },
+    {
+     "say": "Price pulls back, and we plan a buy.",
+     "step": 1,
+     "point": "Buy after the *pullback*"
+    },
+    {
+     "say": "The distance to the stop is one R – one unit of risk.",
+     "step": 2,
+     "point": "Distance to stop = *1R*"
+    },
+    {
+     "say": "The target at the previous high is two R away. That's a risk-reward ratio of one to two.",
+     "step": 3,
+     "point": "Target at the high = *2R*, so *1:2*"
+    },
+    {
+     "say": "Why this matters: at one to two, you mathematically only need to win one trade in three to break even before costs. So you don't have to be right all the time.",
+     "step": 4,
+     "point": "Mathematically, *1 in 3* is enough"
+    },
+    {
+     "say": "Important: the target comes from the chart – a high or a zone – not from wishful thinking. If there's no sensible target with at least one to two, you skip the trade.",
+     "step": 5,
+     "point": "No *1:2*? *Skip* the trade"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "The *daily loss* limit",
+   "clip": "rm-tageslimit",
+   "hook": "After 2 losses: why you should stop",
+   "clip_data": {
+    "c": [
+     [
+      50,
+      51.4,
+      49.6,
+      51
+     ],
+     [
+      51,
+      52.6,
+      50.8,
+      52.3
+     ],
+     [
+      52.3,
+      52.5,
+      49.8,
+      50.2
+     ],
+     [
+      50.2,
+      50.8,
+      49,
+      49.4
+     ],
+     [
+      49.4,
+      49.7,
+      47.8,
+      48.2
+     ],
+     [
+      48.2,
+      50.6,
+      48,
+      50.4
+     ],
+     [
+      50.4,
+      51.2,
+      49.9,
+      50.6
+     ],
+     [
+      50.6,
+      51,
+      49.4,
+      49.8
+     ],
+     [
+      49.8,
+      51.6,
+      49.6,
+      51.3
+     ],
+     [
+      51.3,
+      51.5,
+      50,
+      50.3
+     ],
+     [
+      50.3,
+      50.9,
+      49.2,
+      49.5
+     ],
+     [
+      49.5,
+      51.4,
+      49.3,
+      51.1
+     ],
+     [
+      51.1,
+      51.6,
+      50.2,
+      50.6
+     ],
+     [
+      50.6,
+      51.2,
+      49.7,
+      50.9
+     ]
+    ],
+    "steps": [
+     {
+      "to": 2,
+      "add": {
+       "a": [
+        [
+         1,
+         52.8,
+         "Trade 1"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 3,
+      "add": {
+       "a": [
+        [
+         2,
+         49.6,
+         "Stop"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 5,
+      "add": {
+       "a": [
+        [
+         4,
+         47.6,
+         "Trade 2"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 6,
+      "add": {
+       "a": [
+        [
+         5,
+         50.8,
+         "Stop"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         8,
+         51.8,
+         "Pause"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         12,
+         51.8,
+         "No trend"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "The last rule protects you from your most dangerous opponent: yourself on a bad day.",
+     "step": -1
+    },
+    {
+     "say": "The market is moving sideways. A breakout to the upside looks good – trade one.",
+     "step": 0
+    },
+    {
+     "say": "But the breakout fails, and the stop is hit.",
+     "step": 1,
+     "point": "Trade 1: *stopped out*"
+    },
+    {
+     "say": "Shortly after, gold breaks to the downside – trade two, a sell this time.",
+     "step": 2
+    },
+    {
+     "say": "That one turns too – second stop. Right now comes the urge to win the money back immediately. That's called revenge trading.",
+     "step": 3,
+     "point": "Trade 2: *stopped out* – urge for *revenge*"
+    },
+    {
+     "say": "That's why you set a daily limit in advance, for example two losses or three percent per day.",
+     "step": 4,
+     "point": "Limit: *2 losses* or *3 %*"
+    },
+    {
+     "say": "Once it's reached, you're done for the day – no matter how good the next setup looks. Here, the market stays without a clear trend. Taking a break protects your account and your head.",
+     "step": 5,
+     "point": "Limit reached = *done for today*"
+    }
+   ]
+  },
+  {
+   "kind": "remember",
+   "title": "*Remember*",
+   "cards": [
+    [
+     "Before",
+     "Stop, size, *target* set"
+    ],
+    [
+     "Limit",
+     "*Break* until tomorrow"
+    ]
+   ],
+   "segs": [
+    {
+     "say": "So remember:",
+     "card": -1
+    },
+    {
+     "say": "Before every trade, your stop, position size and target are set – not afterwards.",
+     "card": 0
+    },
+    {
+     "say": "And once your daily limit is reached, you take a break until tomorrow.",
+     "card": 1
+    }
+   ]
+  },
+  {
+   "kind": "summary",
+   "title": "The *summary*",
+   "hook": "Risk management for gold in 5 rules",
+   "segs": [
+    {
+     "say": "Let's sum up.",
+     "bullet": null
+    },
+    {
+     "say": "Your stop belongs where your idea is wrong – beyond the structure.",
+     "bullet": "Stop beyond the structure"
+    },
+    {
+     "say": "Per trade, you risk no more than one to two percent of your account.",
+     "bullet": "Max. 1–2 % per trade"
+    },
+    {
+     "say": "Your position size comes from your risk and your stop distance.",
+     "bullet": "Size = risk ÷ stop distance"
+    },
+    {
+     "say": "A trade should offer a risk-reward ratio of at least one to two.",
+     "bullet": "At least 1:2"
+    },
+    {
+     "say": "And a fixed daily limit protects you from revenge trading.",
+     "bullet": "Daily limit instead of revenge trading"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "Wealth Club",
+   "segs": [
+    {
+     "say": "If you want to see how we mark the stop, target and risk on every trade idea: join our free gold group on Telegram – the link is in the description. You'll also find our bootcamp with fifty-five lessons and daily trade ideas there. See you in the next video!"
+    }
+   ]
+  }
+ ],
+ "lang": "en"
+}
