@@ -1,12 +1,14 @@
 """Reel mit Kevins echtem Gesicht: Einstieg + Gesten (ohne Ton) + Abschluss um den automatisch erzeugten Inhalt.
 
-python3 face_reel.py <spec.json> <out.mp4> <art> [--chart <clip-url-oder-datei>] [--words <stt.json>]
+python3 face_reel.py <spec.json> <out.mp4> <art> [--chart <clip-url-oder-datei>] [--words <stt.json>] [--trial]
   art: markt | lern | ausblick | replay | replay_verlust | woche | btc | termin
 
 Erzeugt:
   <out>.mp4         Feed-Fassung (Instagram, TikTok, Threads, Bluesky, Discord, Telegram) – mit Gesicht
   <out>_yt.mp4      YouTube-Shorts-Fassung (dasselbe + goldene Titelleiste)
   <out>_cover.jpg   Titelbild (wie bisher aus spec "cover")
+  <out>_trial.mp4   (nur mit --trial) zweite Fassung fürs Instagram-Testreel: anderer Einstieg/Abschluss/Gesten/Musik/Ausschnitt
+  <out>_trial_cover.jpg  Titelbild dazu (Kevins Gesicht)
   <out>_lib.mp4     Bibliotheks-Fassung OHNE Gesicht (Bootcamp-Bibliothek; Partner bekommen ohnehin eigene Varianten aus der Spec)
 Kein Gesichts-Clip passend/vorhanden -> normales Reel wie bisher (factory2), nichts geht verloren.
 
@@ -27,11 +29,11 @@ def dur(f):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout.strip())
 
 
-def pick(clips, typ, art, usage):
-    c = [x for x in clips if x["type"] == typ and (art in x.get("fits", []) or typ == "geste")]
+def pick(clips, typ, art, usage, skip=()):
+    c = [x for x in clips if x["type"] == typ and x["id"] not in skip and (art in x.get("fits", []) or typ == "geste")]
     if not c and typ != "geste":
         base = art.split("_")[0]
-        c = [x for x in clips if x["type"] == typ and base in x.get("fits", [])]
+        c = [x for x in clips if x["type"] == typ and x["id"] not in skip and base in x.get("fits", [])]
     if not c: return None
     c.sort(key=lambda x: (usage.get(x["id"], 0), random.random()))
     return c[0]
@@ -87,6 +89,24 @@ def main():
     usage[intro["id"]] = usage[outro["id"]] = int(time.time())
     json.dump(usage, open(up, "w"), indent=1)
     print(f"Gesicht: {intro['text']!r} … {outro['text']!r} · Zwischenschnitte {len(cuts)}" + (" (inkl. Chart-Clip)" if chart else ""))
+    # 4) --trial: zweite, echt andere Fassung fürs Instagram-Testreel (Nicht-Follower): anderer Einstieg, anderer Abschluss
+    #    (falls vorhanden), andere Gesten, andere Musik, anderer Bildausschnitt, eigenes Titelbild (Kevins Gesicht statt Grafik).
+    if "--trial" in a:
+        i2 = pick(idx, "einstieg", art, usage, skip=(intro["id"],))
+        o2 = pick(idx, "abschluss", art, usage, skip=(outro["id"],)) or outro
+        if not i2:
+            print("Testreel: kein zweiter passender Einstieg – keine Testreel-Fassung")
+        else:
+            used = {c["src"] for c in cuts}
+            g2 = [x for x in gest if os.path.join(REPO, x["file"]) not in used] or gest
+            cuts2 = [c for c in cuts if c["src"] == chart] + [{"src": os.path.join(REPO, g["file"]), "a": g.get("a", 0.3), "len": 1.8, "at": round(L * s_, 2)}
+                                                              for s_, g in zip(slots, g2)]
+            m2 = random.choice([m for m in ["chill", "lofi", "drive"] if m != J["music"]])
+            J2 = {**J, "intro": W(i2), "outro": {**W(o2), "button": "Kommentiere GOLD"}, "music": m2, "cutaways": cuts2}
+            subprocess.run([sys.executable, os.path.join(HERE, "face_wrap.py"), body, base + "_trial.mp4", json.dumps(J2)], check=True)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "0.9", "-i", base + "_trial.mp4", "-frames:v", "1", "-q:v", "3", base + "_trial_cover.jpg"], check=True)
+            usage[i2["id"]] = usage[o2["id"]] = int(time.time()); json.dump(usage, open(up, "w"), indent=1)
+            print(f"Testreel: {i2['text']!r} … {o2['text']!r} · Musik {m2}")
     shutil.rmtree(tmp, ignore_errors=True)
 
 
