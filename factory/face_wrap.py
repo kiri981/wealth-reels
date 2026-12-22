@@ -35,7 +35,7 @@ def ts(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-def ass(words, a, b, gold, button=None, disclaimer=None):
+def ass(words, a, b, gold, button=None, disclaimer=None, tag="WEALTH CLUB"):
     """Untertitel-Datei für einen Clip (Zeiten relativ zum Schnitt a)."""
     head = f"""[Script Info]
 ScriptType: v4.00+
@@ -71,7 +71,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             clean = t.strip(".,!?").lower()
             parts.append(("{\\c" + GOLD + "}" + t + "{\\c" + WHITE + "}") if clean in gold else t)
         ev.append(f"Dialogue: 0,{ts(s)},{ts(e)},Cap,,0,0,0,,{{\\fad(60,0)\\fscx104\\fscy104\\t(0,120,\\fscx100\\fscy100)}}" + " ".join(parts))
-    ev.append(f"Dialogue: 0,{ts(0)},{ts(b - a)},Tag,,0,0,0,,WEALTH CLUB")
+    ev.append(f"Dialogue: 0,{ts(0)},{ts(b - a)},Tag,,0,0,0,,{tag}")
     if button:
         ev.append(f"Dialogue: 1,{ts(0.3)},{ts(b - a + 0.6)},Btn,,0,0,0,,{{\\fad(200,0)}}  {button}  ")
     if disclaimer:
@@ -79,10 +79,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     return head + "\n".join(ev) + "\n"
 
 
-def clip(c, gold, out, tmp, disclaimer=None):
+def clip(c, gold, out, tmp, disclaimer=None, tag="WEALTH CLUB"):
     a, b = c["a"], c["b"]
     sub = os.path.join(tmp, os.path.basename(out) + ".ass")
-    open(sub, "w").write(ass(c["words"], a, b, gold, c.get("button"), disclaimer))
+    open(sub, "w").write(ass(c["words"], a, b, gold, c.get("button"), disclaimer, tag))
     vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,fps={FPS},"
           f"eq=contrast=1.04:saturation=1.05,unsharp=5:5:0.6,ass={sub}:fontsdir=/usr/share/fonts/opentype/inter")
     if c.get("button"):   # Abschluss: kurz stehen lassen und weich ausblenden statt hart abzuschneiden
@@ -97,8 +97,8 @@ def main():
     gold = [g.lower() for g in J.get("gold", ["gold"])]
     with tempfile.TemporaryDirectory() as tmp:
         i_f, o_f, b_f = [os.path.join(tmp, n) for n in ("i.mp4", "o.mp4", "b.mp4")]
-        clip(J["intro"], gold, i_f, tmp)
-        clip(J["outro"], gold, o_f, tmp, J.get("disclaimer", "Keine Anlageberatung."))
+        clip(J["intro"], gold, i_f, tmp, tag=J.get("tag", "WEALTH CLUB"))
+        clip(J["outro"], gold, o_f, tmp, J.get("disclaimer", "Keine Anlageberatung."), tag=J.get("tag", "WEALTH CLUB"))
         ba, bb = J.get("body_a", 0), J.get("body_b", dur(body))
         keep = bool(J.get("body_audio"))   # Reel mit Sprecherstimme: Ton des Reels behalten
         # Zwischenschnitte (Gesten-Clips): IMMER ohne Ton, liegen über dem Bild, die Stimme läuft weiter
