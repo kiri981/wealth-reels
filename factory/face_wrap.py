@@ -83,7 +83,10 @@ def clip(c, gold, out, tmp, disclaimer=None, tag="WEALTH CLUB"):
     a, b = c["a"], c["b"]
     sub = os.path.join(tmp, os.path.basename(out) + ".ass")
     open(sub, "w").write(ass(c["words"], a, b, gold, c.get("button"), disclaimer, tag))
-    vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,fps={FPS},"
+    z = float(c.get("zoom", 1.0))   # leichter, wechselnder Bildausschnitt (1.00–1.10) – echte Abwechslung fürs Auge, kein Trick
+    zw, zh = int(W * z) // 2 * 2, int(H * z) // 2 * 2
+    ox, oy = int((zw - W) * c.get("ox", 0.5)), int((zh - H) * c.get("oy", 0.35))
+    vf = (f"scale={zw}:{zh}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}:{ox}:{oy},setsar=1,fps={FPS},"
           f"eq=contrast=1.04:saturation=1.05,unsharp=5:5:0.6,ass={sub}:fontsdir=/usr/share/fonts/opentype/inter")
     if c.get("button"):   # Abschluss: kurz stehen lassen und weich ausblenden statt hart abzuschneiden
         vf += f",tpad=stop_mode=clone:stop_duration=0.6,fade=t=out:st={b - a + 0.25}:d=0.35"

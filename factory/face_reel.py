@@ -75,9 +75,10 @@ def main():
     for s, g in zip(slots, gest):
         cuts.append({"src": os.path.join(REPO, g["file"]), "a": g.get("a", 0.3), "len": 1.8, "at": round(L * s, 2)})
         usage[g["id"]] = int(time.time())
-    W = lambda c: dict(src=os.path.join(REPO, c["file"]), words=c["words"], a=c["a"], b=c["b"])
+    V = lambda: dict(zoom=round(random.uniform(1.0, 1.1), 3), ox=round(random.uniform(0.3, 0.7), 2), oy=round(random.uniform(0.2, 0.5), 2))
+    W = lambda c: dict(src=os.path.join(REPO, c["file"]), words=c["words"], a=c["a"], b=c["b"], **V())
     J = {"intro": W(intro), "outro": {**W(outro), "button": "Kommentiere GOLD"}, "body_a": ba, "body_b": bb, "body_audio": True,
-         "music": spec.get("music", "chill"), "gold": ["gold", "kostenlosen", "kostenlos", "kommentare", "bitcoin"], "cutaways": cuts}
+         "music": spec.get("music") or random.choice(["chill", "lofi", "drive"]), "gold": ["gold", "kostenlosen", "kostenlos", "kommentare", "bitcoin"], "cutaways": cuts}
     subprocess.run([sys.executable, os.path.join(HERE, "face_wrap.py"), body, out, json.dumps(J)], check=True)
     # 3) YouTube-Fassung: goldene Titelleiste über das ganze Video
     if spec.get("cover"):
