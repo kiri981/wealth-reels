@@ -1,0 +1,13 @@
+{
+ "caption": "Verlust kassiert – und sofort der nächste Trade? 😤\n\nDas nennt man Revenge-Trading: Du willst das Geld zurück, nicht den besten Trade. So durchbrichst du den Kreislauf.\n\n📌 Speicher dir das\n\n💬 Kommentiere GOLD und ich schick dir den Link zur kostenlosen Gold-Community.\n\nKeine Anlageberatung.\n\n#gold #xauusd #tradingpsychologie #trading #tradingdeutsch",
+ "slides": [
+  {"type": "cover", "pill": "PSYCHOLOGIE · NACH DEM VERLUST", "title": "Revenge-Trading: So *stoppst* du es", "sub": "4 Schritte, wenn du das Geld sofort zurückholen willst.", "chart": "spike", "tag": "Nach dem Stop"},
+  {"type": "text", "title": "Was ist *Revenge-Trading*?", "body": "Nach einem Verlust steigst du sofort wieder ein – oft größer und ohne Plan. Nicht das Setup entscheidet, sondern Ärger und der Wunsch, den Verlust auszugleichen."},
+  {"type": "step", "n": 1, "label": "SCHRITT", "title": "*Pause* nach dem Stop", "body": "Steh auf, schließ den Chart für 15–30 Minuten. Mit Puls auf 180 triffst du keine guten Entscheidungen.", "quote": "Erst runterkommen, dann weiterdenken."},
+  {"type": "step", "n": 2, "label": "SCHRITT", "title": "Verlust *akzeptieren*", "body": "Ein Stop ist Teil des Plans, kein persönliches Scheitern. Auch gute Setups gehen regelmäßig schief.", "chart": "sweep", "tag": "Stop ausgelöst"},
+  {"type": "step", "n": 3, "label": "SCHRITT", "title": "*Nie* größer werden", "body": "Wer nach einem Verlust die Position verdoppelt, macht aus einem kleinen Minus schnell ein großes. Risiko pro Trade bleibt gleich.", "quote": "Gleiches Risiko – egal, was vorher war."},
+  {"type": "step", "n": 4, "label": "SCHRITT", "title": "Feste *Tagesgrenze*", "body": "Lege vorher fest: nach z. B. zwei Verlusten ist Schluss für heute. Die Regel entscheidet, nicht dein Gefühl.", "quote": "Morgen ist der Markt auch noch da."},
+  {"type": "list", "title": "*Merke* dir", "items": ["Nach dem Stop: Pause", "Verluste gehören dazu", "Nie die Position erhöhen", "Tagesgrenze vorher festlegen"]},
+  {"type": "cta", "title": "Willst du meine *Gold-Setups* live?", "body": "Jeden Tag Briefing, Lern-Reels und Trade-Ideen mit Entry, Stop und Ziel.", "button": "Kommentiere GOLD"}
+ ]
+}
