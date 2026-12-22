@@ -97,7 +97,7 @@ def main():
     gold = [g.lower() for g in J.get("gold", ["gold"])]
     with tempfile.TemporaryDirectory() as tmp:
         i_f, o_f, b_f = [os.path.join(tmp, n) for n in ("i.mp4", "o.mp4", "b.mp4")]
-        clip(J["intro"], gold, i_f, tmp, tag=J.get("tag", "WEALTH CLUB"))
+        if J.get("intro"): clip(J["intro"], gold, i_f, tmp, tag=J.get("tag", "WEALTH CLUB"))
         clip(J["outro"], gold, o_f, tmp, J.get("disclaimer", "Keine Anlageberatung."), tag=J.get("tag", "WEALTH CLUB"))
         ba, bb = J.get("body_a", 0), J.get("body_b", dur(body))
         keep = bool(J.get("body_audio"))   # Reel mit Sprecherstimme: Ton des Reels behalten
@@ -116,9 +116,9 @@ def main():
         cmd += ["-map", "0:a"] if keep else ["-map", f"{len(cuts) + 1}:a", "-shortest"]
         cmd += ["-t", str(bb - ba), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", "-ac", "2", b_f]
         run(cmd)
-        di, db, do = dur(i_f), dur(b_f), dur(o_f)
+        di, db, do = (dur(i_f) if J.get("intro") else 0.0), dur(b_f), dur(o_f)
         total = di + db + do
-        lst = os.path.join(tmp, "l.txt"); open(lst, "w").write("".join(f"file '{f}'\n" for f in (i_f, b_f, o_f)))
+        lst = os.path.join(tmp, "l.txt"); open(lst, "w").write("".join(f"file '{f}'\n" for f in ((i_f,) if J.get("intro") else ()) + (b_f, o_f)))
         cat = os.path.join(tmp, "cat.mp4")
         run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", cat])
         mus = os.path.join(tmp, "m.wav")
