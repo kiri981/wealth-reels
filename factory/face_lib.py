@@ -38,7 +38,7 @@ def main():
     done, skip = [], []
     for r in rows:
         cap = (r.get("caption") or "").lower()
-        typ = "abschluss" if re.search(r"abschluss|outro|ende|cta", cap) else "geste" if re.search(r"geste|nick|zeig|broll", cap) else "chart" if "chart" in cap else "einstieg"
+        typ = "abschluss" if re.search(r"abschluss|outro|ende|cta|zako", cap) else "geste" if re.search(r"gest|nick|zeig|broll", cap) else "chart" if "chart" in cap else "einstieg"
         if typ == "chart": continue
         f = os.path.join(lib, "clips", r["id"] + ".mp4")
         urllib.request.urlretrieve(r["img"], f)
