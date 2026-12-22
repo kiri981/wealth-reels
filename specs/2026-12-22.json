@@ -1,0 +1,97 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Gold rutscht *weiter* ab",
+  "chart": "down"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Gold rutscht weiter ab.",
+   "accent": "Der Grund liegt nicht beim Gold.",
+   "icon": "down"
+  },
+  {
+   "type": "counter",
+   "dur": 3.6,
+   "label": "Gold gestern (Montag)",
+   "from": 0,
+   "to": -0.73,
+   "decimals": 2,
+   "suffix": " %",
+   "color": "red",
+   "sub": "3.638 $ · Quelle: USAGOLD, 21.12."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "Die Treiber",
+   "items": [
+    {
+     "left": "9. Dez.",
+     "right": "Fed erhöht Zinsen",
+     "hot": true
+    },
+    {
+     "left": "2027",
+     "right": "Weitere Erhöhungen erwartet"
+    },
+    {
+     "left": "Dollar",
+     "right": "8. Wochenplus in Folge"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "dur": 3.4,
+   "label": "Abstand zum Januar-Hoch",
+   "from": 0,
+   "to": -35,
+   "decimals": 0,
+   "prefix": "ca. ",
+   "suffix": " %",
+   "color": "red",
+   "sub": "Hoch nahe 5.600 $ · Quelle: USAGOLD"
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "MORGEN 14:30 UHR (MEZ)",
+   "text": "US-Inflation (PCE) – sie kann Gold in beide Richtungen bewegen."
+  },
+  {
+   "type": "notify",
+   "dur": 3.0,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Gold −0,73 % am Montag",
+     "time": "Mo",
+     "color": "red"
+    },
+    {
+     "text": "PCE-Daten 14:30 Uhr",
+     "time": "Mi",
+     "color": "gold"
+    },
+    {
+     "text": "Live-Updates in der Gruppe",
+     "time": "jetzt"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 2.8,
+   "title": "Erst die Zahl, dann die Meinung.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
