@@ -1,0 +1,107 @@
+{
+ "voice": true,
+ "voice_speed": 1.2,
+ "cover": {
+  "kicker": "PSYCHOLOGY",
+  "title": "Great on demo, *lost* on live?",
+  "chart": "down"
+ },
+ "music": "chill",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "text": "Everything works on demo.",
+   "accent": "But not with real money?",
+   "icon": "alert",
+   "say": "Everything works on demo. But not with real money?"
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "DEMO VS. LIVE",
+   "text": "Same strategy, different mind. Real money brings real fear – and fear changes your decisions.",
+   "say": "Same strategy, different mind. Real money brings fear."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "STEP 01 · Watch the warning signs",
+   "items": [
+    {
+     "left": "01",
+     "right": "Exiting winners too early"
+    },
+    {
+     "left": "02",
+     "right": "Hesitating on entry",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Staring at the chart nonstop"
+    }
+   ],
+   "say": "One: warning signs. Exiting early, hesitating, staring at the chart."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "STEP 02 · Example",
+   "from": 1,
+   "to": 0.25,
+   "decimals": 2,
+   "prefix": "",
+   "suffix": " %",
+   "color": "gold",
+   "sub": "Start small: lower your risk per trade.",
+   "say": "Two: start small. For example, a quarter percent risk."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "STEP 03",
+   "text": "Don't judge the profit – judge whether you followed your plan.",
+   "say": "Three: don't judge the profit. Judge your plan."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "COMMON MISTAKE",
+   "text": "Going from demo straight to full size on live. Then fear is bigger than your plan.",
+   "say": "Mistake: full size right away. Then fear wins."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "No setup today – we wait",
+     "color": "gold"
+    },
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: zone reached",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Start small. Stick to the plan.",
+   "button": "Comment GOLD",
+   "say": "How I stay calm, I show in my free group. Comment GOLD."
+  }
+ ],
+ "lang": "en"
+}

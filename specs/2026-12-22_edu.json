@@ -1,0 +1,106 @@
+{
+ "voice": true,
+ "voice_speed": 1.2,
+ "cover": {
+  "kicker": "PSYCHOLOGIE",
+  "title": "Demo top, *Echtgeld* Flop?",
+  "chart": "down"
+ },
+ "music": "chill",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "text": "Im Demo läuft alles perfekt.",
+   "accent": "Mit echtem Geld nicht mehr?",
+   "icon": "alert",
+   "say": "Im Demo läuft alles perfekt. Mit echtem Geld nicht mehr?"
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "DEMO VS. ECHTGELD",
+   "text": "Gleiche Strategie, anderer Kopf. Echtes Geld bringt echte Angst – und die ändert deine Entscheidungen.",
+   "say": "Gleiche Strategie, anderer Kopf. Echtes Geld bringt Angst."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "SCHRITT 01 · Achte auf die Warnzeichen",
+   "items": [
+    {
+     "left": "01",
+     "right": "Zu früh raus aus Gewinnern"
+    },
+    {
+     "left": "02",
+     "right": "Zögern beim Einstieg",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Ständig auf den Chart starren"
+    }
+   ],
+   "say": "Eins: Warnzeichen. Zu früh raus, zögern, Chart anstarren."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "SCHRITT 02 · Beispiel",
+   "from": 1,
+   "to": 0.25,
+   "decimals": 2,
+   "prefix": "",
+   "suffix": " %",
+   "color": "gold",
+   "sub": "Klein starten: Risiko pro Trade senken.",
+   "say": "Zwei: Starte klein. Zum Beispiel ein Viertel Prozent Risiko."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "SCHRITT 03",
+   "text": "Bewerte nicht den Gewinn, sondern ob du deinen Plan eingehalten hast.",
+   "say": "Drei: Bewerte nicht den Gewinn, sondern deinen Plan."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "Vom Demo direkt mit voller Größe ins Echtgeld. Die Angst ist dann größer als dein Plan.",
+   "say": "Fehler: sofort volle Größe. Dann siegt die Angst."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Heute kein Setup – wir warten",
+     "color": "gold"
+    },
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: Zone erreicht",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Klein starten. Plan halten.",
+   "button": "Kommentiere GOLD",
+   "say": "Wie ich ruhig bleibe, zeige ich in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}
