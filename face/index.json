@@ -1956,6 +1956,42 @@
    ],
    "a": 0.7,
    "b": 5.8
+  },
+  {
+   "id": "fmxzkw5u0",
+   "type": "geste",
+   "file": "face/clips/fmxzkw5u0.mp4",
+   "dur": 6.03,
+   "a": 0.3,
+   "b": 2.4,
+   "fits": []
+  },
+  {
+   "id": "fmxzkw7me",
+   "type": "geste",
+   "file": "face/clips/fmxzkw7me.mp4",
+   "dur": 3.47,
+   "a": 0.3,
+   "b": 2.4,
+   "fits": []
+  },
+  {
+   "id": "fmxzkw83a",
+   "type": "geste",
+   "file": "face/clips/fmxzkw83a.mp4",
+   "dur": 2.87,
+   "a": 0.3,
+   "b": 2.4,
+   "fits": []
+  },
+  {
+   "id": "fmxzkw7yu",
+   "type": "geste",
+   "file": "face/clips/fmxzkw7yu.mp4",
+   "dur": 3.33,
+   "a": 0.3,
+   "b": 2.4,
+   "fits": []
   }
  ]
 }
