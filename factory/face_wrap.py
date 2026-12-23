@@ -82,14 +82,23 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 RNN = os.path.join(HERE, "brand", "rnn_sh.rnnn")
 
 
-def voice_chain(target=-16.0):
-    """Handy-Ton aufbereiten (v2, 22.12.): KI-Rauschfilter (RNNoise) statt afftdn – afftdn erzeugte auf dem
-    von Telegram komprimierten Ton ein „blubberndes“ Klangbild. Dann Dröhnen raus (220 Hz), Sprachverständlichkeit
-    rein (3,2 kHz), Zischlaute zähmen, sanft komprimieren und auf die Lautheit des Reels angleichen (kein Lautstärkesprung)."""
-    nr = f"arnndn=m='{RNN}':mix=0.8," if os.path.exists(RNN) else "afftdn=nf=-20,"
-    return ("aresample=48000,highpass=f=90," + nr + "lowpass=f=12000,equalizer=f=220:t=q:w=1.2:g=-3,equalizer=f=3200:t=q:w=1.5:g=2.5,"
-            "deesser=i=0.4,acompressor=threshold=-22dB:ratio=2.5:attack=10:release=150:makeup=2,"
+def voice_chain(target=-16.0, eq=None):
+    """Handy-Ton aufbereiten. v3 (23.12.): Kevin – „dumpf und passt nicht zum Rest des Reels“. Statt fester EQ-Kurve +
+    Tiefpass jetzt Match-EQ (voice_match.py): Klang des Clips wird an Georges Stimme angeglichen (meist deutlich mehr
+    Präsenz/Höhen, weniger Mitten-Mulm). Rauschfilter nur noch zu 60 %, damit die Stimme natürlich bleibt."""
+    nr = f"arnndn=m='{RNN}':mix=0.6," if os.path.exists(RNN) else "afftdn=nf=-25,"
+    eq = (eq + ",") if eq else "equalizer=f=250:t=q:w=1.2:g=-3,equalizer=f=4500:t=q:w=1.2:g=4,highshelf=f=8000:g=3,"
+    return ("aresample=48000,highpass=f=90," + nr + eq + "deesser=i=0.5:m=0.6,"
+            "acompressor=threshold=-22dB:ratio=2.5:attack=10:release=150:makeup=2,"
             f"loudnorm=I={target:.1f}:TP=-1.5:LRA=9,aresample=44100")
+
+
+def _match(src, a, b):
+    try:
+        sys.path.insert(0, HERE); import voice_match
+        return voice_match.eq_filter(src, a, b)
+    except Exception as e:
+        print("Match-EQ nicht möglich:", e); return None
 
 
 def lufs(path):
@@ -111,7 +120,7 @@ def clip(c, gold, out, tmp, disclaimer=None, tag="WEALTH CLUB", target=-16.0):
     if c.get("button"):   # Abschluss: kurz stehen lassen und weich ausblenden statt hart abzuschneiden
         vf += f",tpad=stop_mode=clone:stop_duration=0.6,fade=t=out:st={b - a + 0.25}:d=0.35"
     run(["ffmpeg", "-y", "-v", "error", "-ss", str(a), "-to", str(b), "-i", c["src"], "-vf", vf,
-         "-af", ("apad=pad_dur=0.6," if c.get("button") else "") + voice_chain(target) + ",afade=t=in:d=0.05",
+         "-af", ("apad=pad_dur=0.6," if c.get("button") else "") + voice_chain(target, _match(c["src"], a, b)) + ",afade=t=in:d=0.05",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", "-ac", "2", out])
 
 
