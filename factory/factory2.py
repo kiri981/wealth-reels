@@ -147,7 +147,10 @@ def s_hook(sc):
 def s_counter(sc):
     a, b, dec = float(sc.get("from", 0)), float(sc["to"]), int(sc.get("decimals", 0)); c = col(sc.get("color"), "green")
     up = b >= a
-    def fmt(v): return (sc.get("prefix", "") + f"{v:,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".") + sc.get("suffix", ""))
+    def fmt(v):
+        n = f"{v:,.{dec}f}"
+        if CHROME.get("lang") != "en": n = n.replace(",", "X").replace(".", ",").replace("X", ".")   # EN: 5.008 statt 5,008
+        return sc.get("prefix", "") + n + sc.get("suffix", "")
     big = H1(fit(fmt(b), 960, 220, 110, 1))
     def draw(im, t, tl):
         p = clamp(tl / 0.25); text(im, (W / 2, 560), sc.get("label", ""), H1(64), WHITE, p, dy=int(30 * (1 - p)))
@@ -590,6 +593,7 @@ except Exception: SETTINGS = {}
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1], encoding="utf-8")); out = sys.argv[2]
     import wording; spec = wording.clean(spec)
+    CHROME["lang"] = spec.get("lang", "de")
     if spec.get("footer"): CHROME["footer"] = spec["footer"]   # übersetzter Footer (Partner-Varianten in anderer Sprache)
     if spec.get("reaction"): CHROME["reaction"] = spec["reaction"]   # übersetztes Chart-Tag „REAKTION“
     COVER_DUR = 1.0   # Titelbild 1 s vorne: TikTok/Instagram nehmen sonst leicht ein unscharfes Übergangsbild als Vorschau
