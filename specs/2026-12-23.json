@@ -1,0 +1,91 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Diese Zahl *drückt* Gold",
+  "chart": "down"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Alle schauen auf den Goldpreis.",
+   "accent": "Die wichtigere Zahl steht woanders.",
+   "icon": "alert"
+  },
+  {
+   "type": "counter",
+   "dur": 3.6,
+   "label": "10-jährige US-Rendite (Montag)",
+   "from": 4.5,
+   "to": 5.008,
+   "decimals": 3,
+   "suffix": " %",
+   "color": "red",
+   "sub": "Höchster Stand seit 4. Dez. · Quelle: Reuters"
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "WARUM DAS ZÄHLT",
+   "text": "Gold zahlt keine Zinsen. Steigen die Renditen, wird Warten auf Gold teurer."
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "Was bei Gold passiert",
+   "items": [
+    {
+     "left": "Di",
+     "right": "3. Minustag in Folge",
+     "hot": true
+    },
+    {
+     "left": "Tief",
+     "right": "3.567,71 $ – tiefster Stand seit 27. Nov."
+    },
+    {
+     "left": "Fed",
+     "right": "Markt preist Zinserhöhung im Januar ein"
+    }
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 3.4,
+   "kicker": "DAZU KOMMT",
+   "text": "Weihnachten: dünner Handel kann Bewegungen verstärken."
+  },
+  {
+   "type": "notify",
+   "dur": 3.0,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "US-Rendite über 5 %",
+     "time": "Mo",
+     "color": "red"
+    },
+    {
+     "text": "Gold 3. Minustag",
+     "time": "Di",
+     "color": "red"
+    },
+    {
+     "text": "Live-Updates in der Gruppe",
+     "time": "jetzt"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 2.8,
+   "title": "Erst die Renditen, dann das Gold.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
