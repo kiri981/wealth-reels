@@ -1,0 +1,94 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "RISIKO",
+  "title": "Break-Even: *wann* wirklich?",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Stop zu früh auf Einstieg?",
+   "accent": "3 Regeln, die dich schützen.",
+   "icon": "alert",
+   "say": "Stop zu früh auf Einstieg? Drei Regeln, damit du nicht rausfliegst."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "BREAK-EVEN",
+   "text": "Du ziehst den Stop auf deinen Einstieg. Schlimmstenfalls wird es ein Null-Trade.",
+   "say": "Break-Even heißt: Stop auf den Einstieg. Schlimmstenfalls ein Null-Trade."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "SCHRITT 01 · Beispiel",
+   "from": 0,
+   "to": 1,
+   "decimals": 0,
+   "prefix": "+",
+   "suffix": " R",
+   "color": "green",
+   "sub": "1R = so viel Plus wie dein Risiko",
+   "say": "Schritt eins: Erst nachziehen, wenn du so viel im Plus bist, wie du riskierst."
+  },
+  {
+   "type": "candles",
+   "dur": 5.2,
+   "pattern": "bos",
+   "step": "SCHRITT 02",
+   "title": "Erst nach *neuer Struktur* nachziehen",
+   "caption": "Bricht der Preis die Struktur, hast du einen echten Anker.",
+   "say": "Schritt zwei: Warte auf einen Strukturbruch. Erst dann hat dein Stop einen Anker."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "SCHRITT 03",
+   "text": "Spread einrechnen: Stop knapp über den Einstieg, nicht exakt darauf.",
+   "say": "Schritt drei: Rechne den Spread ein. Stop knapp über den Einstieg."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "Sofort auf Break-Even ziehen. Ein normaler Rücksetzer wirft dich raus – und Gold läuft ohne dich.",
+   "say": "Typischer Fehler: sofort nachziehen. Ein Rücksetzer, und Gold läuft ohne dich."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: Stop auf Break-Even",
+     "color": "gold"
+    },
+    {
+     "text": "Heute kein Setup – wir warten",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Erst Abstand. Dann Break-Even.",
+   "button": "Kommentiere GOLD",
+   "say": "Wann ich nachziehe, zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}

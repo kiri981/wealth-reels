@@ -1,0 +1,97 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "RISK",
+  "title": "Break-even: *when* exactly?",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Moving your stop to entry too early?",
+   "accent": "3 rules that protect you.",
+   "icon": "alert",
+   "say": "Moving your stop to entry too early? Three rules so you don't get kicked out."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "BREAK-EVEN",
+   "text": "You move your stop to your entry. Worst case, it becomes a zero trade.",
+   "say": "Break-even means: stop on your entry. Worst case, a zero trade."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "STEP 01 · Example",
+   "from": 0,
+   "to": 1,
+   "decimals": 0,
+   "prefix": "+",
+   "suffix": " R",
+   "color": "green",
+   "sub": "1R = as much profit as your risk",
+   "say": "Step one: only move it once you are up as much as you risk."
+  },
+  {
+   "type": "candles",
+   "dur": 5.2,
+   "pattern": "bos",
+   "step": "STEP 02",
+   "title": "Only move it after *new structure*",
+   "caption": "Once price breaks structure, you have a real anchor.",
+   "say": "Step two: wait for a break of structure. Then your stop has an anchor.",
+   "footer": "Illustrative example"
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "STEP 03",
+   "text": "Factor in the spread: stop just above your entry, not exactly on it.",
+   "say": "Step three: factor in the spread. Stop just above your entry."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "TYPICAL MISTAKE",
+   "text": "Moving to break-even right away. A normal pullback kicks you out – and gold runs without you.",
+   "say": "Typical mistake: moving it right away. One pullback, and gold runs without you."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: stop to break-even",
+     "color": "gold"
+    },
+    {
+     "text": "No setup today – we wait",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Room first. Then break-even.",
+   "button": "Comment GOLD",
+   "say": "I show when I move my stop live in my free group. Comment GOLD."
+  }
+ ],
+ "lang": "en",
+ "footer": "Not financial advice · Trading involves risk of loss"
+}
