@@ -140,8 +140,8 @@ id,t,cur,title,impact,forecast,previous,actual
 1797562380_JPY_Monetary Policy Statement,1797562380,JPY,Monetary Policy Statement,High,,,
 1797951600_USD_CB Consumer Confidence,1797951600,USD,CB Consumer Confidence,Medium,101.6,103.3,
 1798032600_CAD_GDP m/m,1798032600,CAD,GDP m/m,High,0.2%,-0.3%,
-1798032600_USD_Core PCE Price Index m/m,1798032600,USD,Core PCE Price Index m/m,High,0.2%,0.3%,
-1798032600_USD_Final GDP q/q,1798032600,USD,Final GDP q/q,High,4.3%,4.3%,
+1798032600_USD_Core PCE Price Index m/m,1798032600,USD,Core PCE Price Index m/m,High,0.2%,0.3%,unbekannt
+1798032600_USD_Final GDP q/q,1798032600,USD,Final GDP q/q,High,4.3%,4.3%,unbekannt
 1798032600_USD_Final GDP Price Index q/q,1798032600,USD,Final GDP Price Index q/q,Medium,1.9%,1.9%,
 1798074300_JPY_BOJ Gov Ueda Speaks,1798074300,JPY,BOJ Gov Ueda Speaks,High,,,
 1798155000_JPY_Tokyo Core CPI y/y,1798155000,JPY,Tokyo Core CPI y/y,Medium,3.2%,2.9%,
