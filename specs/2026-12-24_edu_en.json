@@ -1,0 +1,132 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "LEARN",
+  "title": "Read trends in *4 labels*",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Trend or reversal?",
+   "accent": "4 labels tell you.",
+   "icon": "up",
+   "say": "Trend or reversal? Four labels tell you before you enter on the wrong side."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "MARKET STRUCTURE",
+   "text": "Highs and lows show you who is in control: buyers or sellers.",
+   "say": "Market structure means: highs and lows show you who is in control."
+  },
+  {
+   "type": "cards",
+   "dur": 4.6,
+   "title": "STEP 01 · The 4 labels",
+   "items": [
+    {
+     "left": "HH + HL",
+     "right": "Uptrend",
+     "hot": true
+    },
+    {
+     "left": "LH + LL",
+     "right": "Downtrend",
+     "hot": true
+    },
+    {
+     "left": "mixed",
+     "right": "Sideways – wait"
+    }
+   ],
+   "say": "Step one: higher highs and higher lows mean uptrend. Lower highs and lower lows mean downtrend."
+  },
+  {
+   "type": "candles",
+   "dur": 5.6,
+   "pattern": "choch",
+   "step": "STEP 02",
+   "title": "Break the last *LH* and the structure flips",
+   "caption": "First hint of a reversal – not a confirmation yet.",
+   "say": "Step two: when price breaks the last lower high, the structure flips.",
+   "footer": "Illustrative example",
+   "tags": [
+    {
+     "i": 10,
+     "price": 97.64920324473576,
+     "text": "LH",
+     "color": "white"
+    },
+    {
+     "i": 8,
+     "price": 95.64933158398158,
+     "text": "LL",
+     "color": "white"
+    },
+    {
+     "i": 13,
+     "price": 94.3173367795698,
+     "text": "LL",
+     "color": "white"
+    },
+    {
+     "i": 18,
+     "price": 100.99063797440068,
+     "text": "CHoCH – REVERSAL",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "STEP 03",
+   "text": "Wait for the first higher low after the break – not the breakout itself.",
+   "say": "Step three: wait for the first higher low after the break. Don't chase it."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "COMMON MISTAKE",
+   "text": "Counting every wick as a new high. Read structure with candle closes.",
+   "say": "Common mistake: counting every wick. Read structure with candle closes."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: structure broken",
+     "color": "gold"
+    },
+    {
+     "text": "No setup today – we wait",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Structure first. Then entry.",
+   "button": "Comment GOLD",
+   "say": "I show how I read structure live in my free group. Comment GOLD."
+  }
+ ],
+ "lang": "en",
+ "footer": "Not financial advice · Trading involves risk of loss"
+}

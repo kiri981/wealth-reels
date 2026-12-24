@@ -1,0 +1,32 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "LERN-REEL",
+  "title": "Trend lesen in *4 Kürzeln*",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Trend oder Trendwende?", "accent": "4 Kürzel verraten es dir.", "icon": "up",
+   "say": "Trend oder Trendwende? Vier Kürzel verraten es dir, bevor du falsch einsteigst."},
+  {"type": "words", "dur": 4.0, "kicker": "MARKTSTRUKTUR", "text": "Hochs und Tiefs zeigen dir, wer gerade führt: Käufer oder Verkäufer.",
+   "say": "Marktstruktur heißt: Hochs und Tiefs zeigen dir, wer gerade führt."},
+  {"type": "cards", "dur": 4.6, "title": "SCHRITT 01 · Die 4 Kürzel",
+   "items": [{"left": "HH + HL", "right": "Aufwärtstrend", "hot": true}, {"left": "LH + LL", "right": "Abwärtstrend", "hot": true}, {"left": "gemischt", "right": "Seitwärts – abwarten"}],
+   "say": "Schritt eins: Higher High und Higher Low heißt Aufwärtstrend. Lower High und Lower Low heißt Abwärtstrend."},
+  {"type": "candles", "dur": 5.6, "pattern": "choch", "step": "SCHRITT 02", "title": "Bricht das letzte *LH*, kippt die Struktur",
+   "caption": "Erster Hinweis auf eine Wende – noch keine Bestätigung.",
+   "say": "Schritt zwei: Bricht der Preis das letzte tiefere Hoch, kippt die Struktur."},
+  {"type": "words", "dur": 4.0, "kicker": "SCHRITT 03", "text": "Warte auf das erste höhere Tief nach dem Bruch – nicht auf den Ausbruch selbst.",
+   "say": "Schritt drei: Warte auf das erste höhere Tief nach dem Bruch. Nicht hinterherspringen."},
+  {"type": "words", "dur": 4.0, "kicker": "TYPISCHER FEHLER", "text": "Jeden Docht als neues Hoch zählen. Struktur liest du mit Kerzenschlüssen.",
+   "say": "Typischer Fehler: jeden Docht mitzählen. Struktur liest du mit Kerzenschlüssen."},
+  {"type": "notify", "dur": 3.6, "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [{"text": "Neue Gold-Idee: XAUUSD BUY", "color": "green"}, {"text": "Update: Struktur gebrochen", "color": "gold"}, {"text": "Heute kein Setup – wir warten", "color": "gold"}],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"},
+  {"type": "cta", "dur": 3.2, "title": "Erst Struktur. Dann Einstieg.", "button": "Kommentiere GOLD",
+   "say": "Wie ich die Struktur lese, zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."}
+ ]
+}
