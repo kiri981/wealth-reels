@@ -1,0 +1,91 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Gold *trotzt* der Inflation",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Inflation auf 3-Jahres-Hoch.",
+   "accent": "Und Gold dreht trotzdem ins Plus.",
+   "icon": "up"
+  },
+  {
+   "type": "counter",
+   "dur": 3.4,
+   "label": "US-Kern-PCE (Jahresrate)",
+   "from": 0,
+   "to": 3.4,
+   "decimals": 1,
+   "suffix": " %",
+   "color": "red",
+   "sub": "Höchster Stand seit 3 Jahren · Quelle: Mitrade"
+  },
+  {
+   "type": "cards",
+   "dur": 4.2,
+   "title": "Gold am Mittwoch",
+   "items": [
+    {
+     "left": "Tief",
+     "right": "3.568 $ (unter 3.600 $)",
+     "hot": true
+    },
+    {
+     "left": "Schluss",
+     "right": "3.619,93 $ (+0,55 %)"
+    },
+    {
+     "left": "Heute früh",
+     "right": "um 3.620 $"
+    }
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "DIE GEGENKRÄFTE",
+   "text": "Markt erwartet zu 83% eine Zinserhöhung im Januar. 10-jährige Rendite über 5%."
+  },
+  {
+   "type": "words",
+   "dur": 3.4,
+   "kicker": "HEILIGABEND",
+   "text": "Dünner Handel – kleine Orders können große Sprünge machen."
+  },
+  {
+   "type": "notify",
+   "dur": 3.0,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Kern-PCE 3,4 %",
+     "time": "Mi",
+     "color": "red"
+    },
+    {
+     "text": "Gold zurück über 3.600 $",
+     "time": "Mi",
+     "color": "green"
+    },
+    {
+     "text": "Live-Updates in der Gruppe",
+     "time": "jetzt"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 2.8,
+   "title": "Erst die Reaktion, dann die Meinung.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
