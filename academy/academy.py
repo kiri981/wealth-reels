@@ -229,7 +229,7 @@ def draw_chart(cv, im, box, ch, seg, t, bpad=40):
         if g <= 0: continue
         cc = COL.get(z[5], GOLD); xa = X(z[0]) - cw / 2; xb = min(x1 - 24, X(z[1]) + cw / 2); xb = xa + (xb - xa) * g
         d.rectangle((xa, Y(z[3]), xb, Y(z[2])), fill=cc + (46,)); d.line((xa, Y(z[3]), xb, Y(z[3])), fill=cc + (200,), width=2); d.line((xa, Y(z[2]), xb, Y(z[2])), fill=cc + (200,), width=2)
-        if g > .9: pill(cv, im, xb - 12, (Y(z[2]) + Y(z[3])) / 2, lab(z[4]).upper(), "dark", ease((e - .5) / .3), size=fs - 4, anchor="r")
+        if g > .9 and lab(z[4]): pill(cv, im, xb - 12, (Y(z[2]) + Y(z[3])) / 2, lab(z[4]).upper(), "dark", ease((e - .5) / .3), size=fs - 4, anchor="r")
     # Linien: zeichnen sich von links nach rechts
     for l in acc["l"]:
         e = appear(l); g = ease(e / .7)

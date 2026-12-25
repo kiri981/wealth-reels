@@ -1,0 +1,1226 @@
+{
+ "id": "ac07_en",
+ "title": "The 10 Biggest *Beginner Mistakes*",
+ "yt_title": "The 10 Biggest Beginner Mistakes in Gold Trading – FOMO, Moving Your Stop, Revenge Trading & News (XAUUSD)",
+ "thumb": [
+  "10 BEGINNER MISTAKES",
+  "in Gold Trading"
+ ],
+ "thumb_clip": "af-trend",
+ "tags": [
+  "Gold Trading",
+  "XAUUSD",
+  "Beginner Mistakes",
+  "Trading Mistakes",
+  "Learn Trading",
+  "FOMO",
+  "Revenge Trading",
+  "Risk Management",
+  "Smart Money",
+  "Trading Psychology"
+ ],
+ "chapters": [
+  {
+   "kind": "intro",
+   "title": "The 10 Biggest Beginner Mistakes in Gold Trading",
+   "segs": [
+    {
+     "say": "Most beginners don't lose at gold trading because gold is too difficult – they lose because they keep making the same mistakes. The good news: you can fix every single one of them."
+    },
+    {
+     "say": "In this video we'll go through the ten biggest beginner mistakes – right on the chart, each with its solution.",
+     "agenda": [
+      "Entry: FOMO & no plan",
+      "Structure: trend & breakouts",
+      "In the trade: stop & target",
+      "Risk, revenge & news"
+     ]
+    },
+    {
+     "say": "Important up front: this is educational content, not investment advice. Trading involves risk of loss. Practise new strategies on a demo account first.",
+     "disclaimer": true
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Mistakes 1 & 2: *FOMO* without a plan",
+   "clip": "af-fomo",
+   "hook": "Mistakes 1 & 2: Chasing without a plan",
+   "clip_data": {
+    "c": [
+     [
+      50,
+      50.8,
+      49.4,
+      50.4
+     ],
+     [
+      50.4,
+      50.9,
+      49.6,
+      49.9
+     ],
+     [
+      49.9,
+      50.6,
+      49.3,
+      50.3
+     ],
+     [
+      50.3,
+      50.7,
+      49.5,
+      49.8
+     ],
+     [
+      49.8,
+      50.6,
+      49.4,
+      50.4
+     ],
+     [
+      50.4,
+      53.0,
+      50.2,
+      52.8
+     ],
+     [
+      52.8,
+      55.6,
+      52.6,
+      55.3
+     ],
+     [
+      55.3,
+      58.2,
+      55.0,
+      57.9
+     ],
+     [
+      57.9,
+      58.1,
+      55.9,
+      56.2
+     ],
+     [
+      56.2,
+      56.5,
+      54.2,
+      54.5
+     ],
+     [
+      54.5,
+      54.8,
+      53.1,
+      53.6
+     ],
+     [
+      53.6,
+      55.2,
+      53.3,
+      54.9
+     ],
+     [
+      54.9,
+      57.0,
+      54.6,
+      56.7
+     ],
+     [
+      56.7,
+      59.0,
+      56.4,
+      58.7
+     ],
+     [
+      58.7,
+      60.4,
+      58.3,
+      60.1
+     ],
+     [
+      60.1,
+      61.8,
+      59.8,
+      61.5
+     ]
+    ],
+    "steps": [
+     {
+      "to": 5,
+      "add": {
+       "a": [
+        [
+         2,
+         49.0,
+         "Sideways"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {
+       "a": [
+        [
+         6,
+         52.3,
+         "L_IMPULSE"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {
+       "a": [
+        [
+         7,
+         58.5,
+         "FOMO buy"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 11,
+      "add": {
+       "a": [
+        [
+         10,
+         52.8,
+         "In the red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 11,
+      "add": {
+       "z": [
+        [
+         5,
+         15,
+         53.0,
+         55.0,
+         "Pullback zone",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 16,
+      "add": {
+       "a": [
+        [
+         15,
+         62.1,
+         "L_REACTION"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Let's start with the first two mistakes. They happen in the first few seconds of a trade – at the entry.",
+     "step": -1
+    },
+    {
+     "say": "Here, gold is drifting sideways. No clear direction yet.",
+     "step": 0
+    },
+    {
+     "say": "Then a strong impulse pushes higher. Suddenly it feels like you're missing out.",
+     "step": 1,
+     "point": "Strong *impulse* = temptation"
+    },
+    {
+     "say": "Mistake number one: you jump in right at the top. That's called FOMO – the fear of missing out. Your entry sits where the move is almost over.",
+     "step": 2,
+     "point": "Mistake 1: *FOMO* entry at the top"
+    },
+    {
+     "say": "Mistake number two follows straight from it: there's no plan. No stop, no target. Price pulls back, and suddenly the trade is deep in the red.",
+     "step": 3,
+     "point": "Mistake 2: No *plan*, no stop"
+    },
+    {
+     "say": "Better: after an impulse, wait for the pullback into a zone – here, the gap the impulse left behind. Entry, stop and target are fixed before you click.",
+     "step": 4,
+     "point": "Wait for the *pullback zone*"
+    },
+    {
+     "say": "In this example, price reacts in the zone and keeps rising. It doesn't always work – but now the entry has a reason and a clearly defined risk.",
+     "step": 5,
+     "point": "Entry with a *reason* and *risk*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Mistakes 3 & 4: Against the *trend*",
+   "clip": "af-trend",
+   "hook": "Mistakes 3 & 4: Against the trend & fake breakouts",
+   "clip_data": {
+    "c": [
+     [
+      60,
+      60.4,
+      57.8,
+      58.2
+     ],
+     [
+      58.2,
+      59.6,
+      57.9,
+      59.2
+     ],
+     [
+      59.2,
+      59.4,
+      56.2,
+      56.6
+     ],
+     [
+      56.6,
+      56.9,
+      54.4,
+      54.8
+     ],
+     [
+      54.8,
+      55.6,
+      54.2,
+      55.3
+     ],
+     [
+      55.3,
+      55.5,
+      52.6,
+      53.0
+     ],
+     [
+      53.0,
+      53.4,
+      51.2,
+      51.6
+     ],
+     [
+      51.6,
+      54.2,
+      51.4,
+      53.9
+     ],
+     [
+      53.9,
+      55.4,
+      53.6,
+      55.1
+     ],
+     [
+      55.1,
+      55.3,
+      53.8,
+      54.1
+     ],
+     [
+      54.1,
+      55.4,
+      53.9,
+      55.2
+     ],
+     [
+      55.2,
+      56.6,
+      55.0,
+      55.1
+     ],
+     [
+      55.1,
+      55.3,
+      53.2,
+      53.5
+     ],
+     [
+      53.5,
+      53.8,
+      51.6,
+      51.9
+     ],
+     [
+      51.9,
+      52.2,
+      50.0,
+      50.3
+     ],
+     [
+      50.3,
+      50.6,
+      48.8,
+      49.2
+     ]
+    ],
+    "steps": [
+     {
+      "to": 4,
+      "add": {
+       "a": [
+        [
+         1,
+         60.0,
+         "L_DOWNTREND"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 5,
+      "add": {
+       "a": [
+        [
+         4,
+         55.9,
+         "Bottom buy?"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 7,
+      "add": {
+       "a": [
+        [
+         6,
+         50.9,
+         "Still falling"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 11,
+      "add": {
+       "l": [
+        [
+         55.4,
+         "L_EQHIGHS",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "a": [
+        [
+         11,
+         56.9,
+         "Breakout?"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "a": [
+        [
+         11,
+         54.2,
+         "Sweep"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 16,
+      "add": {
+       "a": [
+        [
+         15,
+         48.5,
+         "Trend continues"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "The next two mistakes are about market structure – in other words, where gold is really heading right now.",
+     "step": -1
+    },
+    {
+     "say": "Here, gold is falling with lower highs and lower lows. A clear downtrend.",
+     "step": 0
+    },
+    {
+     "say": "Mistake number three: buying against the trend because price has already fallen so far. But cheap is not a reason to buy.",
+     "step": 1,
+     "point": "Mistake 3: *Against* the trend"
+    },
+    {
+     "say": "The trend simply keeps going – the supposed bottom wasn't one.",
+     "step": 2
+    },
+    {
+     "say": "Then price rises again and forms two equal highs. Lots of stop orders sit above them, and plenty of traders are waiting for the breakout.",
+     "step": 3,
+     "point": "Equal highs = *liquidity*"
+    },
+    {
+     "say": "Mistake number four: treating every breakout as real. A candle spikes higher, and beginners buy straight away.",
+     "step": 4,
+     "point": "Mistake 4: Buying every *breakout*"
+    },
+    {
+     "say": "But the candle closes back below the highs. That wasn't a breakout – it was a liquidity sweep. The stops were taken out.",
+     "step": 5,
+     "point": "Close *below* = sweep"
+    },
+    {
+     "say": "And the downtrend continues. The fix for both mistakes: read the structure first, then wait for a candle close – not a wick.",
+     "step": 6,
+     "point": "*Structure* first, then the *close*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Mistakes 5 & 6: *Stop* and target",
+   "clip": "af-stop",
+   "hook": "Mistakes 5 & 6: Moving the stop, exiting too early",
+   "clip_data": {
+    "c": [
+     [
+      50,
+      51.2,
+      49.6,
+      50.9
+     ],
+     [
+      50.9,
+      52.4,
+      50.6,
+      52.1
+     ],
+     [
+      52.1,
+      52.3,
+      50.8,
+      51.1
+     ],
+     [
+      51.1,
+      51.4,
+      50.3,
+      50.5
+     ],
+     [
+      50.5,
+      50.8,
+      49.4,
+      49.7
+     ],
+     [
+      49.7,
+      50.0,
+      48.7,
+      49.0
+     ],
+     [
+      49.0,
+      49.2,
+      48.2,
+      48.5
+     ],
+     [
+      48.5,
+      49.6,
+      48.3,
+      49.4
+     ],
+     [
+      49.4,
+      49.6,
+      48.6,
+      48.9
+     ],
+     [
+      48.9,
+      49.6,
+      48.7,
+      49.4
+     ],
+     [
+      49.4,
+      50.2,
+      49.2,
+      50.0
+     ],
+     [
+      50.0,
+      50.4,
+      49.6,
+      49.8
+     ],
+     [
+      49.8,
+      51.2,
+      49.7,
+      51.0
+     ],
+     [
+      51.0,
+      51.8,
+      50.8,
+      51.5
+     ]
+    ],
+    "steps": [
+     {
+      "to": 3,
+      "add": {
+       "a": [
+        [
+         2,
+         52.6,
+         "Buy"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 3,
+      "add": {
+       "z": [
+        [
+         2,
+         6,
+         50.2,
+         51.1,
+         "Stop 1R",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 4,
+      "add": {
+       "z": [
+        [
+         3,
+         6,
+         48.6,
+         50.2,
+         "",
+         "red"
+        ]
+       ],
+       "a": [
+        [
+         1,
+         48.9,
+         "Stop moved"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 7,
+      "add": {
+       "a": [
+        [
+         6,
+         47.9,
+         "−2.5R"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         8,
+         48.3,
+         "Buy"
+        ]
+       ],
+       "z": [
+        [
+         8,
+         13,
+         47.9,
+         48.9,
+         "1R",
+         "red"
+        ],
+        [
+         8,
+         13,
+         48.9,
+         50.9,
+         "2R",
+         "green"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         9,
+         49.9,
+         "Out too early"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         52.1,
+         "Target hit"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Mistakes five and six happen once the trade is already running.",
+     "step": -1
+    },
+    {
+     "say": "We buy here during the upswing.",
+     "step": 0
+    },
+    {
+     "say": "The stop sits below the last low. That's our planned risk – one R.",
+     "step": 1,
+     "point": "Planned risk: *1R*"
+    },
+    {
+     "say": "Price moves against us and approaches the stop. Mistake number five: moving the stop lower, hoping the market will turn.",
+     "step": 2,
+     "point": "Mistake 5: *Moving* the stop"
+    },
+    {
+     "say": "It doesn't. A planned loss of one R turns into two and a half R. A stop you move is no longer a stop.",
+     "step": 3,
+     "point": "*1R* becomes *2.5R*"
+    },
+    {
+     "say": "Next trade: buy above the lows, stop below them, target at two R.",
+     "step": 4,
+     "point": "New plan: target at *2R*"
+    },
+    {
+     "say": "Mistake number six: as soon as the trade is slightly in profit, it gets closed out of nervousness – at half an R.",
+     "step": 5,
+     "point": "Mistake 6: Exiting *too early*"
+    },
+    {
+     "say": "Price later reaches the target. If you let losses run and take profits early, you can lose overall even with a high hit rate.",
+     "step": 6,
+     "point": "Keep losses *small*, let winners *run*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Mistakes 7 & 8: Too much *risk*",
+   "clip": "af-risiko",
+   "hook": "Mistakes 7 & 8: Too much risk & revenge trading",
+   "clip_data": {
+    "c": [
+     [
+      50,
+      51.0,
+      49.7,
+      50.8
+     ],
+     [
+      50.8,
+      51.9,
+      50.6,
+      51.6
+     ],
+     [
+      51.6,
+      51.8,
+      50.2,
+      50.4
+     ],
+     [
+      50.4,
+      50.6,
+      49.2,
+      49.5
+     ],
+     [
+      49.5,
+      49.8,
+      48.6,
+      48.9
+     ],
+     [
+      48.9,
+      50.6,
+      48.7,
+      50.3
+     ],
+     [
+      50.3,
+      51.4,
+      50.1,
+      51.1
+     ],
+     [
+      51.1,
+      51.5,
+      50.4,
+      50.7
+     ],
+     [
+      50.7,
+      52.0,
+      50.5,
+      51.8
+     ],
+     [
+      51.8,
+      52.2,
+      51.2,
+      51.5
+     ],
+     [
+      51.5,
+      52.8,
+      51.3,
+      52.6
+     ],
+     [
+      52.6,
+      53.4,
+      52.2,
+      53.1
+     ],
+     [
+      53.1,
+      53.6,
+      52.5,
+      52.9
+     ],
+     [
+      52.9,
+      54.2,
+      52.7,
+      53.9
+     ]
+    ],
+    "steps": [
+     {
+      "to": 2,
+      "add": {
+       "a": [
+        [
+         1,
+         52.2,
+         "Buy: 5 % risk"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 3,
+      "add": {
+       "a": [
+        [
+         2,
+         49.9,
+         "Stop: −5 %"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 5,
+      "add": {
+       "a": [
+        [
+         4,
+         48.3,
+         "Revenge trade"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 6,
+      "add": {
+       "a": [
+        [
+         5,
+         50.9,
+         "Stop: −10 %"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 6,
+      "add": {}
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         54.5,
+         "L_UPTREND"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Mistakes seven and eight are the most expensive. They can wreck an account within a few days.",
+     "step": -1
+    },
+    {
+     "say": "A buy – and because the idea feels so good, the trader risks five percent of the account. Mistake number seven: sizing the position by gut feeling instead of by rule.",
+     "step": 0,
+     "point": "Mistake 7: *5 %* risk by gut feeling"
+    },
+    {
+     "say": "The stop is hit. Minus five percent from a single trade.",
+     "step": 1,
+     "point": "One trade: *−5 %*"
+    },
+    {
+     "say": "Now comes mistake number eight: revenge trading. Straight into a new trade, this time a sell at double the size, to win the loss back.",
+     "step": 2,
+     "point": "Mistake 8: *Revenge* trading"
+    },
+    {
+     "say": "That stop gets hit too. Together, around fifteen percent is now gone.",
+     "step": 3,
+     "point": "Together *−15 %*"
+    },
+    {
+     "say": "To make up a fifteen percent loss, you then need a gain of almost eighteen percent.",
+     "step": 4,
+     "point": "−15 % needs *+18 %*"
+    },
+    {
+     "say": "After that, gold rises cleanly – just without you. The fix: one to two percent risk per trade and a fixed daily limit.",
+     "step": 5,
+     "point": "*1–2 %* and a *daily limit*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Mistakes 9 & 10: *Overtrading* & news",
+   "clip": "af-news",
+   "hook": "Mistakes 9 & 10: Overtrading & news",
+   "clip_data": {
+    "c": [
+     [
+      50,
+      50.6,
+      49.6,
+      50.3
+     ],
+     [
+      50.3,
+      50.8,
+      49.8,
+      49.9
+     ],
+     [
+      49.9,
+      50.5,
+      49.5,
+      50.2
+     ],
+     [
+      50.2,
+      50.7,
+      49.7,
+      49.8
+     ],
+     [
+      49.8,
+      50.4,
+      49.4,
+      50.1
+     ],
+     [
+      50.1,
+      50.6,
+      49.6,
+      49.7
+     ],
+     [
+      49.7,
+      50.5,
+      49.5,
+      50.3
+     ],
+     [
+      50.3,
+      50.7,
+      49.9,
+      50.0
+     ],
+     [
+      50.0,
+      53.4,
+      47.2,
+      52.6
+     ],
+     [
+      52.6,
+      54.8,
+      52.0,
+      54.3
+     ],
+     [
+      54.3,
+      55.0,
+      53.2,
+      53.6
+     ],
+     [
+      53.6,
+      54.0,
+      52.4,
+      52.8
+     ],
+     [
+      52.8,
+      53.9,
+      52.5,
+      53.6
+     ],
+     [
+      53.6,
+      55.2,
+      53.3,
+      54.9
+     ]
+    ],
+    "steps": [
+     {
+      "to": 8,
+      "add": {
+       "z": [
+        [
+         0,
+         7,
+         49.4,
+         50.8,
+         "",
+         "gold"
+        ]
+       ],
+       "a": [
+        [
+         3,
+         52.6,
+         "Sideways"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {
+       "a": [
+        [
+         1,
+         51.1,
+         "Trade"
+        ],
+        [
+         3,
+         49.1,
+         "Trade"
+        ],
+        [
+         5,
+         51.1,
+         "Trade"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {}
+     },
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         8,
+         53.8,
+         "CPI 8:30 ET"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         8,
+         46.8,
+         "Stops taken out"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         55.6,
+         "After the news"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "The last two mistakes are about timing: when you trade – and when you'd better not.",
+     "step": -1
+    },
+    {
+     "say": "Here, gold moves sideways for a long time, in a tight range with no direction.",
+     "step": 0
+    },
+    {
+     "say": "Mistake number nine: overtrading. Out of boredom, every small move gets traded – in, out, in again.",
+     "step": 1,
+     "point": "Mistake 9: *Overtrading*"
+    },
+    {
+     "say": "Each of these trades costs spread and nerves, and in a sideways phase there's usually no sensible target. Fewer but better trades are almost always the better choice.",
+     "step": 2,
+     "point": "*Quality* over quantity"
+    },
+    {
+     "say": "Then the US inflation data comes out – the CPI, at eight thirty a.m. New York time. Mistake number ten: not having the news on your radar.",
+     "step": 3,
+     "point": "Mistake 10: Ignoring the *news*"
+    },
+    {
+     "say": "A single candle shoots down first and then up. Stops on both sides get taken out, and the spread can widen significantly.",
+     "step": 4,
+     "point": "News = *spread* and spikes"
+    },
+    {
+     "say": "Afterwards, the direction often becomes clearer. The fix: check the economic calendar every morning and don't open new trades around CPI, NFP or Fed events.",
+     "step": 5,
+     "point": "Check the *calendar*, wait out news"
+    }
+   ]
+  },
+  {
+   "kind": "remember",
+   "title": "*Remember*",
+   "cards": [
+    [
+     "Before",
+     "*Plan* before the click"
+    ],
+    [
+     "After",
+     "*Never* move your stop"
+    ]
+   ],
+   "segs": [
+    {
+     "say": "So remember:",
+     "card": -1
+    },
+    {
+     "say": "Entry, stop and target are fixed before you press the button.",
+     "card": 0
+    },
+    {
+     "say": "And a running stop is never moved further away.",
+     "card": 1
+    }
+   ]
+  },
+  {
+   "kind": "summary",
+   "title": "The *Summary*",
+   "hook": "The 10 biggest beginner mistakes in gold trading",
+   "segs": [
+    {
+     "say": "Let's sum up the ten mistakes.",
+     "bullet": null
+    },
+    {
+     "say": "At the entry: no FOMO, and never without a plan.",
+     "bullet": "No FOMO, never without a plan"
+    },
+    {
+     "say": "In the structure: don't trade against the trend, and don't chase every breakout.",
+     "bullet": "Trade with the trend, wait for the close"
+    },
+    {
+     "say": "In the trade: never move your stop, and don't cut your winners short.",
+     "bullet": "The stop stays, the target stays"
+    },
+    {
+     "say": "On risk: at most one to two percent per trade, and no revenge trading.",
+     "bullet": "Max. 1–2 %, no revenge trading"
+    },
+    {
+     "say": "And on timing: fewer but better trades – and always keep an eye on the news.",
+     "bullet": "Fewer trades, news on your radar"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "Wealth Club",
+   "segs": [
+    {
+     "say": "If you'd like to see how we set the entry, stop and target before every trade idea, join our free gold group on Telegram – the link is in the description. You'll also find our bootcamp with fifty-five lessons and daily trade ideas there. See you in the next video!"
+    }
+   ]
+  }
+ ],
+ "lang": "en"
+}
