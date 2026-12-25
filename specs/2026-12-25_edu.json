@@ -1,0 +1,107 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "FUNDAMENTAL",
+  "title": "Der Gold-Treiber, den *kaum einer* prüft",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Gold-Treiber Nr. 1?",
+   "accent": "Kaum einer prüft diese Zahl.",
+   "icon": "alert",
+   "say": "Der unterschätzteste Gold-Treiber? Eine Zahl, die kaum jemand prüft."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "REALZINSEN",
+   "text": "Realzins = Zins minus Inflation. Er zeigt, was Geld wirklich abwirft.",
+   "say": "Realzins heißt: Zins minus Inflation. Also, was Geld wirklich abwirft."
+  },
+  {
+   "type": "counter",
+   "dur": 4.4,
+   "label": "Beispiel: 4 % Zins − 3 % Inflation",
+   "from": 0,
+   "to": 1,
+   "decimals": 0,
+   "prefix": "+",
+   "suffix": " %",
+   "color": "gold",
+   "sub": "= Realzins (Beispielwerte)",
+   "say": "Schritt eins, Beispiel: vier Prozent Zins, drei Prozent Inflation. Ein Prozent Realzins."
+  },
+  {
+   "type": "cards",
+   "dur": 4.8,
+   "title": "SCHRITT 02 · Wenn der Realzins …",
+   "items": [
+    {
+     "left": "steigt",
+     "right": "Gold oft unter Druck",
+     "hot": true
+    },
+    {
+     "left": "fällt",
+     "right": "Gold oft gestützt",
+     "hot": true
+    },
+    {
+     "left": "Warum?",
+     "right": "Gold zahlt keine Zinsen"
+    }
+   ],
+   "say": "Schritt zwei: Steigt der Realzins, gerät Gold oft unter Druck. Fällt er, hilft es Gold."
+  },
+  {
+   "type": "words",
+   "dur": 4.2,
+   "kicker": "SCHRITT 03",
+   "text": "Den Realzins siehst du an der Rendite 10-jähriger US-Inflationsanleihen (TIPS).",
+   "say": "Schritt drei: Ablesen kannst du ihn an zehnjährigen US-Inflationsanleihen."
+  },
+  {
+   "type": "words",
+   "dur": 4.2,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "Den Realzins als festes Gesetz sehen. Er zeigt die Richtung über Wochen – den Einstieg liefert der Chart.",
+   "say": "Typischer Fehler: ihn als Gesetz sehen. Den Einstieg liefert der Chart."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Realzinsen und Dollar im Blick",
+     "color": "gold"
+    },
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: Stop auf Einstieg",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Erst das große Bild. Dann der Chart.",
+   "button": "Kommentiere GOLD",
+   "say": "Wie ich das große Bild lese, zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "FUNDAMENTALS",
+  "title": "The gold driver *almost nobody* checks",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Gold driver No. 1?",
+   "accent": "Almost nobody checks this number.",
+   "icon": "alert",
+   "say": "The most underrated gold driver is a single number – and almost nobody checks it."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "REAL YIELDS",
+   "text": "Real yield = interest rate minus inflation. It shows what money really earns.",
+   "say": "Real yield means: interest rate minus inflation. What money really earns."
+  },
+  {
+   "type": "counter",
+   "dur": 4.4,
+   "label": "Example: 4 % rate − 3 % inflation",
+   "from": 0,
+   "to": 1,
+   "decimals": 0,
+   "prefix": "+",
+   "suffix": " %",
+   "color": "gold",
+   "sub": "= real yield (example values)",
+   "say": "Step one, an example: four percent rate, three percent inflation. One percent real yield."
+  },
+  {
+   "type": "cards",
+   "dur": 4.8,
+   "title": "STEP 02 · When the real yield …",
+   "items": [
+    {
+     "left": "rises",
+     "right": "Gold often under pressure",
+     "hot": true
+    },
+    {
+     "left": "falls",
+     "right": "Gold often supported",
+     "hot": true
+    },
+    {
+     "left": "Why?",
+     "right": "Gold pays no interest"
+    }
+   ],
+   "say": "Step two: When real yields rise, gold often comes under pressure. When they fall, it helps gold."
+  },
+  {
+   "type": "words",
+   "dur": 4.2,
+   "kicker": "STEP 03",
+   "text": "You can read the real yield from 10-year US inflation-protected bonds (TIPS).",
+   "say": "Step three: You can read it from ten-year US inflation-protected bonds."
+  },
+  {
+   "type": "words",
+   "dur": 4.2,
+   "kicker": "COMMON MISTAKE",
+   "text": "Treating real yields as a fixed law. They show the direction over weeks – the chart gives you the entry.",
+   "say": "Common mistake: treating it as a law. The chart gives you the entry."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "Watching real yields and the dollar",
+     "color": "gold"
+    },
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: stop to entry",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Big picture first. Then the chart.",
+   "button": "Comment GOLD",
+   "say": "I show how I read the big picture live in my free group. Comment GOLD."
+  }
+ ],
+ "lang": "en"
+}
