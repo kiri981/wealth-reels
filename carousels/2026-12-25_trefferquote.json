@@ -1,0 +1,67 @@
+{
+ "caption": "Du musst nicht meistens richtig liegen, um als Trader zu überleben 🎯\n\nEntscheidend ist das Verhältnis von Gewinn zu Verlust (CRV) – und dass deine Verluste klein bleiben. 4 Mythen im Faktencheck.\n\n📌 Speicher dir das\n\n💬 Kommentiere GOLD und ich schick dir den Link zur kostenlosen Gold-Community.\n\nKeine Anlageberatung.\n\n#gold #xauusd #risikomanagement #trading #tradingdeutsch",
+ "slides": [
+  {
+   "type": "cover",
+   "pill": "MYTHOS VS. FAKT · RISIKO",
+   "title": "Du brauchst *keine* 70% Trefferquote",
+   "sub": "4 Trading-Mythen – und was wirklich zählt.",
+   "chart": "trend",
+   "tag": "Beispiel-Chart"
+  },
+  {
+   "type": "text",
+   "title": "Was ist die *Trefferquote*?",
+   "body": "Der Anteil deiner Trades, die im Gewinn enden. Allein sagt sie wenig – entscheidend ist, wie groß deine Gewinne im Vergleich zu deinen Verlusten sind (CRV)."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "label": "MYTHOS",
+   "title": "„Ich muss *meistens* richtig liegen“",
+   "body": "Fakt: Mit CRV 1:2 und 40 % Treffern ergeben 10 Trades rechnerisch +2R – 4 × 2R minus 6 × 1R, vor Kosten.",
+   "quote": "Mathe schlägt Bauchgefühl."
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "label": "MYTHOS",
+   "title": "„Hohe Trefferquote = *sicher*“",
+   "body": "Fakt: Wer 9 kleine Gewinne mitnimmt und einen großen Verlust laufen lässt, kann trotz 90 % Treffern im Minus landen.",
+   "quote": "Ein großer Verlust kann viele kleine Gewinne auslöschen."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "label": "MYTHOS",
+   "title": "„Den Verlust hol ich *schnell* zurück“",
+   "body": "Fakt: Nach −50 % brauchst du +100 %, um wieder bei null zu sein. Kleine Verluste sind wichtiger als große Gewinne.",
+   "quote": "−10 % brauchen +11 %. −50 % brauchen +100 %."
+  },
+  {
+   "type": "step",
+   "n": 4,
+   "label": "MYTHOS",
+   "title": "„Mehr Trades = *mehr* Gewinn“",
+   "body": "Fakt: Jeder Trade ohne klares Setup kostet Spread und drückt deinen Schnitt. Qualität vor Menge.",
+   "chart": "range",
+   "tag": "Kein klares Setup"
+  },
+  {
+   "type": "list",
+   "title": "*Merke* dir",
+   "items": [
+    "Trefferquote allein sagt wenig",
+    "CRV mitdenken",
+    "Verluste klein halten",
+    "Lieber weniger, dafür bessere Trades"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Willst du meine *Gold-Setups* live?",
+   "body": "Jeden Tag Briefing, Lern-Reels und Trade-Ideen mit Entry, Stop und Ziel.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
