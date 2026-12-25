@@ -1,0 +1,96 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Gold: schwächstes Jahr seit *2013*?",
+  "chart": "down"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Im Januar Rekordhoch.",
+   "accent": "Jetzt droht das schwächste Gold-Jahr seit 2013.",
+   "icon": "down"
+  },
+  {
+   "type": "counter",
+   "dur": 3.4,
+   "label": "Gold unter dem Rekordhoch",
+   "from": 0,
+   "to": -35,
+   "decimals": 0,
+   "prefix": "rund ",
+   "suffix": " %",
+   "color": "red",
+   "sub": "Rekord: 5.608 $ am 29. Januar"
+  },
+  {
+   "type": "cards",
+   "dur": 4.4,
+   "title": "Die Weihnachtswoche",
+   "items": [
+    {
+     "left": "Mo",
+     "right": "3.638 $ (−0,73 %)"
+    },
+    {
+     "left": "Di",
+     "right": "3.608 $ (−0,49 %)"
+    },
+    {
+     "left": "Tief Mi/Do",
+     "right": "3.568 $",
+     "hot": true
+    },
+    {
+     "left": "Do",
+     "right": "3.646 $ (+0,37 %)"
+    }
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "DIE TREIBER",
+   "text": "10-jährige US-Rendite um 5 %. Markt sieht ~85 % Chance auf Fed-Zinserhöhung im Januar."
+  },
+  {
+   "type": "words",
+   "dur": 3.2,
+   "kicker": "ZWISCHEN DEN JAHREN",
+   "text": "Dünner Feiertagshandel – Bewegungen können größer ausfallen als gewohnt."
+  },
+  {
+   "type": "notify",
+   "dur": 3.0,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Tief bei 3.568 $",
+     "time": "Mi",
+     "color": "red"
+    },
+    {
+     "text": "Erholung auf 3.646 $",
+     "time": "Do",
+     "color": "green"
+    },
+    {
+     "text": "Live-Updates in der Gruppe",
+     "time": "jetzt"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 2.8,
+   "title": "Fakten zuerst, Meinung danach.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
