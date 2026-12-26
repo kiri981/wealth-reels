@@ -1,0 +1,106 @@
+{
+ "voice": true,
+ "voice_speed": 1.2,
+ "cover": {
+  "kicker": "PSYCHOLOGIE",
+  "title": "5 Verluste? *Kein* Weltuntergang",
+  "chart": "down"
+ },
+ "music": "chill",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "text": "5 Verluste in Folge?",
+   "accent": "Deine Strategie ist nicht kaputt.",
+   "icon": "alert",
+   "say": "Fünf Verluste in Folge? Das heißt noch lange nicht, dass deine Strategie kaputt ist."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "VERLUSTSERIE",
+   "text": "Ein einzelner Trade ist Zufall. Erst über viele Trades zeigt sich, ob deine Strategie funktioniert.",
+   "say": "Ein einzelner Trade ist Zufall. Erst über viele Trades zeigt sich deine Strategie."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "SCHRITT 01 · Beispiel",
+   "from": 0,
+   "to": 5,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": "x Minus",
+   "color": "red",
+   "sub": "in Folge – bei 50 % Treffern normal",
+   "say": "Schritt eins, Beispiel: Bei fünfzig Prozent Trefferquote sind fünf Verluste in Folge ganz normal."
+  },
+  {
+   "type": "cards",
+   "dur": 4.4,
+   "title": "SCHRITT 02 · Denk in 20er-Blöcken",
+   "items": [
+    {
+     "left": "01",
+     "right": "Erst nach 20 Trades bewerten"
+    },
+    {
+     "left": "02",
+     "right": "Gleiches Risiko pro Trade",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Plan eingehalten? Abhaken"
+    }
+   ],
+   "say": "Schritt zwei: Bewerte dich nach zwanzig Trades, nicht nach einem. Immer gleiches Risiko."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "SCHRITT 03",
+   "text": "Nach drei Verlusten Pause machen und das Journal prüfen: Fehler oder einfach Pech?",
+   "say": "Schritt drei: Mach eine Pause und prüf dein Journal. Fehler oder einfach Pech?"
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "Nach jeder Serie die Strategie wechseln. So sammelst du nie genug Trades, um zu wissen, was funktioniert.",
+   "say": "Typischer Fehler: ständig die Strategie wechseln. So weißt du nie, was funktioniert."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Heute kein Setup – wir warten",
+     "color": "gold"
+    },
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: Zone erreicht",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Denk in Serien, nicht in Trades.",
+   "button": "Kommentiere GOLD",
+   "say": "Wie ich mit Verlustserien umgehe, zeige ich in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}

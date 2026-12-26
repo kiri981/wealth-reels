@@ -1,0 +1,107 @@
+{
+ "voice": true,
+ "voice_speed": 1.2,
+ "cover": {
+  "kicker": "PSYCHOLOGY",
+  "title": "5 losses? *Not* the end",
+  "chart": "down"
+ },
+ "music": "chill",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 2.8,
+   "text": "5 losses in a row?",
+   "accent": "Your strategy isn't broken.",
+   "icon": "alert",
+   "say": "Five losses in a row? That doesn't mean your strategy is broken."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "LOSING STREAK",
+   "text": "A single trade is random. Only many trades show whether your strategy works.",
+   "say": "A single trade is random. Only many trades reveal your strategy."
+  },
+  {
+   "type": "counter",
+   "dur": 4.2,
+   "label": "STEP 01 · Example",
+   "from": 0,
+   "to": 5,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": "x loss",
+   "color": "red",
+   "sub": "in a row – normal at a 50 % win rate",
+   "say": "Step one, example: with a fifty percent win rate, five losses in a row are normal."
+  },
+  {
+   "type": "cards",
+   "dur": 4.4,
+   "title": "STEP 02 · Think in blocks of 20",
+   "items": [
+    {
+     "left": "01",
+     "right": "Judge only after 20 trades"
+    },
+    {
+     "left": "02",
+     "right": "Same risk on every trade",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Followed the plan? Check"
+    }
+   ],
+   "say": "Step two: judge yourself after twenty trades, not one. Always the same risk."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "STEP 03",
+   "text": "After three losses, take a break and check your journal: mistake or just bad luck?",
+   "say": "Step three: take a break and check your journal. Mistake or just bad luck?"
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPICAL MISTAKE",
+   "text": "Switching strategies after every streak. You never collect enough trades to know what works.",
+   "say": "Typical mistake: constantly switching strategies. Then you never know what works."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "No setup today – we wait",
+     "color": "gold"
+    },
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: zone reached",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Think in streaks, not trades.",
+   "button": "Comment GOLD",
+   "say": "How I handle losing streaks, I show in my free group. Comment GOLD."
+  }
+ ],
+ "lang": "en"
+}
