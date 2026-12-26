@@ -1,0 +1,20 @@
+{
+ "voice": false,
+ "cover": {"kicker": "WOCHEN-REPLAY", "title": "KW 52: *-1 R*", "chart": "down"},
+ "music": "drive",
+ "scenes": [
+  {"type": "hook", "dur": 3.5, "text": "Alle Signale dieser Woche –", "accent": "auch die Verluste.", "icon": "check"},
+  {"type": "cards", "dur": 4.5, "title": "Mittwoch 23.12.", "items": [
+   {"left": "NAS100 BUY", "right": "-135 Pkt · -1 R"},
+   {"left": "US500 BUY", "right": "noch offen"}]},
+  {"type": "cards", "dur": 5.0, "title": "Donnerstag 24.12.", "items": [
+   {"left": "BTCUSD BUY", "right": "+1.551 $ · +2 R", "hot": true},
+   {"left": "NAS100 BUY", "right": "-78 Pkt · -1 R"},
+   {"left": "US500 BUY", "right": "noch offen"}]},
+  {"type": "cards", "dur": 4.5, "title": "Freitag 25.12.", "items": [
+   {"left": "BTCUSD BUY", "right": "-930 $ · -1 R"}]},
+  {"type": "counter", "dur": 4.0, "label": "Woche gesamt", "from": 0, "to": -1, "decimals": 1, "suffix": " R", "color": "red", "sub": "1 Gewinner · 3 Verlierer · 0 BE"},
+  {"type": "words", "dur": 5.5, "kicker": "Ehrlich gesagt", "text": "Diese Woche war rot. Risiko pro Trade fix – darum bleibt eine schlechte Woche klein. Die Summe zählt, nicht der einzelne Trade."},
+  {"type": "cta", "dur": 3.5, "title": "Verluste gehören dazu.", "button": "Kommentiere VIP"}
+ ]
+}
