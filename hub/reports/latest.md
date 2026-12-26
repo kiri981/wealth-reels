@@ -1,10 +1,10 @@
-# Hub-Forschung 2026-12-25
+# Hub-Forschung 2026-12-26
 
 - Gold: 5m 2026-02-15 – 2026-12-24 (201 Tage), Tageskerzen ab 2006-01-03
 - Silber: 5m 2026-09-28 – 2026-12-24 (59 Tage), Tageskerzen ab 2006-01-03
 - Bitcoin: 5m 2026-09-28 – 2026-12-25 (59 Tage), Tageskerzen ab 2020-08-09
-- Ethereum: 5m 2026-11-08 – 2026-12-25 (35 Tage), Tageskerzen ab 2021-01-01
-- Solana: 5m 2026-11-08 – 2026-12-25 (35 Tage), Tageskerzen ab 2021-01-01
+- Ethereum: 5m 2026-11-08 – 2026-12-26 (35 Tage), Tageskerzen ab 2021-01-01
+- Solana: 5m 2026-11-08 – 2026-12-26 (35 Tage), Tageskerzen ab 2021-01-01
 - EUR/USD: 5m 2026-10-01 – 2026-12-24 (54 Tage), Tageskerzen ab 2010-01-01
 - GBP/USD: 5m 2026-10-01 – 2026-12-24 (54 Tage), Tageskerzen ab 2010-01-01
 - AUD/USD: 5m 2026-10-01 – 2026-12-24 (54 Tage), Tageskerzen ab 2010-01-01
@@ -15,9 +15,9 @@
 - EUR/JPY: 5m 2026-10-01 – 2026-12-24 (54 Tage), Tageskerzen ab 2023-01-05
 - GBP/JPY: 5m 2026-10-07 – 2026-12-24 (50 Tage), Tageskerzen ab 2023-01-05
 - EUR/GBP: 5m 2026-11-13 – 2026-12-24 (23 Tage), Tageskerzen ab 2023-01-05
-- XRP: 5m 2026-11-08 – 2026-12-25 (35 Tage), Tageskerzen ab 2021-01-01
-- BNB: 5m 2026-11-08 – 2026-12-25 (35 Tage), Tageskerzen ab 2021-01-01
-- Dogecoin: 5m 2026-11-08 – 2026-12-25 (35 Tage), Tageskerzen ab 2021-01-01
+- XRP: 5m 2026-11-08 – 2026-12-26 (35 Tage), Tageskerzen ab 2021-01-01
+- BNB: 5m 2026-11-08 – 2026-12-26 (35 Tage), Tageskerzen ab 2021-01-01
+- Dogecoin: 5m 2026-11-08 – 2026-12-26 (35 Tage), Tageskerzen ab 2021-01-01
 
 ## Bestehende Strategien
 - **Gold · Session-Ausbruch 03:15 Uhr (≈ 20:15 NY Vortag), Range 30m, Fenster 30m, Ziel 3.0R, SL Mitte, Range < 0.35σ** [paper] Backtest Ø +0.41R (n=135, Holdout 0.26), live n=14 Ø +0.39R
@@ -30,16 +30,16 @@
 - **Nasdaq 100 · Turnaround Tuesday: Montag ≥ 0,5 % im Minus → Kauf; raus bei Schluss > Vortageshoch (max. 4 Tage)** [paper] Backtest (MT5, 4 J.) Ø +0.14R n=38, live n=0
 - **S&P 500 · Turnaround Tuesday: Montag ≥ 0,5 % im Minus → Kauf; raus bei Schluss > Vortageshoch (max. 4 Tage)** [paper] Backtest (MT5, 4 J.) Ø +0.14R n=25, live n=0
 - **Dow Jones · Turnaround Tuesday: Montag ≥ 0,5 % im Minus → Kauf; raus bei Schluss > Vortageshoch (max. 4 Tage)** [paper] Backtest (MT5, 4 J.) Ø +0.08R n=28, live n=0
-- **Bitcoin · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.09R n=810, live n=17 Ø -0.30R
+- **Bitcoin · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.09R n=810, live n=18 Ø -0.34R
 - **Gold · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.07R n=673, live n=14 Ø -0.64R
 - **Nasdaq 100 · TBO Trend-Breakout 1 Std.: 30-Kerzen-Ausbruch mit EMA 200, SL 2·ATR, Ziel 2R, max. 48 Std.** [paper] Backtest (MT5, 4 J.) Ø +0.07R n=704, live n=0
 - **Gold · VIP-Zonen A: Einstieg erst bei CHoCH-Bestätigung aus dem VIP-Kanal, SL/Ziele wie angesagt (je 1/3), nach Ziel 1 Einstand** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=0
 - **Gold · Kevins VIP-Trade-Ideen (Einstieg/SL/Ziele wie gepostet, Management wie angesagt)** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=19 Ø -0.17R
 
 ## Suche nach neuen Strategien
-- sess: 1500 neue Varianten getestet (insgesamt 35600), bestanden: 0
-- rbo: 450 neue Varianten getestet (insgesamt 8804), bestanden: 0
-- swing: 300 neue Varianten getestet (insgesamt 6081), bestanden: 0
+- sess: 1500 neue Varianten getestet (insgesamt 37100), bestanden: 0
+- rbo: 450 neue Varianten getestet (insgesamt 9254), bestanden: 0
+- swing: 300 neue Varianten getestet (insgesamt 6381), bestanden: 0
 - deriv: 0 neue Varianten getestet (insgesamt 1728), bestanden: 0
 - fxs: 0 neue Varianten getestet (insgesamt 60), bestanden: 0
 - Heute keine neue Strategie, die alle Prüfungen besteht.
@@ -61,9 +61,9 @@
 - Gold · VIP-Zonen A: Einstieg erst bei CHoCH-Bestätigung aus dem VIP-Kanal, SL/Ziele wie angesagt (je 1/3), nach Ziel 1 Einstand [paper]
 - Gold · Kevins VIP-Trade-Ideen (Einstieg/SL/Ziele wie gepostet, Management wie angesagt) [paper]
 
-_Laufzeit 14s_
+_Laufzeit 13s_
 
-## Lernmodelle 2026-12-25
+## Lernmodelle 2026-12-26
 - Gold Long Scalp 2 Std.: Validierung Ø -0.10R · TEST 1069 Trades Ø -0.12R, t -4.1 → nein
 - Gold Short Scalp 2 Std.: Validierung Ø -0.01R · TEST 1069 Trades Ø -0.0R, t -0.1 → nein
 - Gold Long Intraday 8 Std.: Validierung Ø -0.12R · TEST 85 Trades Ø -0.09R, t -0.6 → nein
@@ -72,10 +72,10 @@ _Laufzeit 14s_
 - Silber Short Scalp 2 Std.: Validierung Ø +0.00R · TEST 80 Trades Ø -0.18R, t -1.7 → nein
 - Silber Long Intraday 8 Std.: Validierung Ø -0.26R · TEST 60 Trades Ø -0.18R, t -1.0 → nein
 - Silber Short Intraday 8 Std.: Validierung Ø +0.07R · TEST 135 Trades Ø -0.13R, t -1.1 → nein
-- Bitcoin Long Scalp 2 Std.: Validierung Ø -0.14R · TEST 417 Trades Ø -0.0R, t -0.1 → nein
-- Bitcoin Short Scalp 2 Std.: Validierung Ø +0.20R · TEST 14 Trades Ø 0.0R, t 0.0 → nein
-- Bitcoin Long Intraday 8 Std.: Validierung Ø -0.04R · TEST 40 Trades Ø 0.24R, t 1.0 → nein
-- Bitcoin Short Intraday 8 Std.: Validierung Ø +0.77R · TEST 17 Trades Ø -0.56R, t -2.0 → nein
+- Bitcoin Long Scalp 2 Std.: Validierung Ø -0.12R · TEST 423 Trades Ø 0.0R, t 0.0 → nein
+- Bitcoin Short Scalp 2 Std.: Validierung Ø +0.17R · TEST 9 Trades Ø -0.27R, t -0.8 → nein
+- Bitcoin Long Intraday 8 Std.: Validierung Ø -0.02R · TEST 84 Trades Ø -0.23R, t -1.6 → nein
+- Bitcoin Short Intraday 8 Std.: Validierung Ø +0.80R · TEST 18 Trades Ø -0.59R, t -2.2 → nein
 - Ethereum: noch zu wenig 5-Min.-Daten (< 60 Tage)
 - Solana: noch zu wenig 5-Min.-Daten (< 60 Tage)
 - EUR/USD Long Scalp 2 Std.: Validierung Ø -0.24R · TEST 224 Trades Ø -0.29R, t -4.5 → nein
