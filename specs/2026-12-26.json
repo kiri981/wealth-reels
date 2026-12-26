@@ -1,0 +1,102 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Gold-Woche in *3 Fakten*",
+  "chart": "down"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.2,
+   "text": "Gold fällt die 3. Woche in Folge.",
+   "accent": "Aber Fakt 3 überrascht.",
+   "icon": "down"
+  },
+  {
+   "type": "counter",
+   "dur": 3.4,
+   "label": "FAKT 1 · Gold diese Woche",
+   "from": 0,
+   "to": -0.8,
+   "decimals": 1,
+   "suffix": " %",
+   "color": "red",
+   "sub": "3. Wochenminus in Folge · 3.646,70 $ (Futures)"
+  },
+  {
+   "type": "cards",
+   "dur": 4.6,
+   "title": "FAKT 2: Silber leidet doppelt",
+   "items": [
+    {
+     "left": "Gold",
+     "right": "−19 % in 1 Jahr"
+    },
+    {
+     "left": "Silber",
+     "right": "−40 % in 1 Jahr",
+     "hot": true
+    },
+    {
+     "left": "Ratio",
+     "right": "85 (vorher 63)"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "dur": 4.6,
+   "title": "FAKT 3: In Euro milder (1 Jahr)",
+   "items": [
+    {
+     "left": "USD",
+     "right": "Gold −19 %"
+    },
+    {
+     "left": "GBP",
+     "right": "Gold −15 %"
+    },
+    {
+     "left": "EUR",
+     "right": "Gold −11,6 %",
+     "hot": true
+    },
+    {
+     "left": "Dollar",
+     "right": "+8,5 % stärker"
+    }
+   ]
+  },
+  {
+   "type": "notify",
+   "dur": 3.0,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "3. Wochenminus in Folge",
+     "time": "Do",
+     "color": "red"
+    },
+    {
+     "text": "Fed-Protokoll",
+     "time": "Mi 30.12."
+    },
+    {
+     "text": "Live-Updates in der Gruppe",
+     "time": "jetzt"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 2.8,
+   "title": "Fakten zuerst. Dann der Plan.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
