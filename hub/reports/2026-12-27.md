@@ -121,4 +121,4 @@ _Laufzeit 12s_
 
 ## Plausibilität (Agent)
 - Keine neue Strategie aufgenommen, nichts auszusortieren.
-- Hinweis: Bitcoin-5m-Kerzen in D1 haben eine Lücke von ca. 22 Std. (26.12. 00:35 – 26.12. 22:40 UTC); Altcoins vollständig. Metalle/Devisen: Wochenende, keine neuen Kerzen. COT/ETF ohne neue Daten.
+- Hinweis: Bitcoin-5m-Kerzen in D1 haben eine Lücke von ca. 22 Std. (26.12. 00:00 – 26.12. 22:00 UTC); Altcoins vollständig. Metalle/Devisen: Wochenende, keine neuen Kerzen. COT/ETF ohne neue Daten.
