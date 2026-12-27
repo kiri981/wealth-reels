@@ -1,0 +1,25 @@
+{
+ "cover": {"kicker": "WOCHENAUSBLICK", "title": "Gold *neutral* – Mo 28.12.", "chart": "range"},
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Mein Gold-Plan für die Feiertagswoche steht.", "accent": "Hier sind meine Zonen.", "icon": "clock"},
+  {"type": "shot", "dur": 4.5, "image": "https://raw.githubusercontent.com/kiri981/wealth-reels/main/outlooks/2026-12-28/1_4h.jpg", "kicker": "4H · RICHTUNG", "time": "4H abwärts – letzter BOS bei 3613.61"},
+  {"type": "shot", "dur": 4.5, "image": "https://raw.githubusercontent.com/kiri981/wealth-reels/main/outlooks/2026-12-28/2_1h.jpg", "kicker": "1H · STRUKTUR", "time": "1H aufwärts – Preis im Premium"},
+  {"type": "shot", "dur": 4.5, "image": "https://raw.githubusercontent.com/kiri981/wealth-reels/main/outlooks/2026-12-28/3_15m.jpg", "kicker": "15M · DETAIL", "time": "Zeitebenen uneinig – ich warte auf die Zonen"},
+  {"type": "cards", "dur": 4.6, "title": "Meine Zonen", "items": [
+    {"left": "Supply", "right": "1H FVG · 3649.42 – 3651.44", "hot": true},
+    {"left": "Supply", "right": "4H FVG · 3640.38 – 3641.75", "hot": true},
+    {"left": "Demand", "right": "1H OB · 3615.91 – 3629.28", "hot": true},
+    {"left": "Demand", "right": "4H OB · 3602.31 – 3613.56"}
+  ]},
+  {"type": "cards", "dur": 4.6, "title": "Liquidität & Termine", "items": [
+    {"left": "PDH ⬆️", "right": "3662.65"},
+    {"left": "PWH ⬆️", "right": "3690.20"},
+    {"left": "PDL ⬇️", "right": "3606.62"},
+    {"left": "Mi 20:00", "right": "FOMC Meeting Minutes", "hot": true}
+  ]},
+  {"type": "words", "dur": 4.8, "kicker": "MEIN PLAN", "text": "1H FVG anlaufen, CHOCH auf 5m, Short Richtung 3615.41. 1H-Schluss über 3676.22: Short-Idee ungültig."},
+  {"type": "cta", "dur": 3.0, "title": "Erst die Zone, dann die Bestätigung.", "button": "Kommentiere GOLD"}
+ ]
+}
