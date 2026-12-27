@@ -1,0 +1,270 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "RISIKO",
+  "title": "*Zwei Ziele* statt alles oder nichts",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Fast am Ziel – und alles weg?",
+   "accent": "2 Ziele lösen das.",
+   "icon": "alert",
+   "say": "Fast am Ziel, und dann ist der ganze Gewinn wieder weg? Zwei Ziele lösen das."
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "TEILGEWINNE",
+   "text": "Du schließt einen Teil der Position früh – der Rest läuft weiter.",
+   "say": "Teilgewinne heißt: Du schließt einen Teil früh, der Rest läuft weiter."
+  },
+  {
+   "type": "candles",
+   "dur": 5.6,
+   "step": "SCHRITT 01",
+   "title": "Zwei Ziele: *TP1* und *TP2*",
+   "caption": "TP1 sichert Gewinn, TP2 holt die Bewegung.",
+   "candles": [
+    [
+     100.0,
+     100.25,
+     99.12,
+     99.4
+    ],
+    [
+     99.4,
+     99.69,
+     98.57,
+     98.9
+    ],
+    [
+     98.9,
+     99.48,
+     98.57,
+     99.2
+    ],
+    [
+     99.2,
+     99.29,
+     98.59,
+     98.8
+    ],
+    [
+     98.8,
+     100.03,
+     98.54,
+     99.7
+    ],
+    [
+     99.7,
+     101.12,
+     99.59,
+     100.8
+    ],
+    [
+     100.8,
+     101.81,
+     100.65,
+     101.6
+    ],
+    [
+     101.6,
+     103.03,
+     101.37,
+     102.8
+    ],
+    [
+     102.8,
+     103.88,
+     102.66,
+     103.8
+    ],
+    [
+     103.8,
+     103.96,
+     102.77,
+     103.1
+    ],
+    [
+     103.1,
+     103.39,
+     102.38,
+     102.5
+    ],
+    [
+     102.5,
+     103.0,
+     102.38,
+     102.7
+    ],
+    [
+     102.7,
+     102.95,
+     102.19,
+     102.3
+    ],
+    [
+     102.3,
+     103.28,
+     101.98,
+     103.2
+    ],
+    [
+     103.2,
+     104.44,
+     103.06,
+     104.3
+    ],
+    [
+     104.3,
+     105.35,
+     103.98,
+     105.0
+    ],
+    [
+     105.0,
+     106.36,
+     104.66,
+     106.2
+    ],
+    [
+     106.2,
+     107.43,
+     105.94,
+     107.2
+    ],
+    [
+     107.2,
+     108.24,
+     106.87,
+     108.1
+    ],
+    [
+     108.1,
+     108.37,
+     107.26,
+     107.6
+    ]
+   ],
+   "footer": "Beispielhafte Darstellung",
+   "levels": [
+    {
+     "price": 108.1,
+     "text": "TP2",
+     "color": "green",
+     "from_i": 4
+    },
+    {
+     "price": 103.8,
+     "text": "TP1",
+     "color": "gold",
+     "from_i": 4
+    },
+    {
+     "price": 99.7,
+     "text": "",
+     "color": "white",
+     "from_i": 4
+    },
+    {
+     "price": 98.3,
+     "text": "STOP LOSS",
+     "color": "red",
+     "from_i": 4
+    }
+   ],
+   "tags": [
+    {
+     "i": 4,
+     "price": 99.7,
+     "text": "BUY",
+     "color": "white"
+    },
+    {
+     "i": 8,
+     "price": 103.88,
+     "text": "TP1 · TEILGEWINN",
+     "color": "gold"
+    },
+    {
+     "i": 18,
+     "price": 108.24,
+     "text": "TP2",
+     "color": "green"
+    }
+   ],
+   "say": "Schritt eins: Setz zwei Ziele. TP eins am ersten Widerstand, TP zwei am Hauptziel."
+  },
+  {
+   "type": "cards",
+   "dur": 4.6,
+   "title": "SCHRITT 02 · Beispiel-Aufteilung",
+   "items": [
+    {
+     "left": "TP1",
+     "right": "50 % schließen",
+     "hot": true
+    },
+    {
+     "left": "Stop",
+     "right": "danach absichern"
+    },
+    {
+     "left": "TP2",
+     "right": "Rest laufen lassen"
+    }
+   ],
+   "say": "Schritt zwei, zum Beispiel: Bei TP eins die Hälfte schließen, den Rest laufen lassen."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "SCHRITT 03",
+   "text": "Plane die Aufteilung vor dem Einstieg – nicht mitten im Trade.",
+   "say": "Schritt drei: Plane die Aufteilung vor dem Einstieg, nicht mitten im Trade."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "TP1 viel zu nah setzen. Dann gleicht dein Gewinn das Risiko nie aus.",
+   "say": "Typischer Fehler: TP eins viel zu nah. Dann gleicht dein Gewinn das Risiko nie aus."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: TP1 erreicht – Teilgewinn",
+     "color": "gold"
+    },
+    {
+     "text": "Heute kein Setup – wir warten",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Erst sichern. Dann laufen lassen.",
+   "button": "Kommentiere GOLD",
+   "say": "Wie ich meine Ziele setze, zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}

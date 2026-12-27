@@ -1,0 +1,274 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "RISK",
+  "title": "*Two targets*, not all or nothing",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Almost at target – then it’s gone?",
+   "accent": "2 targets fix that.",
+   "icon": "alert",
+   "say": "Almost at your target, and then the whole profit is gone again? Two targets fix that."
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "PARTIAL PROFITS",
+   "text": "You close part of the position early – the rest keeps running.",
+   "say": "Partial profits means: you close part early, and the rest keeps running."
+  },
+  {
+   "type": "candles",
+   "dur": 5.6,
+   "step": "STEP 01",
+   "title": "Two targets: *TP1* and *TP2*",
+   "caption": "TP1 locks in profit, TP2 catches the move.",
+   "candles": [
+    [
+     100.0,
+     100.25,
+     99.12,
+     99.4
+    ],
+    [
+     99.4,
+     99.69,
+     98.57,
+     98.9
+    ],
+    [
+     98.9,
+     99.48,
+     98.57,
+     99.2
+    ],
+    [
+     99.2,
+     99.29,
+     98.59,
+     98.8
+    ],
+    [
+     98.8,
+     100.03,
+     98.54,
+     99.7
+    ],
+    [
+     99.7,
+     101.12,
+     99.59,
+     100.8
+    ],
+    [
+     100.8,
+     101.81,
+     100.65,
+     101.6
+    ],
+    [
+     101.6,
+     103.03,
+     101.37,
+     102.8
+    ],
+    [
+     102.8,
+     103.88,
+     102.66,
+     103.8
+    ],
+    [
+     103.8,
+     103.96,
+     102.77,
+     103.1
+    ],
+    [
+     103.1,
+     103.39,
+     102.38,
+     102.5
+    ],
+    [
+     102.5,
+     103.0,
+     102.38,
+     102.7
+    ],
+    [
+     102.7,
+     102.95,
+     102.19,
+     102.3
+    ],
+    [
+     102.3,
+     103.28,
+     101.98,
+     103.2
+    ],
+    [
+     103.2,
+     104.44,
+     103.06,
+     104.3
+    ],
+    [
+     104.3,
+     105.35,
+     103.98,
+     105.0
+    ],
+    [
+     105.0,
+     106.36,
+     104.66,
+     106.2
+    ],
+    [
+     106.2,
+     107.43,
+     105.94,
+     107.2
+    ],
+    [
+     107.2,
+     108.24,
+     106.87,
+     108.1
+    ],
+    [
+     108.1,
+     108.37,
+     107.26,
+     107.6
+    ]
+   ],
+   "footer": "Example illustration",
+   "levels": [
+    {
+     "price": 108.1,
+     "text": "TP2",
+     "color": "green",
+     "from_i": 4
+    },
+    {
+     "price": 103.8,
+     "text": "TP1",
+     "color": "gold",
+     "from_i": 4
+    },
+    {
+     "price": 99.7,
+     "text": "",
+     "color": "white",
+     "from_i": 4
+    },
+    {
+     "price": 98.3,
+     "text": "STOP LOSS",
+     "color": "red",
+     "from_i": 4
+    }
+   ],
+   "tags": [
+    {
+     "i": 4,
+     "price": 99.7,
+     "text": "BUY",
+     "color": "white"
+    },
+    {
+     "i": 8,
+     "price": 103.88,
+     "text": "TP1 · PARTIAL PROFIT",
+     "color": "gold"
+    },
+    {
+     "i": 18,
+     "price": 108.24,
+     "text": "TP2",
+     "color": "green"
+    }
+   ],
+   "say": "Step one: set two targets. TP one at the first resistance, TP two at the main target."
+  },
+  {
+   "type": "cards",
+   "dur": 4.6,
+   "title": "STEP 02 · Example split",
+   "items": [
+    {
+     "left": "TP1",
+     "right": "close 50 %",
+     "hot": true
+    },
+    {
+     "left": "Stop",
+     "right": "then protect it"
+    },
+    {
+     "left": "TP2",
+     "right": "let the rest run"
+    }
+   ],
+   "say": "Step two, for example: close half at TP one, and let the rest run."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "STEP 03",
+   "text": "Plan the split before you enter – not in the middle of the trade.",
+   "say": "Step three: plan the split before you enter, not in the middle of the trade."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "TYPICAL MISTAKE",
+   "text": "Setting TP1 far too close. Then your profit never makes up for the risk.",
+   "say": "Typical mistake: TP one far too close. Then your profit never makes up for the risk."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyse the market *yourself*?",
+   "items": [
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: TP1 hit – partial profit",
+     "color": "gold"
+    },
+    {
+     "text": "No setup today – we wait",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyse the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Lock it in. Then let it run.",
+   "button": "Comment GOLD",
+   "say": "I show how I set my targets live in my free group. Comment GOLD.",
+   "sub": "Gold ideas live on Telegram",
+   "disclaimer": "Not financial advice. Trading involves risk of loss."
+  }
+ ],
+ "lang": "en",
+ "footer": "Not financial advice · Trading involves risk of loss"
+}
