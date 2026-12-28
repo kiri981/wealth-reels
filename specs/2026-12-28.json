@@ -1,0 +1,97 @@
+{
+ "cover": {
+  "kicker": "MARKT",
+  "title": "Gold: *35 %* unter Rekord",
+  "chart": "down"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Im Januar fast 5.600 $.",
+   "accent": "Heute 35 % tiefer. Warum?",
+   "icon": "down"
+  },
+  {
+   "type": "counter",
+   "dur": 3.4,
+   "label": "Gold seit Jahresbeginn",
+   "from": 0,
+   "to": -15.9,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "sub": "Stand 24.12. · Spot heute ~3.621 $"
+  },
+  {
+   "type": "cards",
+   "dur": 4.6,
+   "title": "Die 3 Bremsen für Gold",
+   "items": [
+    {
+     "left": "Fed",
+     "right": "Zinserhöhung am 9.12.",
+     "hot": true
+    },
+    {
+     "left": "Renditen",
+     "right": "US-Anleihen über 5 %"
+    },
+    {
+     "left": "Dollar",
+     "right": "Nahe 21-Monats-Hoch"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "dur": 3.4,
+   "label": "Zinserhöhung im Januar?",
+   "from": 0,
+   "to": 85,
+   "decimals": 0,
+   "prefix": "~",
+   "suffix": " %",
+   "color": "red",
+   "sub": "Markterwartung laut Kitco"
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "Worauf es ankommt",
+   "text": "Fallen die Renditen unter 5 Prozent, verliert Gold eine Bremse."
+  },
+  {
+   "type": "notify",
+   "dur": 3.0,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Renditen & Dollar im Blick",
+     "time": "täglich"
+    },
+    {
+     "text": "Fed-Protokoll",
+     "time": "Mi 20:00",
+     "color": "red"
+    },
+    {
+     "text": "Live-Updates in der Gruppe",
+     "time": "jetzt"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 2.8,
+   "title": "Treiber kennen. Dann handeln.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
