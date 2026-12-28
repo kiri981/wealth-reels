@@ -1,0 +1,102 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "LERN-REEL",
+  "title": "Die Trendlinie braucht *3 Berührungen*",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Trendlinie falsch gezeichnet?",
+   "accent": "3 Berührungen machen den Unterschied.",
+   "icon": "up",
+   "say": "Die meisten zeichnen Trendlinien falsch. Drei Berührungen machen den Unterschied."
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "TRENDLINIE",
+   "text": "Sie verbindet die Tiefs im Aufwärtstrend – oder die Hochs im Abwärtstrend.",
+   "say": "Eine Trendlinie verbindet im Aufwärtstrend die Tiefs, im Abwärtstrend die Hochs."
+  },
+  {
+   "type": "candles",
+   "dur": 5.6,
+   "pattern": "trendline",
+   "step": "SCHRITT 01",
+   "title": "Zwei Punkte zeichnen, der *dritte* bestätigt",
+   "caption": "Erst die dritte Berührung macht die Linie gültig.",
+   "say": "Schritt eins: Zwei Tiefs verbinden. Erst die dritte Berührung bestätigt die Linie."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "SCHRITT 02",
+   "text": "Zeichne durch die Dochte oder die Körper – aber bleib bei einer Methode.",
+   "say": "Schritt zwei: Zeichne durch Dochte oder Körper, aber bleib immer bei einer Methode."
+  },
+  {
+   "type": "cards",
+   "dur": 4.6,
+   "title": "SCHRITT 03 · Gültig oder nicht?",
+   "items": [
+    {
+     "left": "3 Punkte",
+     "right": "gültig",
+     "hot": true
+    },
+    {
+     "left": "2 Punkte",
+     "right": "erst eine Idee"
+    },
+    {
+     "left": "zu steil",
+     "right": "bricht oft schnell"
+    }
+   ],
+   "say": "Schritt drei: Drei Berührungen sind gültig, zwei nur eine Idee. Sehr steile Linien brechen oft schnell."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "Die Linie so lange verschieben, bis sie zu deinem Trade passt.",
+   "say": "Typischer Fehler: die Linie so lange verschieben, bis sie zu deinem Trade passt."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: Trendlinie hält – 3. Berührung",
+     "color": "gold"
+    },
+    {
+     "text": "Heute kein Setup – wir warten",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Drei Berührungen. Dann zählt sie.",
+   "button": "Kommentiere GOLD",
+   "say": "Wie ich Trendlinien zeichne, zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}

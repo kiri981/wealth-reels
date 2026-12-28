@@ -1,0 +1,141 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "LEARN",
+  "title": "A trendline needs *3 touches*",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Drawing trendlines wrong?",
+   "accent": "3 touches make the difference.",
+   "icon": "up",
+   "say": "Most traders draw trendlines wrong. Three touches make the difference."
+  },
+  {
+   "type": "words",
+   "dur": 3.6,
+   "kicker": "TRENDLINE",
+   "text": "It connects the lows in an uptrend – or the highs in a downtrend.",
+   "say": "A trendline connects the lows in an uptrend, and the highs in a downtrend."
+  },
+  {
+   "type": "candles",
+   "dur": 5.6,
+   "pattern": "trendline",
+   "step": "STEP 01",
+   "title": "Draw two points, the *third* confirms",
+   "caption": "Only the third touch makes the line valid.",
+   "say": "Step one: connect two lows. Only the third touch confirms the line.",
+   "footer": "Illustrative example",
+   "lines": [
+    {
+     "i0": 4,
+     "p0": 101.22520084981096,
+     "i1": 21,
+     "p1": 106.96452320359553,
+     "color": "gold",
+     "text": "TRENDLINE"
+    }
+   ],
+   "tags": [
+    {
+     "i": 4,
+     "price": 101.22520084981096,
+     "text": "1",
+     "color": "white"
+    },
+    {
+     "i": 9,
+     "price": 102.96323683621819,
+     "text": "2",
+     "color": "white"
+    },
+    {
+     "i": 14,
+     "price": 104.65127282262542,
+     "text": "3",
+     "color": "white"
+    },
+    {
+     "i": 21,
+     "price": 99.98268409337261,
+     "text": "BREAK",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "STEP 02",
+   "text": "Draw through the wicks or the bodies – but stick to one method.",
+   "say": "Step two: draw through wicks or bodies, but always stick to one method."
+  },
+  {
+   "type": "cards",
+   "dur": 4.6,
+   "title": "STEP 03 · Valid or not?",
+   "items": [
+    {
+     "left": "3 points",
+     "right": "valid",
+     "hot": true
+    },
+    {
+     "left": "2 points",
+     "right": "just an idea"
+    },
+    {
+     "left": "too steep",
+     "right": "often breaks fast"
+    }
+   ],
+   "say": "Step three: three touches are valid, two are just an idea. Very steep lines often break fast."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "COMMON MISTAKE",
+   "text": "Moving the line until it fits your trade.",
+   "say": "Common mistake: moving the line until it fits your trade."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: trendline holds – 3rd touch",
+     "color": "gold"
+    },
+    {
+     "text": "No setup today – we wait",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Three touches. Then it counts.",
+   "button": "Comment GOLD",
+   "say": "I show how I draw trendlines live in my free group. Comment GOLD."
+  }
+ ],
+ "lang": "en",
+ "footer": "Not financial advice · Trading involves risk of loss"
+}
