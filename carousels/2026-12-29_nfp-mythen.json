@@ -1,0 +1,56 @@
+{
+ "caption": "4 NFP-Mythen, die dich Geld kosten können 🧐\n\nFreitag, 8. Januar, 14:30 Uhr (deutsche Zeit): Der erste US-Arbeitsmarktbericht des Jahres. Gold kann in Minuten stark schwanken – hier trennen wir Mythos und Fakt.\n\n📌 Speicher dir das\n\n💬 Kommentiere GOLD und ich schick dir den Link zur kostenlosen Gold-Community.\n\nKeine Anlageberatung.\n\n#gold #xauusd #nfp #trading #tradingdeutsch",
+ "slides": [
+  {
+   "type": "cover",
+   "pill": "FR, 8. JANUAR · 14:30 UHR",
+   "title": "NFP: *Mythos* vs. Fakt",
+   "sub": "4 Irrtümer rund um den Arbeitsmarktbericht – und was wirklich stimmt.",
+   "chart": "spike",
+   "tag": "14:30 NFP"
+  },
+  {
+   "type": "text",
+   "title": "Was kommt am *8. Januar*?",
+   "body": "Um 14:30 Uhr deutscher Zeit erscheint der US-Arbeitsmarktbericht (NFP) für Dezember. Er zeigt, wie viele Jobs in den USA entstanden sind – und kann Gold in Minuten kräftig bewegen."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "title": "„Gute Zahl = Gold *fällt*“",
+   "body": "Fakt: Es zählt die Zahl im Vergleich zur Erwartung – plus Arbeitslosenquote, Löhne und Korrekturen der Vormonate. Die Reaktion ist nie garantiert.",
+   "label": "MYTHOS"
+  },
+  {
+   "type": "step",
+   "n": 2,
+   "title": "„Die erste Kerze zeigt die *Richtung*“",
+   "body": "Fakt: Der erste Ausschlag dreht oft wieder. Warte mindestens den Schluss der ersten 15-Minuten-Kerze ab.",
+   "chart": "sweep",
+   "tag": "Fehlausbruch",
+   "label": "MYTHOS"
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "title": "„Mein Stop schützt mich *immer*“",
+   "body": "Fakt: Um 14:30 Uhr wird der Spread oft viel breiter, und Kurse können springen. Dein Stop kann schlechter ausgeführt werden als geplant.",
+   "quote": "Kleinere Position statt Hoffnung.",
+   "label": "MYTHOS"
+  },
+  {
+   "type": "step",
+   "n": 4,
+   "title": "„An NFP *muss* ich traden“",
+   "body": "Fakt: Zuschauen ist eine Entscheidung. Viele Profis warten, bis sich der Markt beruhigt hat.",
+   "quote": "Kein Trade ist auch ein Trade.",
+   "label": "MYTHOS"
+  },
+  {
+   "type": "cta",
+   "title": "Willst du meine *Gold-Setups* live?",
+   "body": "Jeden Tag Briefing, Lern-Reels und Trade-Ideen mit Entry, Stop und Ziel.",
+   "button": "Kommentiere GOLD"
+  }
+ ]
+}
