@@ -1,0 +1,44 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "FUNDAMENTAL",
+  "title": "Die *teuerste Minute* im Gold-Trading",
+  "chart": "sweep"
+ },
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Die teuerste Minute?", "accent": "Die erste nach der News.", "icon": "clock",
+   "say": "Die teuerste Minute im Gold-Trading? Die erste nach der News."},
+  {"type": "words", "dur": 4.0, "kicker": "NEWS-MINUTE",
+   "text": "Nach NFP, CPI oder Fed springt Gold in Sekunden – oft in beide Richtungen.",
+   "say": "Nach NFP, CPI oder Fed springt Gold in Sekunden, oft in beide Richtungen."},
+  {"type": "candles", "dur": 5.0, "pattern": "fakeout", "step": "SCHRITT 01",
+   "title": "Erst hoch, dann *runter*",
+   "caption": "Die erste Bewegung ist oft nicht die echte.",
+   "say": "Schritt eins: Die erste Bewegung ist oft eine Falle. Erst hoch, dann runter."},
+  {"type": "cards", "dur": 4.8, "title": "SCHRITT 02 · Was in der Minute passiert",
+   "items": [
+    {"left": "Spread", "right": "wird breiter", "hot": true},
+    {"left": "Slippage", "right": "schlechtere Ausführung", "hot": true},
+    {"left": "Stops", "right": "werden reihenweise abgeholt"}
+   ],
+   "say": "Schritt zwei: Der Spread wird breiter, Orders rutschen, Stops werden reihenweise abgeholt."},
+  {"type": "words", "dur": 4.0, "kicker": "SCHRITT 03",
+   "text": "Warte, bis die erste 5-Minuten-Kerze geschlossen ist. Dann zählt die Richtung.",
+   "say": "Schritt drei: Warte, bis die erste Fünf-Minuten-Kerze geschlossen ist."},
+  {"type": "words", "dur": 4.0, "kicker": "TYPISCHER FEHLER",
+   "text": "Direkt in den ersten Spike springen – aus Angst, etwas zu verpassen.",
+   "say": "Typischer Fehler: direkt in den ersten Spike springen, aus Angst, etwas zu verpassen."},
+  {"type": "notify", "dur": 3.6, "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {"text": "News-Tag: erst die Kerze abwarten", "color": "gold"},
+    {"text": "Neue Gold-Idee: XAUUSD BUY", "color": "green"},
+    {"text": "Update: Stop auf Einstieg", "color": "gold"}
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"},
+  {"type": "cta", "dur": 3.2, "title": "Erst die News. Dann der Trade.", "button": "Kommentiere GOLD",
+   "say": "Wie ich News-Tage handle, zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."}
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "FUNDAMENTALS",
+  "title": "The *most expensive minute* in gold trading",
+  "chart": "sweep"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "The most expensive minute?",
+   "accent": "The first one after the news.",
+   "icon": "clock",
+   "say": "The most expensive minute in gold trading? The first one after the news."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "NEWS MINUTE",
+   "text": "After NFP, CPI or the Fed, gold jumps within seconds – often both ways.",
+   "say": "After NFP, CPI or the Fed, gold jumps within seconds, often in both directions."
+  },
+  {
+   "type": "candles",
+   "dur": 5.0,
+   "pattern": "fakeout",
+   "step": "STEP 01",
+   "title": "First up, then *down*",
+   "caption": "The first move is often not the real one.",
+   "say": "Step one: the first move is often a trap. First up, then down."
+  },
+  {
+   "type": "cards",
+   "dur": 4.8,
+   "title": "STEP 02 · What happens in that minute",
+   "items": [
+    {
+     "left": "Spread",
+     "right": "gets wider",
+     "hot": true
+    },
+    {
+     "left": "Slippage",
+     "right": "worse fills",
+     "hot": true
+    },
+    {
+     "left": "Stops",
+     "right": "get hit one after another"
+    }
+   ],
+   "say": "Step two: the spread widens, orders slip, and stops get hit one after another."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "STEP 03",
+   "text": "Wait until the first 5-minute candle has closed. Then the direction counts.",
+   "say": "Step three: wait until the first five-minute candle has closed."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "COMMON MISTAKE",
+   "text": "Jumping into the first spike – out of fear of missing out.",
+   "say": "Common mistake: jumping into the first spike, out of fear of missing out."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "News day: wait for the candle first",
+     "color": "gold"
+    },
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: stop moved to entry",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "First the news. Then the trade.",
+   "button": "Comment GOLD",
+   "say": "I show how I trade news days live in my free group. Comment GOLD."
+  }
+ ],
+ "lang": "en"
+}
