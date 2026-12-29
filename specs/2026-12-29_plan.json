@@ -1,0 +1,25 @@
+{
+ "cover": {"kicker": "TAGESAUSBLICK", "title": "Gold *bärisch* – Mi 30.12.", "chart": "down"},
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Mein Gold-Plan für Mittwoch steht.", "accent": "Hier sind meine Zonen.", "icon": "down"},
+  {"type": "shot", "dur": 4.5, "image": "https://raw.githubusercontent.com/kiri981/wealth-reels/main/outlooks/2026-12-30/1_4h.jpg", "kicker": "4H · RICHTUNG", "time": "4H abwärts – BOS bei 3581.70"},
+  {"type": "shot", "dur": 4.5, "image": "https://raw.githubusercontent.com/kiri981/wealth-reels/main/outlooks/2026-12-30/2_1h.jpg", "kicker": "1H · STRUKTUR", "time": "1H abwärts – BOS bei 3568.17"},
+  {"type": "shot", "dur": 4.5, "image": "https://raw.githubusercontent.com/kiri981/wealth-reels/main/outlooks/2026-12-30/3_15m.jpg", "kicker": "15M · DETAIL", "time": "Gold am 14-Tage-Tief – Preis im Discount"},
+  {"type": "cards", "dur": 4.6, "title": "Meine Zonen", "items": [
+    {"left": "Supply", "right": "1H FVG · 3546.98 – 3548.07"},
+    {"left": "Supply", "right": "15m FVG · 3551.28 – 3554.89"},
+    {"left": "Supply", "right": "1H FVG · 3567.03 – 3574.67", "hot": true},
+    {"left": "Demand", "right": "Keine unberührte Zone"}
+  ]},
+  {"type": "cards", "dur": 4.6, "title": "Liquidität & Termine", "items": [
+    {"left": "Asia L ⬆️", "right": "3589.78"},
+    {"left": "PDH ⬆️", "right": "3643.81"},
+    {"left": "Tagestief ⬇️", "right": "3537.52"},
+    {"left": "Mi 20:00", "right": "FOMC Meeting Minutes", "hot": true}
+  ]},
+  {"type": "words", "dur": 4.8, "kicker": "MEIN PLAN", "text": "Pullback in die 1H FVG, CHOCH auf 5m, Short Richtung 3537.52. 1H-Schluss über 3584.24: Bild ungültig."},
+  {"type": "cta", "dur": 3.0, "title": "Erst die Zone, dann die Bestätigung.", "button": "Kommentiere GOLD"}
+ ]
+}
