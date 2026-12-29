@@ -1,0 +1,995 @@
+{
+ "id": "ac08",
+ "title": "Wann sich *Gold* bewegt",
+ "yt_title": "Wann sich Gold bewegt – Asien, London, New York & News (CPI, NFP, Fed) | XAUUSD Timing erklärt",
+ "thumb": [
+  "WANN GOLD SICH BEWEGT",
+  "Asien · London · New York"
+ ],
+ "thumb_clip": "tm-london",
+ "tags": [
+  "Gold Trading",
+  "XAUUSD",
+  "Trading Sessions",
+  "London Session",
+  "New York Session",
+  "Asien Session",
+  "CPI",
+  "NFP",
+  "Fed",
+  "Trading lernen"
+ ],
+ "chapters": [
+  {
+   "kind": "intro",
+   "title": "Wann sich Gold bewegt",
+   "segs": [
+    {
+     "say": "Gold wird fast rund um die Uhr gehandelt. Trotzdem gibt es Stunden, in denen kaum etwas passiert – und Momente, in denen sich der Preis in wenigen Minuten stark bewegt. Wer diese Zeiten kennt, handelt nicht mehr zufällig."
+    },
+    {
+     "say": "In diesem Video schauen wir uns an, wie die drei großen Handelssitzungen ablaufen und wie du mit wichtigen Wirtschaftsdaten umgehst.",
+     "agenda": [
+      "Asien: die ruhige Range",
+      "London: der erste Impuls",
+      "New York & US-Daten",
+      "News: CPI, NFP und Fed"
+     ]
+    },
+    {
+     "say": "Wichtig vorab: Das ist Bildungsinhalt, keine Anlageberatung. Trading birgt Verlustrisiken. Übe neue Strategien zuerst auf einem Demokonto.",
+     "disclaimer": true
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Die *Asien*-Session",
+   "clip": "tm-asien",
+   "hook": "Asien-Session: Warum Gold nachts oft schläft",
+   "clip_data": {
+    "c": [
+     [
+      50.2,
+      50.7,
+      50.0,
+      50.4
+     ],
+     [
+      50.4,
+      50.8,
+      50.2,
+      50.3
+     ],
+     [
+      50.3,
+      50.9,
+      50.1,
+      50.7
+     ],
+     [
+      50.7,
+      51.1,
+      50.5,
+      50.6
+     ],
+     [
+      50.6,
+      50.8,
+      49.9,
+      50.2
+     ],
+     [
+      50.2,
+      50.6,
+      50.0,
+      50.5
+     ],
+     [
+      50.5,
+      50.9,
+      50.3,
+      50.8
+     ],
+     [
+      50.8,
+      51.0,
+      50.4,
+      50.5
+     ],
+     [
+      50.5,
+      50.7,
+      50.1,
+      50.3
+     ],
+     [
+      50.3,
+      50.6,
+      50.0,
+      50.4
+     ],
+     [
+      50.4,
+      50.6,
+      49.4,
+      49.7
+     ],
+     [
+      49.7,
+      50.2,
+      49.3,
+      50.1
+     ],
+     [
+      50.1,
+      51.4,
+      50.0,
+      51.3
+     ],
+     [
+      51.3,
+      52.3,
+      51.1,
+      52.1
+     ]
+    ],
+    "steps": [
+     {
+      "to": 6,
+      "add": {
+       "a": [
+        [
+         1,
+         49.75,
+         "Ruhig"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "z": [
+        [
+         0,
+         9,
+         49.9,
+         51.1,
+         "",
+         "gold"
+        ]
+       ],
+       "a": [
+        [
+         6,
+         51.3,
+         "Asien-Range"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         3,
+         51.45,
+         "Asien-Hoch"
+        ],
+        [
+         4,
+         49.55,
+         "Asien-Tief"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         7,
+         51.55,
+         "Stops darüber"
+        ],
+        [
+         8,
+         49.6,
+         "Stops darunter"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "a": [
+        [
+         10,
+         49.0,
+         "London öffnet"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         52.6,
+         "Bewegung beginnt"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Starten wir mit der Asien-Session. Sie läuft grob von ein Uhr nachts bis neun Uhr morgens deutscher Zeit.",
+     "step": -1
+    },
+    {
+     "say": "In dieser Zeit bewegt sich Gold meist ruhig. Die großen Handelsplätze in Europa und Amerika schlafen noch.",
+     "step": 0,
+     "point": "Asien = meist *ruhig*"
+    },
+    {
+     "say": "Oft entsteht dabei eine enge Spanne, die Asien-Range. Der Preis pendelt hin und her, ohne klare Richtung.",
+     "step": 1,
+     "point": "Enge Spanne: die *Asien-Range*"
+    },
+    {
+     "say": "Markiere dir morgens das Hoch und das Tief dieser Range. Diese beiden Linien sind für den restlichen Tag wichtig.",
+     "step": 2,
+     "point": "*Hoch* und *Tief* markieren"
+    },
+    {
+     "say": "Warum? Über dem Hoch und unter dem Tief sammeln sich Stop-Orders. Genau diese Liquidität sucht der Markt später häufig auf.",
+     "step": 3,
+     "point": "Dort liegt *Liquidität*"
+    },
+    {
+     "say": "Um neun Uhr öffnet London – und oft wird zuerst eine Seite der Range angelaufen.",
+     "step": 4
+    },
+    {
+     "say": "Danach beginnt die eigentliche Bewegung des Tages. Für dich heißt das: In der Asien-Range selbst gibt es meist wenig zu holen.",
+     "step": 5,
+     "point": "In der Range *abwarten*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "*London* öffnet",
+   "clip": "tm-london",
+   "hook": "London-Open: Die Falle um 9 Uhr",
+   "clip_data": {
+    "c": [
+     [
+      50.2,
+      50.7,
+      50.0,
+      50.4
+     ],
+     [
+      50.4,
+      51.0,
+      50.2,
+      50.8
+     ],
+     [
+      50.8,
+      51.1,
+      50.4,
+      50.5
+     ],
+     [
+      50.5,
+      50.8,
+      49.9,
+      50.3
+     ],
+     [
+      50.3,
+      50.7,
+      50.0,
+      50.6
+     ],
+     [
+      50.6,
+      50.9,
+      50.2,
+      50.3
+     ],
+     [
+      50.3,
+      50.5,
+      49.3,
+      49.5
+     ],
+     [
+      49.5,
+      49.8,
+      49.0,
+      49.7
+     ],
+     [
+      49.7,
+      51.0,
+      49.6,
+      50.9
+     ],
+     [
+      50.9,
+      51.9,
+      50.8,
+      51.8
+     ],
+     [
+      51.8,
+      52.5,
+      51.5,
+      52.2
+     ],
+     [
+      52.2,
+      52.6,
+      51.8,
+      52.0
+     ],
+     [
+      52.0,
+      53.0,
+      51.9,
+      52.8
+     ],
+     [
+      52.8,
+      53.6,
+      52.6,
+      53.4
+     ],
+     [
+      53.4,
+      54.0,
+      53.1,
+      53.8
+     ]
+    ],
+    "steps": [
+     {
+      "to": 6,
+      "add": {
+       "z": [
+        [
+         0,
+         5,
+         49.9,
+         51.1,
+         "",
+         "gold"
+        ]
+       ],
+       "a": [
+        [
+         1,
+         49.75,
+         "Asien-Range"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 7,
+      "add": {
+       "a": [
+        [
+         6,
+         48.95,
+         "9:00 London"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 7,
+      "add": {
+       "a": [
+        [
+         5,
+         51.5,
+         "Verkauf?"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         7,
+         48.65,
+         "Sweep"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 11,
+      "add": {
+       "a": [
+        [
+         9,
+         52.25,
+         "Range-Hoch gebrochen"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 15,
+      "add": {
+       "a": [
+        [
+         14,
+         54.35,
+         "Tagesrichtung"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Kommen wir zur London-Session. Ab neun Uhr steigen die europäischen Banken und Fonds ein – das Volumen nimmt deutlich zu.",
+     "step": -1
+    },
+    {
+     "say": "Vor der Eröffnung sehen wir wieder die ruhige Asien-Range.",
+     "step": 0
+    },
+    {
+     "say": "Dann öffnet London, und die erste Kerze fällt unter das Asien-Tief.",
+     "step": 1,
+     "point": "9 Uhr: erster *Impuls*"
+    },
+    {
+     "say": "Viele sehen darin einen Ausbruch nach unten und verkaufen sofort. Genau hier entsteht oft die Falle.",
+     "step": 2,
+     "point": "Erste Bewegung = oft *Falle*"
+    },
+    {
+     "say": "Denn der Preis holt nur die Stops unter dem Tief ab und dreht dann kräftig nach oben. Das ist ein Liquidity Sweep.",
+     "step": 3,
+     "point": "*Sweep* unter dem Asien-Tief"
+    },
+    {
+     "say": "Kurz darauf bricht der Preis über das Hoch der Range. Erst jetzt zeigt sich die Richtung, die sich durchsetzt.",
+     "step": 4,
+     "point": "Richtung nach dem *Bruch*"
+    },
+    {
+     "say": "Diese Bewegung trägt in diesem Beispiel durch den ganzen Vormittag. Nicht jeder Tag läuft so – aber die ersten Minuten nach neun Uhr sind selten der beste Einstieg.",
+     "step": 5,
+     "point": "Nicht in die *ersten Minuten*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "*New York* übernimmt",
+   "clip": "tm-ny",
+   "hook": "New York: Wenn sich der London-Trend dreht",
+   "clip_data": {
+    "c": [
+     [
+      50.0,
+      50.6,
+      49.8,
+      50.5
+     ],
+     [
+      50.5,
+      51.0,
+      50.3,
+      50.9
+     ],
+     [
+      50.9,
+      51.3,
+      50.7,
+      50.8
+     ],
+     [
+      50.8,
+      51.6,
+      50.7,
+      51.5
+     ],
+     [
+      51.5,
+      52.1,
+      51.3,
+      52.0
+     ],
+     [
+      52.0,
+      52.3,
+      51.6,
+      51.8
+     ],
+     [
+      51.8,
+      52.8,
+      51.7,
+      52.6
+     ],
+     [
+      52.6,
+      53.1,
+      52.4,
+      52.9
+     ],
+     [
+      52.9,
+      53.0,
+      51.6,
+      52.4
+     ],
+     [
+      52.4,
+      53.9,
+      52.3,
+      52.8
+     ],
+     [
+      52.8,
+      52.9,
+      51.6,
+      51.8
+     ],
+     [
+      51.8,
+      51.9,
+      50.6,
+      50.8
+     ],
+     [
+      50.8,
+      51.2,
+      50.2,
+      50.5
+     ],
+     [
+      50.5,
+      50.7,
+      49.6,
+      49.9
+     ],
+     [
+      49.9,
+      50.4,
+      49.7,
+      50.2
+     ],
+     [
+      50.2,
+      50.5,
+      49.9,
+      50.1
+     ]
+    ],
+    "steps": [
+     {
+      "to": 8,
+      "add": {
+       "a": [
+        [
+         4,
+         52.45,
+         "L_UPTREND"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {
+       "l": [
+        [
+         53.1,
+         "London-Hoch",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         8,
+         51.25,
+         "14:30 US-Daten"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         9,
+         54.25,
+         "Sweep"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         49.25,
+         "NY-Umkehr"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 16,
+      "add": {
+       "a": [
+        [
+         15,
+         50.85,
+         "Abend: ruhiger"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Am Nachmittag kommt New York dazu. Von etwa vierzehn Uhr bis siebzehn Uhr dreißig überschneiden sich London und New York. Das sind oft die aktivsten Stunden des Tages.",
+     "step": -1
+    },
+    {
+     "say": "Hier ist Gold den ganzen Vormittag über gestiegen – ein klarer London-Trend.",
+     "step": 0,
+     "point": "Vormittag: *London-Trend*"
+    },
+    {
+     "say": "Das Hoch der London-Session markieren wir. Auch dort liegen Stops – diesmal von denen, die verkauft haben.",
+     "step": 1,
+     "point": "*London-Hoch* markieren"
+    },
+    {
+     "say": "Um vierzehn Uhr dreißig kommen häufig wichtige US-Daten. Die Kerze schlägt in beide Richtungen aus.",
+     "step": 2,
+     "point": "14:30: *US-Daten*"
+    },
+    {
+     "say": "Dann sticht der Preis kurz über das London-Hoch – und schließt wieder darunter. Die Käufer, die oben eingestiegen sind, stehen auf der falschen Seite.",
+     "step": 3,
+     "point": "Schluss *unter* dem Hoch"
+    },
+    {
+     "say": "New York dreht den Trend des Vormittags. Das passiert nicht jeden Tag, aber oft genug, um am London-Hoch vorsichtig zu sein.",
+     "step": 4,
+     "point": "NY kann den Trend *drehen*"
+    },
+    {
+     "say": "Ab etwa achtzehn Uhr wird es meist ruhiger. Viele Profis haben ihre Positionen bis dahin angepasst.",
+     "step": 5,
+     "point": "Ab dem Abend *ruhiger*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "*News*: CPI, NFP & Fed",
+   "clip": "tm-news",
+   "hook": "CPI, NFP & Fed: So gehst du mit News um",
+   "clip_data": {
+    "c": [
+     [
+      50.1,
+      50.6,
+      49.8,
+      50.3
+     ],
+     [
+      50.3,
+      50.7,
+      49.9,
+      50.0
+     ],
+     [
+      50.0,
+      50.5,
+      49.7,
+      50.3
+     ],
+     [
+      50.3,
+      50.8,
+      50.0,
+      50.2
+     ],
+     [
+      50.2,
+      50.6,
+      49.8,
+      49.9
+     ],
+     [
+      49.9,
+      50.4,
+      49.7,
+      50.2
+     ],
+     [
+      50.2,
+      50.6,
+      49.9,
+      50.1
+     ],
+     [
+      50.1,
+      52.6,
+      48.2,
+      51.9
+     ],
+     [
+      51.9,
+      53.4,
+      51.7,
+      53.2
+     ],
+     [
+      53.2,
+      53.5,
+      52.2,
+      52.5
+     ],
+     [
+      52.5,
+      52.6,
+      51.6,
+      51.9
+     ],
+     [
+      51.9,
+      52.8,
+      51.7,
+      52.6
+     ],
+     [
+      52.6,
+      53.6,
+      52.5,
+      53.4
+     ],
+     [
+      53.4,
+      54.2,
+      53.2,
+      54.0
+     ],
+     [
+      54.0,
+      54.6,
+      53.6,
+      54.4
+     ]
+    ],
+    "steps": [
+     {
+      "to": 7,
+      "add": {
+       "z": [
+        [
+         0,
+         6,
+         49.7,
+         50.8,
+         "",
+         "gold"
+        ]
+       ],
+       "a": [
+        [
+         2,
+         49.4,
+         "Vor den Daten"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {
+       "a": [
+        [
+         7,
+         52.9,
+         "NFP 14:30"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 8,
+      "add": {
+       "a": [
+        [
+         7,
+         47.9,
+         "Stops beider Seiten"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 9,
+      "add": {
+       "a": [
+        [
+         8,
+         53.7,
+         "Schluss abwarten"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "z": [
+        [
+         9,
+         14,
+         51.6,
+         52.4,
+         "Rücklauf-Zone",
+         "green"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 15,
+      "add": {
+       "a": [
+        [
+         14,
+         54.9,
+         "Richtung klarer"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "segs": [
+    {
+     "say": "Und damit zu den News. Drei Termine solltest du bei Gold immer kennen.",
+     "step": -1
+    },
+    {
+     "say": "Vor wichtigen Daten wird es oft auffallend ruhig. Viele warten ab.",
+     "step": 0,
+     "point": "Vorher: *Stille*"
+    },
+    {
+     "say": "Hier kommen die US-Arbeitsmarktdaten, die NFP, am ersten Freitag im Monat um vierzehn Uhr dreißig. Die Inflationsdaten, der CPI, kommen ebenfalls meist um vierzehn Uhr dreißig.",
+     "step": 1,
+     "point": "*NFP* und *CPI*: 14:30"
+    },
+    {
+     "say": "In der ersten Kerze werden Stops auf beiden Seiten abgeholt. Der Spread kann sich stark ausweiten, und Orders werden manchmal schlechter ausgeführt als geplant.",
+     "step": 2,
+     "point": "Erste Kerze: *Spread* und Sprünge"
+    },
+    {
+     "say": "Deshalb gilt: nicht in die erste Kerze springen. Warte, bis sie geschlossen ist und sich der Preis beruhigt hat.",
+     "step": 3,
+     "point": "Erst *Schlusskurs*, dann handeln"
+    },
+    {
+     "say": "Oft läuft der Preis danach in eine Zone zurück. Dort kannst du mit klarem Stop planen, statt dem Ausschlag hinterherzulaufen.",
+     "step": 4,
+     "point": "Einstieg im *Rücklauf*"
+    },
+    {
+     "say": "Der dritte Termin ist die Fed: Der Zinsentscheid kommt um zwanzig Uhr, die Pressekonferenz eine halbe Stunde später. Dabei gibt es oft zwei Bewegungen. Und Achtung: Bei der Zeitumstellung verschieben sich diese Uhrzeiten für einige Wochen um eine Stunde.",
+     "step": 5,
+     "point": "*Fed*: 20:00 und 20:30"
+    }
+   ]
+  },
+  {
+   "kind": "remember",
+   "title": "Merke *dir*",
+   "cards": [
+    [
+     "Uhrzeit",
+     "Aktiv: *London* & *New York*"
+    ],
+    [
+     "News",
+     "Erst den *Schluss* abwarten"
+    ]
+   ],
+   "segs": [
+    {
+     "say": "Merke dir also:",
+     "card": -1
+    },
+    {
+     "say": "Die großen Bewegungen kommen meist mit London und New York, nicht in der Nacht.",
+     "card": 0
+    },
+    {
+     "say": "Und bei wichtigen News wartest du den Schlusskurs ab, bevor du etwas tust.",
+     "card": 1
+    }
+   ]
+  },
+  {
+   "kind": "summary",
+   "title": "Die *Zusammenfassung*",
+   "hook": "Wann sich Gold bewegt – das Wichtigste",
+   "segs": [
+    {
+     "say": "Fassen wir zusammen.",
+     "bullet": null
+    },
+    {
+     "say": "Asien ist meist ruhig. Markiere Hoch und Tief der Range.",
+     "bullet": "Asien: Range markieren"
+    },
+    {
+     "say": "London bringt ab neun Uhr den ersten Impuls – oft zuerst als Falle.",
+     "bullet": "London: erste Bewegung prüfen"
+    },
+    {
+     "say": "In der Überschneidung mit New York ist am meisten los. Achte auf das London-Hoch und -Tief.",
+     "bullet": "New York: London-Extreme beachten"
+    },
+    {
+     "say": "Bei CPI, NFP und Fed nicht in die erste Kerze springen.",
+     "bullet": "News: Schlusskurs abwarten"
+    },
+    {
+     "say": "Und prüfe jeden Morgen den Wirtschaftskalender.",
+     "bullet": "Täglich den Kalender prüfen"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "Wealth Club",
+   "segs": [
+    {
+     "say": "Wenn du jeden Morgen wissen willst, welche Termine heute für Gold wichtig sind: Komm in unsere kostenlose Gold-Gruppe auf Telegram – der Link ist in der Beschreibung. Dort gibt es das tägliche Gold-Briefing, unser Bootcamp mit fünfundfünfzig Lektionen und Trade-Ideen. Bis zum nächsten Video!"
+    }
+   ]
+  }
+ ]
+}
