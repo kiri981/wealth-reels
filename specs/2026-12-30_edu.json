@@ -1,0 +1,100 @@
+{
+ "voice": true,
+ "voice_speed": 1.2,
+ "cover": {
+  "kicker": "PSYCHOLOGIE",
+  "title": "*5 Minuten*, die dein Konto schützen",
+  "chart": "range"
+ },
+ "music": "chill",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Chart auf, sofort geklickt?",
+   "accent": "Diese 5 Minuten fehlen dir.",
+   "icon": "clock",
+   "say": "Chart auf und sofort geklickt? Diese fünf Minuten Routine schützen dein Konto."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "ROUTINE",
+   "text": "Eine Routine trennt deine Entscheidung von deiner Stimmung. Du handelst einen Plan, kein Gefühl.",
+   "say": "Eine Routine trennt deine Entscheidung von deiner Stimmung. Du handelst einen Plan, kein Gefühl."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "SCHRITT 01 · KOPF-CHECK",
+   "text": "Müde, gestresst oder sauer? Dann heute nur zuschauen und nicht traden.",
+   "say": "Schritt eins, der Kopf-Check: Bist du müde, gestresst oder sauer? Dann heute nur zuschauen."
+  },
+  {
+   "type": "cards",
+   "dur": 4.4,
+   "title": "SCHRITT 02 · MARKT-CHECK",
+   "items": [
+    {
+     "left": "01",
+     "right": "Wirtschaftskalender öffnen"
+    },
+    {
+     "left": "02",
+     "right": "Starke News markieren",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Zonen auf H4 einzeichnen"
+    }
+   ],
+   "say": "Schritt zwei, der Markt-Check: Kalender öffnen, starke News markieren, Zonen auf H4 einzeichnen."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "SCHRITT 03 · PLAN NOTIEREN",
+   "text": "Risiko pro Trade und Tageslimit aufschreiben. Was nicht auf dem Zettel steht, wird nicht getradet.",
+   "say": "Schritt drei: Risiko und Tageslimit aufschreiben. Was nicht auf dem Zettel steht, wird nicht getradet."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "TYPISCHER FEHLER",
+   "text": "Die Routine nur nach Verlusttagen machen. Sie wirkt nur, wenn du sie jeden Tag machst.",
+   "say": "Typischer Fehler: die Routine nur nach schlechten Tagen machen. Sie wirkt nur jeden Tag."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [
+    {
+     "text": "Heute starke News um 14:30",
+     "color": "gold"
+    },
+    {
+     "text": "Neue Gold-Idee: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: Zone erreicht",
+     "color": "gold"
+    }
+   ],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Erst die Routine, dann der Trade.",
+   "button": "Kommentiere GOLD",
+   "say": "Meine Routine vor jeder Session zeige ich in meiner kostenlosen Gruppe. Kommentiere GOLD."
+  }
+ ]
+}

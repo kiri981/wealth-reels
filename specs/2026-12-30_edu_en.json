@@ -1,0 +1,101 @@
+{
+ "lang": "en",
+ "voice": true,
+ "voice_speed": 1.2,
+ "cover": {
+  "kicker": "PSYCHOLOGY",
+  "title": "*5 minutes* that protect your account",
+  "chart": "range"
+ },
+ "music": "chill",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "text": "Open the chart, click right away?",
+   "accent": "You're missing these 5 minutes.",
+   "icon": "clock",
+   "say": "Open the chart and click right away? This five-minute routine protects your account."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "ROUTINE",
+   "text": "A routine separates your decision from your mood. You trade a plan, not a feeling.",
+   "say": "A routine separates your decision from your mood. You trade a plan, not a feeling."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "STEP 01 · HEAD CHECK",
+   "text": "Tired, stressed or angry? Then just watch today and don't trade.",
+   "say": "Step one, the head check: Are you tired, stressed or angry? Then just watch today."
+  },
+  {
+   "type": "cards",
+   "dur": 4.4,
+   "title": "STEP 02 · MARKET CHECK",
+   "items": [
+    {
+     "left": "01",
+     "right": "Open the economic calendar"
+    },
+    {
+     "left": "02",
+     "right": "Mark high-impact news",
+     "hot": true
+    },
+    {
+     "left": "03",
+     "right": "Draw your zones on H4"
+    }
+   ],
+   "say": "Step two, the market check: open the calendar, mark high-impact news, draw your zones on H4."
+  },
+  {
+   "type": "words",
+   "dur": 4.0,
+   "kicker": "STEP 03 · WRITE YOUR PLAN",
+   "text": "Write down your risk per trade and daily limit. If it's not on paper, you don't trade it.",
+   "say": "Step three: write down your risk and daily limit. If it's not on paper, you don't trade it."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "COMMON MISTAKE",
+   "text": "Only doing the routine after losing days. It only works if you do it every day.",
+   "say": "Common mistake: only doing the routine after bad days. It only works every day."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "High-impact news today at 14:30",
+     "color": "gold"
+    },
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green"
+    },
+    {
+     "text": "Update: zone reached",
+     "color": "gold"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Routine first, then the trade.",
+   "button": "Comment GOLD",
+   "say": "I show my routine before every session in my free group. Comment GOLD."
+  }
+ ]
+}
