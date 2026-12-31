@@ -1,4 +1,6 @@
-# Hub-Forschung 2026-12-30
+# Hub-Forschung 2026-12-31
+
+> ⚠️ Hinweis: Neue Daten aus D1 konnten heute nicht übernommen werden (Cloudflare-Verbindung muss neu verbunden werden). Bewertung auf Datenstand 30.12.2026.
 
 - Gold: 5m 2026-02-15 – 2026-12-30 (204 Tage), Tageskerzen ab 2006-01-03
 - Silber: 5m 2026-09-28 – 2026-12-30 (62 Tage), Tageskerzen ab 2006-01-03
@@ -37,9 +39,9 @@
 - **Gold · Kevins VIP-Trade-Ideen (Einstieg/SL/Ziele wie gepostet, Management wie angesagt)** [paper] Backtest Ø +0.00R (n=0, Holdout None), live n=19 Ø -0.17R
 
 ## Suche nach neuen Strategien
-- sess: 1500 neue Varianten getestet (insgesamt 43100), bestanden: 0
-- rbo: 197 neue Varianten getestet (insgesamt 10801), bestanden: 0
-- swing: 300 neue Varianten getestet (insgesamt 7581), bestanden: 0
+- sess: 1500 neue Varianten getestet (insgesamt 44600), bestanden: 0
+- rbo: 81 neue Varianten getestet (insgesamt 10882), bestanden: 0
+- swing: 300 neue Varianten getestet (insgesamt 7881), bestanden: 0
 - deriv: 0 neue Varianten getestet (insgesamt 1728), bestanden: 0
 - fxs: 0 neue Varianten getestet (insgesamt 60), bestanden: 0
 - Heute keine neue Strategie, die alle Prüfungen besteht.
@@ -61,9 +63,9 @@
 - Gold · VIP-Zonen A: Einstieg erst bei CHoCH-Bestätigung aus dem VIP-Kanal, SL/Ziele wie angesagt (je 1/3), nach Ziel 1 Einstand [paper]
 - Gold · Kevins VIP-Trade-Ideen (Einstieg/SL/Ziele wie gepostet, Management wie angesagt) [paper]
 
-_Laufzeit 25s_
+_Laufzeit 13s_
 
-## Lernmodelle 2026-12-30
+## Lernmodelle 2026-12-31
 - Gold Long Scalp 2 Std.: Validierung Ø -0.08R · TEST 1080 Trades Ø -0.14R, t -4.6 → nein
 - Gold Short Scalp 2 Std.: Validierung Ø -0.04R · TEST 1077 Trades Ø 0.01R, t 0.5 → nein
 - Gold Long Intraday 8 Std.: Validierung Ø +0.18R · TEST 89 Trades Ø -0.15R, t -1.0 → nein
