@@ -1,0 +1,23 @@
+{
+ "cover": {"kicker": "MARKT", "title": "Diese Zahl drückt *Gold*", "chart": "down"},
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Gold kratzt am Jahrestief.", "accent": "Schuld ist eine Zahl: 85 %.", "icon": "alert"},
+  {"type": "counter", "dur": 3.4, "label": "Gold in 24 Stunden", "from": 0, "to": -1.25, "decimals": 2, "prefix": "", "suffix": " %", "color": "red", "sub": "3.589 → 3.544 $ (30.12.) · Quelle: Fortune"},
+  {"type": "counter", "dur": 3.6, "label": "Fed-Zinserhöhung im Januar?", "from": 0, "to": 85, "decimals": 0, "prefix": "", "suffix": " %", "color": "gold", "sub": "lt. Terminmarkt · Börse Express"},
+  {"type": "cards", "dur": 4.4, "title": "Warum das Gold bremst", "items": [
+    {"left": "Leitzins", "right": "Sept. + Dez. erhöht: 4–4,25 %", "hot": true},
+    {"left": "Renditen", "right": "Anleihen zahlen Zins – Gold nicht"},
+    {"left": "Dollar", "right": "stark – belastet Gold"}
+  ]},
+  {"type": "counter", "dur": 3.4, "label": "52-Wochen-Tief (30.12.)", "from": 3700, "to": 3533, "decimals": 0, "prefix": "", "suffix": " $", "color": "red", "sub": "Spot 30.12. früh: 3.545 $ · USA Today"},
+  {"type": "words", "dur": 3.6, "kicker": "Nächster Fed-Entscheid", "text": "27. Januar – bis dahin zählt jede Zinszahl doppelt."},
+  {"type": "notify", "dur": 3.0, "title": "Keine Zeit, den Markt *selbst* zu analysieren?", "items": [
+    {"text": "Fed & Renditen im Blick", "time": "täglich"},
+    {"text": "Jahrestief als Marke", "time": "3.533 $"},
+    {"text": "Updates in der Gruppe", "time": "live"}
+  ]},
+  {"type": "cta", "dur": 2.8, "title": "Erst Zinsen lesen. Dann Gold.", "button": "Kommentiere GOLD"}
+ ]
+}
