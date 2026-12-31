@@ -1,0 +1,32 @@
+{
+ "lang": "en",
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {"kicker": "RISK", "title": "*40 %* win rate – still in *profit*?", "chart": "up"},
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Only 4 out of 10 trades won?", "accent": "You can still be in profit.", "icon": "alert",
+   "say": "Only four out of ten trades won – and still in profit? Let's do the math."},
+  {"type": "words", "dur": 3.8, "kicker": "WIN RATE VS. RISK-REWARD", "text": "Your win rate tells you how often you win. Risk-reward tells you how much – compared to your risk.",
+   "say": "Your win rate tells you how often you win. Risk-reward tells you how much, compared to your risk."},
+  {"type": "cards", "dur": 4.8, "title": "STEP 01 · Example: 10 trades, RR 1:2", "items": [
+    {"left": "4 winners", "right": "+2 % each = +8 %"},
+    {"left": "6 losers", "right": "−1 % each = −6 %"},
+    {"left": "Result", "right": "+2 %", "hot": true}],
+   "say": "Step one, example: four wins at two percent each, six losses at one percent. Plus two percent."},
+  {"type": "counter", "dur": 4.2, "label": "STEP 02 · Example RR 1:2", "from": 0, "to": 33, "decimals": 0, "prefix": "", "suffix": " %", "color": "gold", "sub": "win rate is enough to break even",
+   "say": "Step two: with a risk-reward of one to two, about thirty-three percent wins is enough to break even."},
+  {"type": "words", "dur": 3.8, "kicker": "STEP 03", "text": "Always check both together in your journal – never just the win rate.",
+   "say": "Step three: always check both together in your journal, never just the win rate."},
+  {"type": "words", "dur": 4.0, "kicker": "COMMON MISTAKE", "text": "Closing winners early just so your win rate looks good. Then your risk-reward shrinks.",
+   "say": "Common mistake: closing winners early so your win rate looks good. Then your risk-reward shrinks."},
+  {"type": "notify", "dur": 3.6, "title": "No time to analyze the market *yourself*?", "items": [
+    {"text": "New gold idea: XAUUSD BUY · RR 1:2", "color": "green"},
+    {"text": "Update: stop moved to entry", "color": "gold"},
+    {"text": "No setup today – we wait", "color": "gold"}],
+   "say": "No time to analyze the market yourself?"},
+  {"type": "cta", "dur": 3.2, "title": "Never judge win rate without risk-reward.", "button": "Comment GOLD",
+   "say": "I show how I plan targets and stops in my free group. Comment GOLD."}
+ ]
+}

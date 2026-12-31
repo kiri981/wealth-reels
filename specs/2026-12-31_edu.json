@@ -1,0 +1,31 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {"kicker": "RISIKO", "title": "*40 %* Treffer – trotzdem im *Plus*?", "chart": "up"},
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Nur 4 von 10 Trades gewonnen?", "accent": "Kann trotzdem Plus sein.", "icon": "alert",
+   "say": "Nur vier von zehn Trades gewonnen – und trotzdem im Plus? Rechnen wir nach."},
+  {"type": "words", "dur": 3.8, "kicker": "TREFFERQUOTE VS. CRV", "text": "Die Trefferquote sagt, wie oft du gewinnst. Das CRV sagt, wie viel – im Verhältnis zum Risiko.",
+   "say": "Die Trefferquote sagt, wie oft du gewinnst. Das CRV, wie viel im Verhältnis zum Risiko."},
+  {"type": "cards", "dur": 4.8, "title": "SCHRITT 01 · Beispiel: 10 Trades, CRV 1:2", "items": [
+    {"left": "4 Gewinner", "right": "je +2 % = +8 %"},
+    {"left": "6 Verlierer", "right": "je −1 % = −6 %"},
+    {"left": "Ergebnis", "right": "+2 %", "hot": true}],
+   "say": "Schritt eins, Beispiel: Vier Gewinne zu je zwei Prozent, sechs Verluste zu je einem. Plus zwei Prozent."},
+  {"type": "counter", "dur": 4.2, "label": "SCHRITT 02 · Beispiel CRV 1:2", "from": 0, "to": 33, "decimals": 0, "prefix": "", "suffix": " %", "color": "gold", "sub": "Trefferquote reicht zum Ausgleich",
+   "say": "Schritt zwei: Bei einem CRV von eins zu zwei reichen rund dreiunddreißig Prozent Treffer zum Ausgleich."},
+  {"type": "words", "dur": 3.8, "kicker": "SCHRITT 03", "text": "Prüfe im Journal immer beides zusammen – nie nur die Trefferquote.",
+   "say": "Schritt drei: Prüf im Journal immer beides zusammen, nie nur die Trefferquote."},
+  {"type": "words", "dur": 4.0, "kicker": "TYPISCHER FEHLER", "text": "Gewinne früh schließen, nur damit die Trefferquote schön aussieht. Dann schrumpft dein CRV.",
+   "say": "Typischer Fehler: Gewinne früh schließen, damit die Trefferquote schön aussieht. Dann schrumpft dein CRV."},
+  {"type": "notify", "dur": 3.6, "title": "Keine Zeit, den Markt *selbst* zu analysieren?", "items": [
+    {"text": "Neue Gold-Idee: XAUUSD BUY · CRV 1:2", "color": "green"},
+    {"text": "Update: Stop auf Einstieg", "color": "gold"},
+    {"text": "Heute kein Setup – wir warten", "color": "gold"}],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"},
+  {"type": "cta", "dur": 3.2, "title": "Trefferquote nie ohne CRV.", "button": "Kommentiere GOLD",
+   "say": "Wie ich Ziel und Stop plane, zeige ich in meiner kostenlosen Gruppe. Kommentiere GOLD."}
+ ]
+}
