@@ -1,0 +1,23 @@
+{
+ "cover": {"kicker": "MARKT", "title": "Gold-Woche: Tief und *Rebound*", "chart": "range"},
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Mittwoch: Jahrestief.", "accent": "Einen Tag später: +1,6 %.", "icon": "bolt"},
+  {"type": "counter", "dur": 3.4, "label": "Gold diese Woche", "from": 0, "to": -1.6, "decimals": 1, "prefix": "", "suffix": " %", "color": "red", "sub": "Wochenstart 3.638 $ → Schluss 3.577 $"},
+  {"type": "counter", "dur": 3.2, "label": "12-Monats-Tief (Mi, 30.12.)", "from": 3640, "to": 3521, "decimals": 0, "prefix": "", "suffix": " $", "color": "red", "sub": "Quelle: Rio Times · USA Today"},
+  {"type": "counter", "dur": 3.2, "label": "Gold an Silvester", "from": 0, "to": 1.6, "decimals": 1, "prefix": "+", "suffix": " %", "color": "green", "sub": "Schluss 3.577 $ · Quelle: Rio Times"},
+  {"type": "cards", "dur": 4.4, "title": "Die Treiber der Woche", "items": [
+    {"left": "Fed", "right": "Protokoll: mehr Erhöhungen 2027", "hot": true},
+    {"left": "Dollar", "right": "Index 107,45 – nahe 22-Monats-Hoch"},
+    {"left": "Renditen", "right": "US 10 J. bei 5,21 %"}
+  ]},
+  {"type": "words", "dur": 3.6, "kicker": "Heute Neujahr", "text": "Börsen zu – erst Montag zeigt, ob die Erholung hält."},
+  {"type": "notify", "dur": 3.0, "title": "Keine Zeit, den Markt *selbst* zu analysieren?", "items": [
+    {"text": "Jahrestief als Marke", "time": "3.521 $"},
+    {"text": "Nächster Fed-Entscheid", "time": "27.01."},
+    {"text": "Updates in der Gruppe", "time": "live"}
+  ]},
+  {"type": "cta", "dur": 2.8, "title": "Ein Tag macht keinen Trend.", "button": "Kommentiere GOLD"}
+ ]
+}
