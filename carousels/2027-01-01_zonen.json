@@ -1,0 +1,12 @@
+{
+ "caption": "3 Fehler bei Unterstützung & Widerstand 📏\n\nDu ziehst eine Linie, der Kurs sticht ein paar Dollar durch – und dein Stop ist weg. Warum Zonen besser funktionieren als exakte Linien.\n\n📌 Speicher dir das\n\n💬 Kommentiere GOLD und ich schick dir den Link zur kostenlosen Gold-Community.\n\nKeine Anlageberatung.\n\n#gold #xauusd #trading #chartanalyse #tradingdeutsch",
+ "slides": [
+  {"type": "cover", "pill": "TECHNIK · ZONEN", "title": "3 Fehler bei *Unterstützung* & Widerstand", "sub": "Warum du Zonen statt Linien einzeichnen solltest.", "chart": "range", "tag": "Zone"},
+  {"type": "text", "title": "Was ist eine *Zone*?", "body": "Ein Preisbereich, an dem der Kurs schon mehrmals gedreht hat. Unten kaufen viele (Unterstützung), oben verkaufen viele (Widerstand). Das passiert selten auf den Cent genau."},
+  {"type": "step", "n": 1, "label": "FEHLER", "title": "Eine *exakte* Linie", "body": "Gold dreht selten auf den Cent. Zeichne einen Bereich von Docht bis Kerzenkörper – nicht eine einzige Linie.", "chart": "range", "tag": "Bereich"},
+  {"type": "step", "n": 2, "label": "FEHLER", "title": "*Zu viele* Zonen", "body": "Wer überall Linien zieht, findet für jede Richtung einen Grund. Markiere nur klare Zonen mit mehreren Reaktionen, am besten auf H4 oder Tageschart.", "quote": "Weniger Linien, klarerer Blick."},
+  {"type": "step", "n": 3, "label": "FEHLER", "title": "Stop *direkt* an der Zone", "body": "Liegt dein Stop genau auf der Linie, reicht ein kurzer Docht. Setze ihn mit etwas Abstand hinter die ganze Zone.", "chart": "sweep", "tag": "Docht"},
+  {"type": "list", "title": "*Merke* dir", "items": ["Zonen statt Linien", "Nur klare Reaktionen zählen", "Höheren Zeitrahmen nutzen", "Stop hinter die ganze Zone"]},
+  {"type": "cta", "title": "Willst du meine *Gold-Setups* live?", "body": "Jeden Tag Briefing, Lern-Reels und Trade-Ideen mit Entry, Stop und Ziel.", "button": "Kommentiere GOLD"}
+ ]
+}
