@@ -6,3 +6,4 @@ ac05 Fair Value Gaps bei Gold
 ac06 Risikomanagement für Gold
 ac07 Die 10 größten Anfängerfehler beim Gold-Trading
 ac08 Wann sich Gold bewegt
+ac09 Chartmuster bei Gold

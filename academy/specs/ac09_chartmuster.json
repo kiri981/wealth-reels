@@ -1,0 +1,1093 @@
+{
+ "id": "ac09",
+ "title": "Chartmuster bei *Gold*",
+ "yt_title": "Chartmuster bei Gold – Flagge, Kanal, Dreieck & Doppeltop richtig handeln | XAUUSD erklärt",
+ "thumb": [
+  "CHARTMUSTER BEI GOLD",
+  "Flagge · Kanal · Dreieck · Doppeltop"
+ ],
+ "thumb_clip": "cm-flagge",
+ "tags": [
+  "Gold Trading",
+  "XAUUSD",
+  "Chartmuster",
+  "Bullenflagge",
+  "Trendkanal",
+  "Dreieck",
+  "Doppeltop",
+  "Chartanalyse",
+  "Price Action",
+  "Trading lernen"
+ ],
+ "chapters": [
+  {
+   "kind": "intro",
+   "title": "Chartmuster bei Gold",
+   "segs": [
+    {
+     "say": "Manche Formen tauchen im Gold-Chart immer wieder auf: Flaggen, Kanäle, Dreiecke und Doppeltops. Sie zeigen dir, wie Käufer und Verkäufer gerade miteinander ringen – und wo eine Bewegung wahrscheinlich weitergeht oder kippt."
+    },
+    {
+     "say": "In diesem Video lernst du die vier wichtigsten Muster kennen: wie du sie erkennst, wo ein möglicher Einstieg liegt und wo dein Stop hingehört.",
+     "agenda": [
+      "Flagge: Pause im Trend",
+      "Kanal: zwei Linien",
+      "Dreieck: Druck steigt",
+      "Doppeltop: müder Trend"
+     ]
+    },
+    {
+     "say": "Wichtig vorab: Das ist Bildungsinhalt, keine Anlageberatung. Kein Muster funktioniert immer, und Trading birgt Verlustrisiken. Übe neue Strategien zuerst auf einem Demokonto.",
+     "disclaimer": true
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Die *Flagge*",
+   "clip": "cm-flagge",
+   "clip_data": {
+    "c": [
+     [
+      40,
+      41.5,
+      39.6,
+      41.2
+     ],
+     [
+      41.2,
+      45,
+      40.9,
+      44.6
+     ],
+     [
+      44.6,
+      49,
+      44.2,
+      48.5
+     ],
+     [
+      48.5,
+      53.6,
+      48.1,
+      53.2
+     ],
+     [
+      53.2,
+      58.2,
+      52.8,
+      57.8
+     ],
+     [
+      57.8,
+      62.6,
+      57.4,
+      61.8
+     ],
+     [
+      61.8,
+      62.2,
+      59.4,
+      59.9
+     ],
+     [
+      59.9,
+      61.2,
+      59.0,
+      60.6
+     ],
+     [
+      60.6,
+      60.9,
+      58.2,
+      58.6
+     ],
+     [
+      58.6,
+      60.2,
+      58.0,
+      59.6
+     ],
+     [
+      59.6,
+      59.8,
+      57.2,
+      57.6
+     ],
+     [
+      57.6,
+      59.0,
+      56.6,
+      58.5
+     ],
+     [
+      58.5,
+      62.4,
+      58.2,
+      62.0
+     ],
+     [
+      62.0,
+      65.5,
+      61.7,
+      65.1
+     ],
+     [
+      65.1,
+      68.8,
+      64.8,
+      68.4
+     ],
+     [
+      68.4,
+      72.0,
+      68.0,
+      71.6
+     ]
+    ],
+    "steps": [
+     {
+      "to": 6,
+      "add": {
+       "a": [
+        [
+         3,
+         47.0,
+         "Fahnenstange"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "tl": [
+        [
+         5,
+         62.6,
+         12,
+         58.63,
+         "",
+         "red"
+        ],
+        [
+         6,
+         59.4,
+         12,
+         56.04,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         8,
+         62.3,
+         "Flagge"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {
+       "a": [
+        [
+         12,
+         62.6,
+         "Ausbruch"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {
+       "l": [
+        [
+         56.0,
+         "Stop",
+         "red"
+        ]
+       ],
+       "a": [
+        [
+         13,
+         61.0,
+         "Entry"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 16,
+      "add": {
+       "a": [
+        [
+         15,
+         72.4,
+         "TP"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "hook": "Bullenflagge: Die Pause vor dem nächsten Schub",
+   "segs": [
+    {
+     "say": "Starten wir mit der Flagge. Sie ist ein Fortsetzungsmuster – der Trend macht nur kurz Pause.",
+     "step": -1
+    },
+    {
+     "say": "Zuerst kommt ein starker, fast gerader Anstieg. Das ist die Fahnenstange.",
+     "step": 0,
+     "point": "Starker Impuls: die *Fahnenstange*"
+    },
+    {
+     "say": "Danach läuft der Preis in einem kleinen, leicht fallenden Kanal seitwärts. Das ist die Flagge. Die Käufer nehmen Gewinne mit, aber die Verkäufer schaffen es nicht, den Anstieg wirklich zurückzudrehen.",
+     "step": 1,
+     "point": "Kleiner Rücklauf: die *Flagge*"
+    },
+    {
+     "say": "Interessant wird es erst, wenn eine Kerze über der oberen Linie der Flagge schließt. Ein Docht darüber reicht nicht.",
+     "step": 2,
+     "point": "*Schlusskurs* über der Flagge"
+    },
+    {
+     "say": "Ein möglicher Einstieg liegt nach diesem Schlusskurs. Den Stop setzt du unter das Tief der Flagge – dort wäre das Muster klar gescheitert.",
+     "step": 3,
+     "point": "Stop *unter* die Flagge"
+    },
+    {
+     "say": "Als grobe Orientierung für das Ziel nehmen viele die Länge der Fahnenstange. In der Praxis sicherst du oft schon vorher einen Teilgewinn.",
+     "step": 4,
+     "point": "Ziel: grob die *Stangenlänge*",
+     "arrow": [
+      12,
+      62.0,
+      15,
+      71.0
+     ]
+    },
+    {
+     "say": "Und denk daran: Eine Flagge gegen den übergeordneten Trend ist deutlich schwächer als eine Flagge mit dem Trend.",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Der *Kanal*",
+   "clip": "cm-kanal",
+   "clip_data": {
+    "c": [
+     [
+      46.5,
+      47.2,
+      45.6,
+      45.9
+     ],
+     [
+      45.9,
+      46.6,
+      44.9,
+      46.3
+     ],
+     [
+      46.3,
+      50.2,
+      46.0,
+      49.8
+     ],
+     [
+      49.8,
+      53.2,
+      49.4,
+      52.8
+     ],
+     [
+      52.8,
+      54.6,
+      52.0,
+      52.6
+     ],
+     [
+      52.6,
+      53.0,
+      50.2,
+      50.6
+     ],
+     [
+      50.6,
+      51.4,
+      49.4,
+      51.0
+     ],
+     [
+      51.0,
+      55.0,
+      50.7,
+      54.6
+     ],
+     [
+      54.6,
+      57.8,
+      54.3,
+      57.4
+     ],
+     [
+      57.4,
+      59.1,
+      56.6,
+      56.9
+     ],
+     [
+      56.9,
+      57.3,
+      54.6,
+      55.0
+     ],
+     [
+      55.0,
+      55.9,
+      53.9,
+      55.5
+     ],
+     [
+      55.5,
+      59.6,
+      55.2,
+      59.2
+     ],
+     [
+      59.2,
+      62.7,
+      58.9,
+      62.5
+     ],
+     [
+      62.5,
+      63.6,
+      61.4,
+      61.7
+     ],
+     [
+      61.7,
+      62.0,
+      59.6,
+      60.0
+     ],
+     [
+      60.0,
+      60.4,
+      56.4,
+      56.8
+     ],
+     [
+      56.8,
+      57.3,
+      54.2,
+      54.6
+     ]
+    ],
+    "steps": [
+     {
+      "to": 7,
+      "add": {
+       "a": [
+        [
+         1,
+         44.6,
+         "Tief 1"
+        ],
+        [
+         6,
+         49.0,
+         "Tief 2"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 7,
+      "add": {
+       "tl": [
+        [
+         1,
+         44.9,
+         17,
+         59.3,
+         "",
+         "green"
+        ],
+        [
+         4,
+         54.6,
+         16,
+         65.4,
+         "",
+         "red"
+        ]
+       ],
+       "a": [
+        [
+         4,
+         55.0,
+         "Kanal oben"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "a": [
+        [
+         11,
+         53.5,
+         "Kaufzone unten"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 15,
+      "add": {
+       "a": [
+        [
+         14,
+         64.0,
+         "TP am oberen Rand"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 17,
+      "add": {
+       "a": [
+        [
+         16,
+         56.0,
+         "Bruch nach unten"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 18,
+      "add": {
+       "a": [
+        [
+         17,
+         53.8,
+         "Schluss unter Kanal"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "hook": "Trendkanal: Kaufen unten, Gewinne oben",
+   "segs": [
+    {
+     "say": "Kommen wir zum Kanal. Der Preis bewegt sich hier zwischen zwei parallelen Linien – in unserem Beispiel nach oben.",
+     "step": -1
+    },
+    {
+     "say": "Für einen Kanal brauchst du mindestens zwei Tiefs, die sich verbinden lassen.",
+     "step": 0,
+     "point": "Mindestens *zwei* Tiefs"
+    },
+    {
+     "say": "Die untere Linie verbindet diese Tiefs. Die obere Linie ziehst du parallel dazu durch das Hoch dazwischen.",
+     "step": 1,
+     "point": "Zwei *parallele* Linien"
+    },
+    {
+     "say": "Solange der Kanal hält, ist der untere Rand die interessante Zone für Kauf-Ideen. Dort kauft man mit dem Trend und hat einen klaren Punkt für den Stop.",
+     "step": 2,
+     "point": "Unten: *Kaufzone* mit dem Trend"
+    },
+    {
+     "say": "Der obere Rand ist dagegen eine gute Stelle für Teilgewinne. Dort gerät der Preis oft ins Stocken.",
+     "step": 3,
+     "point": "Oben: *Teilgewinne* sichern"
+    },
+    {
+     "say": "Irgendwann endet jeder Kanal. Hier fällt eine Kerze deutlich unter die untere Linie.",
+     "step": 4,
+     "point": "Bruch der *unteren Linie*"
+    },
+    {
+     "say": "Schließt der Preis unter dem Kanal, ist die Kauf-Idee vorbei. Dann wartest du besser ab, statt weiter unten nachzukaufen.",
+     "step": 5,
+     "point": "Nach dem Bruch: *abwarten*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Das *Dreieck*",
+   "clip": "cm-dreieck",
+   "clip_data": {
+    "c": [
+     [
+      48,
+      50.5,
+      47.6,
+      50.2
+     ],
+     [
+      50.2,
+      55.2,
+      49.9,
+      54.8
+     ],
+     [
+      54.8,
+      60.0,
+      54.4,
+      59.2
+     ],
+     [
+      59.2,
+      59.6,
+      55.6,
+      56.0
+     ],
+     [
+      56.0,
+      56.4,
+      51.5,
+      52.2
+     ],
+     [
+      52.2,
+      57.0,
+      51.9,
+      56.6
+     ],
+     [
+      56.6,
+      60.0,
+      56.2,
+      59.0
+     ],
+     [
+      59.0,
+      59.4,
+      55.8,
+      56.3
+     ],
+     [
+      56.3,
+      56.8,
+      54.3,
+      55.0
+     ],
+     [
+      55.0,
+      58.6,
+      54.8,
+      58.2
+     ],
+     [
+      58.2,
+      60.0,
+      57.6,
+      58.6
+     ],
+     [
+      58.6,
+      58.9,
+      57.2,
+      57.4
+     ],
+     [
+      57.4,
+      58.2,
+      57.1,
+      58.0
+     ],
+     [
+      58.0,
+      60.0,
+      57.8,
+      59.5
+     ],
+     [
+      59.5,
+      59.8,
+      58.5,
+      59.2
+     ],
+     [
+      59.2,
+      62.3,
+      59.0,
+      62.0
+     ],
+     [
+      62.0,
+      62.4,
+      60.3,
+      61.0
+     ],
+     [
+      61.0,
+      64.8,
+      60.8,
+      64.4
+     ]
+    ],
+    "steps": [
+     {
+      "to": 11,
+      "add": {
+       "l": [
+        [
+         60.0,
+         "",
+         "gold"
+        ]
+       ],
+       "a": [
+        [
+         6,
+         60.4,
+         "gleiche Hochs"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "tl": [
+        [
+         4,
+         51.5,
+         15,
+         59.2,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         8,
+         53.9,
+         "höhere Tiefs"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 15,
+      "add": {
+       "a": [
+        [
+         12,
+         60.6,
+         "wird enger"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 16,
+      "add": {
+       "a": [
+        [
+         15,
+         62.7,
+         "Ausbruch"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 17,
+      "add": {
+       "a": [
+        [
+         16,
+         59.9,
+         "Retest"
+        ]
+       ],
+       "l": [
+        [
+         56.8,
+         "Stop",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 18,
+      "add": {
+       "a": [
+        [
+         17,
+         65.2,
+         "TP"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "hook": "Aufsteigendes Dreieck: Wenn der Druck steigt",
+   "segs": [
+    {
+     "say": "Das dritte Muster ist das Dreieck. Wir schauen uns das aufsteigende Dreieck an, weil es bei Gold häufig vorkommt.",
+     "step": -1
+    },
+    {
+     "say": "Oben läuft der Preis immer wieder an die gleiche Marke und prallt ab. Das ist ein waagerechter Widerstand mit gleichen Hochs.",
+     "step": 0,
+     "point": "Oben: *gleiche Hochs*"
+    },
+    {
+     "say": "Gleichzeitig werden die Tiefs immer höher. Die Käufer steigen jedes Mal früher ein.",
+     "step": 1,
+     "point": "Unten: *höhere Tiefs*"
+    },
+    {
+     "say": "Dadurch wird die Spanne immer enger. Über den gleichen Hochs sammeln sich Stop-Orders – der Druck baut sich auf.",
+     "step": 2,
+     "point": "Die Spanne wird *enger*"
+    },
+    {
+     "say": "Schließt eine Kerze über dem Widerstand, ist das Dreieck nach oben aufgelöst.",
+     "step": 3,
+     "point": "Schluss *über* dem Widerstand"
+    },
+    {
+     "say": "Oft kommt der Preis danach noch einmal zurück an die alte Marke. Aus dem Widerstand wird dann eine Unterstützung. Dieser Retest ist ein ruhigerer Einstieg – mit dem Stop unter dem letzten höheren Tief.",
+     "step": 4,
+     "point": "Einstieg im *Retest*"
+    },
+    {
+     "say": "Ein Ausbruch kann aber auch scheitern. Fällt der Preis zurück ins Dreieck, war es womöglich nur ein Liquidity Sweep über den Hochs.",
+     "step": 5,
+     "point": "Achtung: *Fehlausbruch* möglich"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "Das *Doppeltop*",
+   "clip": "cm-doppeltop",
+   "clip_data": {
+    "c": [
+     [
+      48,
+      50.6,
+      47.7,
+      50.2
+     ],
+     [
+      50.2,
+      54.2,
+      49.9,
+      53.8
+     ],
+     [
+      53.8,
+      57.6,
+      53.4,
+      57.2
+     ],
+     [
+      57.2,
+      60.4,
+      56.8,
+      60.0
+     ],
+     [
+      60.0,
+      62.5,
+      59.6,
+      61.4
+     ],
+     [
+      61.4,
+      61.8,
+      58.4,
+      58.8
+     ],
+     [
+      58.8,
+      59.2,
+      56.0,
+      56.5
+     ],
+     [
+      56.5,
+      59.4,
+      56.2,
+      59.0
+     ],
+     [
+      59.0,
+      61.6,
+      58.7,
+      61.2
+     ],
+     [
+      61.2,
+      62.5,
+      60.2,
+      60.6
+     ],
+     [
+      60.6,
+      60.9,
+      58.0,
+      58.3
+     ],
+     [
+      58.3,
+      58.7,
+      56.1,
+      56.6
+     ],
+     [
+      56.6,
+      57.4,
+      54.6,
+      55.0
+     ],
+     [
+      55.0,
+      56.1,
+      54.7,
+      55.2
+     ],
+     [
+      55.2,
+      55.5,
+      52.6,
+      53.0
+     ],
+     [
+      53.0,
+      53.4,
+      50.8,
+      51.2
+     ],
+     [
+      51.2,
+      52.0,
+      49.2,
+      49.6
+     ],
+     [
+      49.6,
+      50.2,
+      48.6,
+      49.0
+     ]
+    ],
+    "steps": [
+     {
+      "to": 5,
+      "add": {
+       "a": [
+        [
+         4,
+         62.9,
+         "Hoch 1"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         9,
+         62.9,
+         "Hoch 2"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 11,
+      "add": {
+       "l": [
+        [
+         56.0,
+         "Nackenlinie",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {
+       "a": [
+        [
+         12,
+         54.2,
+         "Bruch"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         56.5,
+         "Retest"
+        ]
+       ],
+       "l": [
+        [
+         63.0,
+         "Stop",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 18,
+      "add": {
+       "l": [
+        [
+         49.5,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         16,
+         48.8,
+         "TP = Musterhöhe"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "hook": "Doppeltop: So erkennst du, wann der Trend ermüdet",
+   "segs": [
+    {
+     "say": "Zum Schluss das Doppeltop. Anders als Flagge und Kanal ist es ein Umkehrmuster – der Aufwärtstrend verliert an Kraft.",
+     "step": -1
+    },
+    {
+     "say": "Der Preis steigt und bildet ein erstes Hoch.",
+     "step": 0,
+     "point": "Erstes *Hoch*"
+    },
+    {
+     "say": "Nach einem Rücklauf versucht er es noch einmal – und scheitert auf derselben Höhe. Die Käufer schaffen kein höheres Hoch mehr.",
+     "step": 1,
+     "point": "Zweites Hoch *auf gleicher Höhe*"
+    },
+    {
+     "say": "Das Tief zwischen den beiden Hochs ist die Nackenlinie. Sie ist die wichtigste Linie des Musters.",
+     "step": 2,
+     "point": "Die *Nackenlinie*"
+    },
+    {
+     "say": "Erst wenn eine Kerze unter der Nackenlinie schließt, ist das Doppeltop bestätigt. Vorher ist es nur eine Vermutung.",
+     "step": 3,
+     "point": "Bestätigung: Schluss *darunter*"
+    },
+    {
+     "say": "Häufig testet der Preis die Nackenlinie danach noch einmal von unten. Dort kann eine Verkaufs-Idee entstehen, mit dem Stop über dem zweiten Hoch.",
+     "step": 4,
+     "point": "Stop *über* dem zweiten Hoch"
+    },
+    {
+     "say": "Als Ziel messen viele die Höhe des Musters – vom Hoch bis zur Nackenlinie – und tragen sie nach unten ab. In diesem Beispiel wurde das Ziel erreicht. Das klappt aber längst nicht immer.",
+     "step": 5,
+     "point": "Ziel: *Höhe* des Musters"
+    }
+   ]
+  },
+  {
+   "kind": "remember",
+   "title": "Merke *dir*",
+   "cards": [
+    [
+     "Schluss",
+     "Erst den *Schluss* abwarten"
+    ],
+    [
+     "Stop",
+     "Immer *hinter* das Muster"
+    ]
+   ],
+   "segs": [
+    {
+     "say": "Merke dir also zwei Dinge:",
+     "card": -1
+    },
+    {
+     "say": "Ein Muster ist erst fertig, wenn eine Kerze über oder unter der entscheidenden Linie schließt.",
+     "card": 0
+    },
+    {
+     "say": "Und dein Stop gehört immer dorthin, wo das Muster eindeutig gescheitert wäre.",
+     "card": 1
+    }
+   ]
+  },
+  {
+   "kind": "summary",
+   "title": "Die *Zusammenfassung*",
+   "hook": "Chartmuster bei Gold – das Wichtigste",
+   "segs": [
+    {
+     "say": "Fassen wir zusammen.",
+     "bullet": null
+    },
+    {
+     "say": "Die Flagge ist eine Pause im Trend. Einstieg nach dem Schluss über der Flagge.",
+     "bullet": "Flagge: Pause im Trend"
+    },
+    {
+     "say": "Im Kanal kaufst du unten und sicherst oben Gewinne – bis er bricht.",
+     "bullet": "Kanal: unten kaufen, oben sichern"
+    },
+    {
+     "say": "Beim Dreieck baut sich Druck auf. Der Retest nach dem Ausbruch ist oft der ruhigere Einstieg.",
+     "bullet": "Dreieck: Ausbruch und Retest"
+    },
+    {
+     "say": "Das Doppeltop zeigt einen müden Trend. Entscheidend ist der Schluss unter der Nackenlinie.",
+     "bullet": "Doppeltop: Nackenlinie zählt"
+    },
+    {
+     "say": "Und bei jedem Muster gilt: erst die Bestätigung, dann der Einstieg – mit festem Stop.",
+     "bullet": "Immer Bestätigung und Stop"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "Wealth Club",
+   "segs": [
+    {
+     "say": "Wenn du sehen willst, wie wir solche Muster jeden Tag im Gold-Chart einordnen: Komm in unsere kostenlose Gold-Gruppe auf Telegram – der Link ist in der Beschreibung. Dort gibt es das tägliche Gold-Briefing, unser Bootcamp mit fünfundfünfzig Lektionen und Trade-Ideen. Bis zum nächsten Video!"
+    }
+   ]
+  }
+ ]
+}

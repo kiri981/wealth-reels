@@ -1,0 +1,1094 @@
+{
+ "id": "ac09_en",
+ "title": "Chart Patterns in *Gold*",
+ "yt_title": "Chart Patterns in Gold – How to Trade Flags, Channels, Triangles & Double Tops | XAUUSD Explained",
+ "thumb": [
+  "CHART PATTERNS IN GOLD",
+  "Flag · Channel · Triangle · Double Top"
+ ],
+ "thumb_clip": "cm-flagge",
+ "tags": [
+  "Gold Trading",
+  "XAUUSD",
+  "Chart Patterns",
+  "Bull Flag",
+  "Trend Channel",
+  "Triangle Pattern",
+  "Double Top",
+  "Chart Analysis",
+  "Price Action",
+  "Learn Trading"
+ ],
+ "chapters": [
+  {
+   "kind": "intro",
+   "title": "Chart Patterns in Gold",
+   "segs": [
+    {
+     "say": "Some shapes show up in the gold chart again and again: flags, channels, triangles and double tops. They show you how buyers and sellers are fighting right now – and where a move is likely to continue or to turn."
+    },
+    {
+     "say": "In this video you'll learn the four most important patterns: how to spot them, where a possible entry is and where your stop belongs.",
+     "agenda": [
+      "Flag: a pause in the trend",
+      "Channel: two lines",
+      "Triangle: pressure builds",
+      "Double top: a tired trend"
+     ]
+    },
+    {
+     "say": "One important note first: this is educational content, not investment advice. No pattern works every time, and trading involves risk of loss. Practise new strategies on a demo account first.",
+     "disclaimer": true
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "The *Flag*",
+   "clip": "cm-flagge",
+   "clip_data": {
+    "c": [
+     [
+      40,
+      41.5,
+      39.6,
+      41.2
+     ],
+     [
+      41.2,
+      45,
+      40.9,
+      44.6
+     ],
+     [
+      44.6,
+      49,
+      44.2,
+      48.5
+     ],
+     [
+      48.5,
+      53.6,
+      48.1,
+      53.2
+     ],
+     [
+      53.2,
+      58.2,
+      52.8,
+      57.8
+     ],
+     [
+      57.8,
+      62.6,
+      57.4,
+      61.8
+     ],
+     [
+      61.8,
+      62.2,
+      59.4,
+      59.9
+     ],
+     [
+      59.9,
+      61.2,
+      59.0,
+      60.6
+     ],
+     [
+      60.6,
+      60.9,
+      58.2,
+      58.6
+     ],
+     [
+      58.6,
+      60.2,
+      58.0,
+      59.6
+     ],
+     [
+      59.6,
+      59.8,
+      57.2,
+      57.6
+     ],
+     [
+      57.6,
+      59.0,
+      56.6,
+      58.5
+     ],
+     [
+      58.5,
+      62.4,
+      58.2,
+      62.0
+     ],
+     [
+      62.0,
+      65.5,
+      61.7,
+      65.1
+     ],
+     [
+      65.1,
+      68.8,
+      64.8,
+      68.4
+     ],
+     [
+      68.4,
+      72.0,
+      68.0,
+      71.6
+     ]
+    ],
+    "steps": [
+     {
+      "to": 6,
+      "add": {
+       "a": [
+        [
+         3,
+         47.0,
+         "Flagpole"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "tl": [
+        [
+         5,
+         62.6,
+         12,
+         58.63,
+         "",
+         "red"
+        ],
+        [
+         6,
+         59.4,
+         12,
+         56.04,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         8,
+         62.3,
+         "Flag"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {
+       "a": [
+        [
+         12,
+         62.6,
+         "Breakout"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {
+       "l": [
+        [
+         56.0,
+         "Stop",
+         "red"
+        ]
+       ],
+       "a": [
+        [
+         13,
+         61.0,
+         "Entry"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 16,
+      "add": {
+       "a": [
+        [
+         15,
+         72.4,
+         "TP"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "hook": "Bull flag: the pause before the next push",
+   "segs": [
+    {
+     "say": "Let's start with the flag. It's a continuation pattern – the trend is only taking a short break.",
+     "step": -1
+    },
+    {
+     "say": "First comes a strong, almost straight rally. That's the flagpole.",
+     "step": 0,
+     "point": "Strong impulse: the *flagpole*"
+    },
+    {
+     "say": "After that, price drifts sideways in a small, slightly falling channel. That's the flag. Buyers are taking profits, but sellers can't really turn the rally around.",
+     "step": 1,
+     "point": "Small pullback: the *flag*"
+    },
+    {
+     "say": "It only gets interesting when a candle closes above the upper line of the flag. A wick above it isn't enough.",
+     "step": 2,
+     "point": "*Close* above the flag"
+    },
+    {
+     "say": "A possible entry comes after that close. You place the stop below the low of the flag – that's where the pattern would clearly have failed.",
+     "step": 3,
+     "point": "Stop *below* the flag"
+    },
+    {
+     "say": "As a rough guide for the target, many traders use the length of the flagpole. In practice, you'll often lock in partial profit before that.",
+     "step": 4,
+     "point": "Target: roughly the *pole length*",
+     "arrow": [
+      12,
+      62.0,
+      15,
+      71.0
+     ]
+    },
+    {
+     "say": "And remember: a flag against the higher-timeframe trend is much weaker than a flag with the trend.",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "The *Channel*",
+   "clip": "cm-kanal",
+   "clip_data": {
+    "c": [
+     [
+      46.5,
+      47.2,
+      45.6,
+      45.9
+     ],
+     [
+      45.9,
+      46.6,
+      44.9,
+      46.3
+     ],
+     [
+      46.3,
+      50.2,
+      46.0,
+      49.8
+     ],
+     [
+      49.8,
+      53.2,
+      49.4,
+      52.8
+     ],
+     [
+      52.8,
+      54.6,
+      52.0,
+      52.6
+     ],
+     [
+      52.6,
+      53.0,
+      50.2,
+      50.6
+     ],
+     [
+      50.6,
+      51.4,
+      49.4,
+      51.0
+     ],
+     [
+      51.0,
+      55.0,
+      50.7,
+      54.6
+     ],
+     [
+      54.6,
+      57.8,
+      54.3,
+      57.4
+     ],
+     [
+      57.4,
+      59.1,
+      56.6,
+      56.9
+     ],
+     [
+      56.9,
+      57.3,
+      54.6,
+      55.0
+     ],
+     [
+      55.0,
+      55.9,
+      53.9,
+      55.5
+     ],
+     [
+      55.5,
+      59.6,
+      55.2,
+      59.2
+     ],
+     [
+      59.2,
+      62.7,
+      58.9,
+      62.5
+     ],
+     [
+      62.5,
+      63.6,
+      61.4,
+      61.7
+     ],
+     [
+      61.7,
+      62.0,
+      59.6,
+      60.0
+     ],
+     [
+      60.0,
+      60.4,
+      56.4,
+      56.8
+     ],
+     [
+      56.8,
+      57.3,
+      54.2,
+      54.6
+     ]
+    ],
+    "steps": [
+     {
+      "to": 7,
+      "add": {
+       "a": [
+        [
+         1,
+         44.6,
+         "Low 1"
+        ],
+        [
+         6,
+         49.0,
+         "Low 2"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 7,
+      "add": {
+       "tl": [
+        [
+         1,
+         44.9,
+         17,
+         59.3,
+         "",
+         "green"
+        ],
+        [
+         4,
+         54.6,
+         16,
+         65.4,
+         "",
+         "red"
+        ]
+       ],
+       "a": [
+        [
+         4,
+         55.0,
+         "Channel top"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 12,
+      "add": {
+       "a": [
+        [
+         11,
+         53.5,
+         "Buy zone"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 15,
+      "add": {
+       "a": [
+        [
+         14,
+         64.0,
+         "TP at upper edge"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 17,
+      "add": {
+       "a": [
+        [
+         16,
+         56.0,
+         "Break down"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 18,
+      "add": {
+       "a": [
+        [
+         17,
+         53.8,
+         "Close below channel"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "hook": "Trend channel: buy low, take profit high",
+   "segs": [
+    {
+     "say": "Next up is the channel. Here, price moves between two parallel lines – in our example, upwards.",
+     "step": -1
+    },
+    {
+     "say": "For a channel you need at least two lows that you can connect.",
+     "step": 0,
+     "point": "At least *two* lows"
+    },
+    {
+     "say": "The lower line connects these lows. You draw the upper line parallel to it, through the high in between.",
+     "step": 1,
+     "point": "Two *parallel* lines"
+    },
+    {
+     "say": "As long as the channel holds, the lower edge is the interesting zone for buy ideas. There you're buying with the trend and you have a clear point for your stop.",
+     "step": 2,
+     "point": "Lower edge: *buy zone* with the trend"
+    },
+    {
+     "say": "The upper edge, on the other hand, is a good place for partial profits. Price often stalls there.",
+     "step": 3,
+     "point": "Upper edge: take *partial profit*"
+    },
+    {
+     "say": "Every channel ends at some point. Here, a candle falls clearly below the lower line.",
+     "step": 4,
+     "point": "Break of the *lower line*"
+    },
+    {
+     "say": "If price closes below the channel, the buy idea is over. Then it's better to wait instead of buying more lower down.",
+     "step": 5,
+     "point": "After the break: *wait*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "The *Triangle*",
+   "clip": "cm-dreieck",
+   "clip_data": {
+    "c": [
+     [
+      48,
+      50.5,
+      47.6,
+      50.2
+     ],
+     [
+      50.2,
+      55.2,
+      49.9,
+      54.8
+     ],
+     [
+      54.8,
+      60.0,
+      54.4,
+      59.2
+     ],
+     [
+      59.2,
+      59.6,
+      55.6,
+      56.0
+     ],
+     [
+      56.0,
+      56.4,
+      51.5,
+      52.2
+     ],
+     [
+      52.2,
+      57.0,
+      51.9,
+      56.6
+     ],
+     [
+      56.6,
+      60.0,
+      56.2,
+      59.0
+     ],
+     [
+      59.0,
+      59.4,
+      55.8,
+      56.3
+     ],
+     [
+      56.3,
+      56.8,
+      54.3,
+      55.0
+     ],
+     [
+      55.0,
+      58.6,
+      54.8,
+      58.2
+     ],
+     [
+      58.2,
+      60.0,
+      57.6,
+      58.6
+     ],
+     [
+      58.6,
+      58.9,
+      57.2,
+      57.4
+     ],
+     [
+      57.4,
+      58.2,
+      57.1,
+      58.0
+     ],
+     [
+      58.0,
+      60.0,
+      57.8,
+      59.5
+     ],
+     [
+      59.5,
+      59.8,
+      58.5,
+      59.2
+     ],
+     [
+      59.2,
+      62.3,
+      59.0,
+      62.0
+     ],
+     [
+      62.0,
+      62.4,
+      60.3,
+      61.0
+     ],
+     [
+      61.0,
+      64.8,
+      60.8,
+      64.4
+     ]
+    ],
+    "steps": [
+     {
+      "to": 11,
+      "add": {
+       "l": [
+        [
+         60.0,
+         "",
+         "gold"
+        ]
+       ],
+       "a": [
+        [
+         6,
+         60.4,
+         "Equal highs"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "tl": [
+        [
+         4,
+         51.5,
+         15,
+         59.2,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         8,
+         53.9,
+         "Higher lows"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 15,
+      "add": {
+       "a": [
+        [
+         12,
+         60.6,
+         "Tightening"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 16,
+      "add": {
+       "a": [
+        [
+         15,
+         62.7,
+         "Breakout"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 17,
+      "add": {
+       "a": [
+        [
+         16,
+         59.9,
+         "Retest"
+        ]
+       ],
+       "l": [
+        [
+         56.8,
+         "Stop",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 18,
+      "add": {
+       "a": [
+        [
+         17,
+         65.2,
+         "TP"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "hook": "Ascending triangle: when the pressure builds",
+   "segs": [
+    {
+     "say": "The third pattern is the triangle. We'll look at the ascending triangle, because it shows up often in gold.",
+     "step": -1
+    },
+    {
+     "say": "At the top, price keeps running into the same level and bouncing off. That's horizontal resistance with equal highs.",
+     "step": 0,
+     "point": "Top: *equal highs*"
+    },
+    {
+     "say": "At the same time, the lows keep getting higher. Buyers step in earlier each time.",
+     "step": 1,
+     "point": "Bottom: *higher lows*"
+    },
+    {
+     "say": "So the range gets tighter and tighter. Stop orders build up above the equal highs – the pressure is building.",
+     "step": 2,
+     "point": "The range gets *tighter*"
+    },
+    {
+     "say": "When a candle closes above resistance, the triangle has broken to the upside.",
+     "step": 3,
+     "point": "Close *above* resistance"
+    },
+    {
+     "say": "Price often comes back to the old level once more. Resistance then turns into support. This retest is a calmer entry – with the stop below the last higher low.",
+     "step": 4,
+     "point": "Entry on the *retest*"
+    },
+    {
+     "say": "But a breakout can also fail. If price falls back into the triangle, it may just have been a liquidity sweep above the highs.",
+     "step": 5,
+     "point": "Watch out: *false breakout*"
+    }
+   ]
+  },
+  {
+   "kind": "chart",
+   "title": "The *Double Top*",
+   "clip": "cm-doppeltop",
+   "clip_data": {
+    "c": [
+     [
+      48,
+      50.6,
+      47.7,
+      50.2
+     ],
+     [
+      50.2,
+      54.2,
+      49.9,
+      53.8
+     ],
+     [
+      53.8,
+      57.6,
+      53.4,
+      57.2
+     ],
+     [
+      57.2,
+      60.4,
+      56.8,
+      60.0
+     ],
+     [
+      60.0,
+      62.5,
+      59.6,
+      61.4
+     ],
+     [
+      61.4,
+      61.8,
+      58.4,
+      58.8
+     ],
+     [
+      58.8,
+      59.2,
+      56.0,
+      56.5
+     ],
+     [
+      56.5,
+      59.4,
+      56.2,
+      59.0
+     ],
+     [
+      59.0,
+      61.6,
+      58.7,
+      61.2
+     ],
+     [
+      61.2,
+      62.5,
+      60.2,
+      60.6
+     ],
+     [
+      60.6,
+      60.9,
+      58.0,
+      58.3
+     ],
+     [
+      58.3,
+      58.7,
+      56.1,
+      56.6
+     ],
+     [
+      56.6,
+      57.4,
+      54.6,
+      55.0
+     ],
+     [
+      55.0,
+      56.1,
+      54.7,
+      55.2
+     ],
+     [
+      55.2,
+      55.5,
+      52.6,
+      53.0
+     ],
+     [
+      53.0,
+      53.4,
+      50.8,
+      51.2
+     ],
+     [
+      51.2,
+      52.0,
+      49.2,
+      49.6
+     ],
+     [
+      49.6,
+      50.2,
+      48.6,
+      49.0
+     ]
+    ],
+    "steps": [
+     {
+      "to": 5,
+      "add": {
+       "a": [
+        [
+         4,
+         62.9,
+         "High 1"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 10,
+      "add": {
+       "a": [
+        [
+         9,
+         62.9,
+         "High 2"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 11,
+      "add": {
+       "l": [
+        [
+         56.0,
+         "Neckline",
+         "gold"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 13,
+      "add": {
+       "a": [
+        [
+         12,
+         54.2,
+         "Break"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 14,
+      "add": {
+       "a": [
+        [
+         13,
+         56.5,
+         "Retest"
+        ]
+       ],
+       "l": [
+        [
+         63.0,
+         "Stop",
+         "red"
+        ]
+       ]
+      }
+     },
+     {
+      "to": 18,
+      "add": {
+       "l": [
+        [
+         49.5,
+         "",
+         "green"
+        ]
+       ],
+       "a": [
+        [
+         16,
+         48.8,
+         "TP = pattern height"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   "hook": "Double top: how to tell when the trend is getting tired",
+   "segs": [
+    {
+     "say": "Finally, the double top. Unlike the flag and the channel, it's a reversal pattern – the uptrend is losing strength.",
+     "step": -1
+    },
+    {
+     "say": "Price rises and forms a first high.",
+     "step": 0,
+     "point": "First *high*"
+    },
+    {
+     "say": "After a pullback it tries again – and fails at the same level. Buyers can't make a higher high any more.",
+     "step": 1,
+     "point": "Second high *at the same level*"
+    },
+    {
+     "say": "The low between the two highs is the neckline. It's the most important line of the pattern.",
+     "step": 2,
+     "point": "The *neckline*"
+    },
+    {
+     "say": "Only when a candle closes below the neckline is the double top confirmed. Before that, it's just a guess.",
+     "step": 3,
+     "point": "Confirmation: close *below*"
+    },
+    {
+     "say": "Price often retests the neckline from below afterwards. A sell idea can form there, with the stop above the second high.",
+     "step": 4,
+     "point": "Stop *above* the second high"
+    },
+    {
+     "say": "For the target, many traders measure the height of the pattern – from the high to the neckline – and project it downwards. In this example the target was reached. But that's far from always the case.",
+     "step": 5,
+     "point": "Target: *height* of the pattern"
+    }
+   ]
+  },
+  {
+   "kind": "remember",
+   "title": "*Remember*",
+   "cards": [
+    [
+     "Close",
+     "Wait for the *close*"
+    ],
+    [
+     "Stop",
+     "Always *beyond* the pattern"
+    ]
+   ],
+   "segs": [
+    {
+     "say": "So remember two things:",
+     "card": -1
+    },
+    {
+     "say": "A pattern is only complete when a candle closes above or below the key line.",
+     "card": 0
+    },
+    {
+     "say": "And your stop always belongs where the pattern would clearly have failed.",
+     "card": 1
+    }
+   ]
+  },
+  {
+   "kind": "summary",
+   "title": "The *Summary*",
+   "hook": "Chart patterns in gold – the key points",
+   "segs": [
+    {
+     "say": "Let's sum up.",
+     "bullet": null
+    },
+    {
+     "say": "The flag is a pause in the trend. Enter after the close above the flag.",
+     "bullet": "Flag: a pause in the trend"
+    },
+    {
+     "say": "In a channel you buy at the bottom and take profit at the top – until it breaks.",
+     "bullet": "Channel: buy low, secure high"
+    },
+    {
+     "say": "With a triangle, pressure builds up. The retest after the breakout is often the calmer entry.",
+     "bullet": "Triangle: breakout and retest"
+    },
+    {
+     "say": "The double top shows a tired trend. What matters is the close below the neckline.",
+     "bullet": "Double top: the neckline counts"
+    },
+    {
+     "say": "And with every pattern: confirmation first, then the entry – with a fixed stop.",
+     "bullet": "Always confirmation and stop"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "Wealth Club",
+   "segs": [
+    {
+     "say": "If you want to see how we read patterns like these in the gold chart every day: join our free gold group on Telegram – the link is in the description. There you'll find the daily gold briefing, our bootcamp with fifty-five lessons, and trade ideas. See you in the next video!"
+    }
+   ]
+  }
+ ],
+ "lang": "en"
+}
