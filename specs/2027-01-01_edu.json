@@ -1,0 +1,34 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "LERN-REEL",
+  "title": "Fibonacci: wo Rücksetzer *enden*",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.2, "text": "Zu früh gekauft – schon wieder?", "accent": "Diese eine Zone ist besser.", "icon": "alert",
+   "say": "Zu früh gekauft und gleich im Minus? Diese eine Zone zeigt dir den besseren Einstieg."},
+  {"type": "words", "dur": 3.8, "kicker": "FIBONACCI", "text": "Misst, wie weit ein Rücksetzer in den letzten Impuls zurückläuft.",
+   "say": "Fibonacci misst, wie weit ein Rücksetzer in den letzten Impuls zurückläuft."},
+  {"type": "candles", "dur": 5.6, "pattern": "fib", "step": "SCHRITT 01", "title": "Vom Tief zum Hoch des *Impulses* ziehen",
+   "caption": "Im Aufwärtstrend immer vom Tief zum Hoch.",
+   "say": "Schritt eins: Zieh das Werkzeug vom Tief bis zum Hoch des Impulses."},
+  {"type": "candles", "dur": 5.6, "pattern": "fib", "seed": 11, "step": "SCHRITT 02", "title": "Die Zone *50 – 61,8 %* beobachten",
+   "caption": "Hier enden Rücksetzer oft – aber nicht immer.",
+   "say": "Schritt zwei: Beobachte die Zone zwischen fünfzig und einundsechzig Komma acht Prozent."},
+  {"type": "words", "dur": 3.8, "kicker": "SCHRITT 03", "text": "Einstieg erst, wenn eine Kerze dort dreht. Stop unter die Zone.",
+   "say": "Schritt drei: Steig erst ein, wenn eine Kerze dort dreht. Der Stop kommt unter die Zone."},
+  {"type": "words", "dur": 3.8, "kicker": "TYPISCHER FEHLER", "text": "Fibonacci ohne klaren Impuls ziehen. Dann ist jede Linie Zufall.",
+   "say": "Typischer Fehler: Fibonacci ohne klaren Impuls ziehen. Dann ist jede Linie Zufall."},
+  {"type": "notify", "dur": 3.6, "title": "Keine Zeit, den Markt *selbst* zu analysieren?",
+   "items": [{"text": "Neue Gold-Idee: XAUUSD BUY", "color": "green"},
+             {"text": "Update: Reaktion bei 61,8 %", "color": "gold"},
+             {"text": "Heute kein Setup – wir warten", "color": "gold"}],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"},
+  {"type": "cta", "dur": 3.2, "title": "Impuls messen. Zone abwarten.", "button": "Kommentiere GOLD",
+   "say": "Wie ich Fibonacci einzeichne, zeige ich live in meiner kostenlosen Gruppe. Kommentiere GOLD."}
+ ]
+}

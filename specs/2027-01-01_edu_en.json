@@ -1,0 +1,135 @@
+{
+ "lang": "en",
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {
+  "kicker": "LEARN",
+  "title": "Fibonacci: where pullbacks *end*",
+  "chart": "up"
+ },
+ "music": "drive",
+ "scenes": [
+  {
+   "type": "logo",
+   "dur": 1.4
+  },
+  {
+   "type": "hook",
+   "dur": 3.2,
+   "text": "Bought too early – again?",
+   "accent": "This one zone is better.",
+   "icon": "alert",
+   "say": "Bought too early and instantly in the red? This one zone shows you a better entry."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "FIBONACCI",
+   "text": "Measures how far a pullback retraces into the last impulse.",
+   "say": "Fibonacci measures how far a pullback retraces into the last impulse."
+  },
+  {
+   "type": "candles",
+   "dur": 5.6,
+   "pattern": "fib",
+   "step": "STEP 01",
+   "title": "Draw from the low to the high of the *impulse*",
+   "caption": "In an uptrend, always from low to high.",
+   "say": "Step one: Drag the tool from the low to the high of the impulse.",
+   "footer": "Illustrative example",
+   "levels": [
+    {
+     "price": 106.28559972285775,
+     "text": "38.2 %",
+     "color": "white"
+    },
+    {
+     "price": 105.08543666897876,
+     "text": "50 %",
+     "color": "white"
+    },
+    {
+     "price": 103.88527361509978,
+     "text": "61.8 %",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "candles",
+   "dur": 5.6,
+   "pattern": "fib",
+   "seed": 11,
+   "step": "STEP 02",
+   "title": "Watch the *50 – 61.8 %* zone",
+   "caption": "Pullbacks often end here – but not always.",
+   "say": "Step two: Watch the zone between fifty and sixty-one point eight percent.",
+   "footer": "Illustrative example",
+   "levels": [
+    {
+     "price": 106.46988235164989,
+     "text": "38.2 %",
+     "color": "white"
+    },
+    {
+     "price": 105.23453264696593,
+     "text": "50 %",
+     "color": "white"
+    },
+    {
+     "price": 103.99918294228196,
+     "text": "61.8 %",
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "STEP 03",
+   "text": "Enter only when a candle turns there. Stop below the zone.",
+   "say": "Step three: Only enter when a candle turns there. Your stop goes below the zone."
+  },
+  {
+   "type": "words",
+   "dur": 3.8,
+   "kicker": "COMMON MISTAKE",
+   "text": "Drawing Fibonacci without a clear impulse. Then every line is random.",
+   "say": "Common mistake: drawing Fibonacci without a clear impulse. Then every line is random."
+  },
+  {
+   "type": "notify",
+   "dur": 3.6,
+   "title": "No time to analyze the market *yourself*?",
+   "items": [
+    {
+     "text": "New gold idea: XAUUSD BUY",
+     "color": "green",
+     "time": "now"
+    },
+    {
+     "text": "Update: reaction at 61.8 %",
+     "color": "gold",
+     "time": "now"
+    },
+    {
+     "text": "No setup today – we wait",
+     "color": "gold",
+     "time": "now"
+    }
+   ],
+   "say": "No time to analyze the market yourself?"
+  },
+  {
+   "type": "cta",
+   "dur": 3.2,
+   "title": "Measure the impulse. Wait for the zone.",
+   "button": "Comment GOLD",
+   "say": "I show how I draw Fibonacci live in my free group. Comment GOLD.",
+   "sub": "Gold ideas live on Telegram",
+   "disclaimer": "Not financial advice. Trading involves risk of loss."
+  }
+ ],
+ "footer": "Not financial advice · Trading involves risk of loss",
+ "reaction": "REACTION"
+}
