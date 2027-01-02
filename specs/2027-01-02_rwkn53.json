@@ -1,0 +1,26 @@
+{
+ "voice": false,
+ "cover": {"kicker": "WOCHEN-REPLAY", "title": "KW 53: *+6 R*", "chart": "up"},
+ "music": "drive",
+ "scenes": [
+  {"type": "hook", "dur": 3.5, "text": "Alle Signale dieser Woche –", "accent": "auch die Verluste.", "icon": "check"},
+  {"type": "cards", "dur": 4.5, "title": "Montag 28.12.", "items": [
+   {"left": "BTCUSD SELL", "right": "-673 $ · -1 R"},
+   {"left": "NAS100 BUY", "right": "-88 Pkt · -1 R"},
+   {"left": "US500 BUY", "right": "noch offen"}]},
+  {"type": "cards", "dur": 4.0, "title": "Dienstag 29.12.", "items": [
+   {"left": "US500 SELL", "right": "+20,8 Pkt · +2 R", "hot": true},
+   {"left": "NAS100 SELL", "right": "+61,3 Pkt · +1 R", "hot": true}]},
+  {"type": "cards", "dur": 4.5, "title": "Mittwoch 30.12.", "items": [
+   {"left": "BTCUSD BUY", "right": "-730 $ · -1 R"},
+   {"left": "US500 SELL", "right": "+22,8 Pkt · +2 R", "hot": true},
+   {"left": "NAS100 SELL", "right": "+61,5 Pkt · +1 R", "hot": true}]},
+  {"type": "cards", "dur": 4.5, "title": "Donnerstag 31.12.", "items": [
+   {"left": "BTCUSD BUY", "right": "+1.763 $ · +2 R", "hot": true},
+   {"left": "NAS100 SELL", "right": "+112,5 Pkt · +1 R", "hot": true},
+   {"left": "US500 SELL", "right": "noch offen"}]},
+  {"type": "counter", "dur": 4.0, "label": "Woche gesamt", "from": 0, "to": 6, "decimals": 1, "prefix": "+", "suffix": " R", "color": "green", "sub": "6 Gewinner · 3 Verlierer · 0 BE"},
+  {"type": "words", "dur": 6.0, "kicker": "Ehrlich gesagt", "text": "Nicht jede Woche ist grün. Risiko pro Trade fix – darum zählt die Summe, nicht der einzelne Trade."},
+  {"type": "cta", "dur": 3.5, "title": "Die Summe zählt.", "button": "Kommentiere VIP"}
+ ]
+}
