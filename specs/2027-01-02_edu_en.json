@@ -1,0 +1,35 @@
+{
+ "lang": "en",
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {"kicker": "FUNDAMENTAL", "title": "The Monday *Gap*", "chart": "down"},
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Stop set – still filled lower?", "accent": "Blame the Monday gap.", "icon": "alert",
+   "say": "You set your stop, and on Monday you still got filled lower? Blame the gap."},
+  {"type": "words", "dur": 4.0, "kicker": "MONDAY GAP", "text": "On Monday, gold doesn't open at Friday's close – it opens higher or lower.",
+   "say": "A gap means gold doesn't open at Friday's close on Monday, but higher or lower."},
+  {"type": "cards", "dur": 4.6, "title": "STEP 01 · Why it happens", "items": [
+    {"left": "Weekend", "right": "market closed"},
+    {"left": "News", "right": "keeps coming (politics, crises)"},
+    {"left": "Monday", "right": "price jumps", "hot": true}],
+   "say": "Step one: The market is closed on the weekend, but the news keeps coming. On Monday, price jumps."},
+  {"type": "cards", "dur": 5.0, "title": "STEP 02 · Example: your stop", "items": [
+    {"left": "Stop", "right": "4,050 $"},
+    {"left": "Open", "right": "4,030 $"},
+    {"left": "Filled", "right": "approx. 4,030 $", "hot": true}],
+   "say": "Step two, example: stop at four thousand fifty, open at four thousand thirty. You get filled lower."},
+  {"type": "words", "dur": 4.2, "kicker": "STEP 03", "text": "Before the weekend, reduce or close your position. On Monday, wait out the first minutes – the spread is wide.",
+   "say": "Step three: Before the weekend, reduce or close your position. On Monday, wait out the first minutes."},
+  {"type": "words", "dur": 4.0, "kicker": "COMMON MISTAKE", "text": "Betting that every gap fills right away. Some stay open for days.",
+   "say": "Common mistake: betting that every gap fills right away. Some stay open for days."},
+  {"type": "notify", "dur": 3.6, "title": "No time to analyze the market *yourself*?", "items": [
+    {"text": "New gold idea: XAUUSD – plan for Monday", "color": "green"},
+    {"text": "Update: position reduced", "color": "gold"},
+    {"text": "Monday morning: wait for the spread", "color": "gold"}],
+   "say": "No time to analyze the market yourself?"},
+  {"type": "cta", "dur": 3.2, "title": "Weekend = gap risk.", "button": "Comment GOLD",
+   "say": "How I plan positions over the weekend, I show in my free group. Comment GOLD."}
+ ]
+}

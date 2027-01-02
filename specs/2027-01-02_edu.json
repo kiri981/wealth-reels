@@ -1,0 +1,34 @@
+{
+ "voice": true,
+ "voice_speed": 1.15,
+ "cover": {"kicker": "FUNDAMENTAL", "title": "Das *Gap* am Montag", "chart": "down"},
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Stop gesetzt – trotzdem tiefer raus?", "accent": "Schuld: das Gap am Montag.", "icon": "alert",
+   "say": "Stop gesetzt und am Montag trotzdem tiefer ausgestoppt? Schuld ist das Gap."},
+  {"type": "words", "dur": 4.0, "kicker": "GAP AM MONTAG", "text": "Gold öffnet am Montag nicht beim Freitagsschluss – sondern höher oder tiefer.",
+   "say": "Ein Gap heißt: Gold öffnet am Montag nicht beim Freitagsschluss, sondern höher oder tiefer."},
+  {"type": "cards", "dur": 4.6, "title": "SCHRITT 01 · Warum es entsteht", "items": [
+    {"left": "Wochenende", "right": "Markt geschlossen"},
+    {"left": "News", "right": "laufen weiter (Politik, Krisen)"},
+    {"left": "Montag", "right": "Preis springt", "hot": true}],
+   "say": "Schritt eins: Am Wochenende ist der Markt zu, aber die News laufen weiter. Montag springt der Preis."},
+  {"type": "cards", "dur": 5.0, "title": "SCHRITT 02 · Beispiel: dein Stop", "items": [
+    {"left": "Stop", "right": "4.050 $"},
+    {"left": "Öffnung", "right": "4.030 $"},
+    {"left": "Ausgeführt", "right": "ca. 4.030 $", "hot": true}],
+   "say": "Schritt zwei, Beispiel: Stop bei viertausendfünfzig, Öffnung bei viertausenddreißig. Du fliegst tiefer raus."},
+  {"type": "words", "dur": 4.2, "kicker": "SCHRITT 03", "text": "Vor dem Wochenende Position verkleinern oder schließen. Montags die ersten Minuten abwarten – der Spread ist breit.",
+   "say": "Schritt drei: Vor dem Wochenende Position verkleinern oder schließen. Montags die ersten Minuten abwarten."},
+  {"type": "words", "dur": 4.0, "kicker": "TYPISCHER FEHLER", "text": "Darauf wetten, dass jedes Gap sofort geschlossen wird. Manche bleiben tagelang offen.",
+   "say": "Typischer Fehler: darauf wetten, dass jedes Gap sofort schließt. Manche bleiben tagelang offen."},
+  {"type": "notify", "dur": 3.6, "title": "Keine Zeit, den Markt *selbst* zu analysieren?", "items": [
+    {"text": "Neue Gold-Idee: XAUUSD – Plan für Montag", "color": "green"},
+    {"text": "Update: Position verkleinert", "color": "gold"},
+    {"text": "Montag früh: erst Spread abwarten", "color": "gold"}],
+   "say": "Keine Zeit, den Markt selbst zu analysieren?"},
+  {"type": "cta", "dur": 3.2, "title": "Wochenende = Gap-Risiko.", "button": "Kommentiere GOLD",
+   "say": "Wie ich Positionen übers Wochenende plane, zeige ich in meiner kostenlosen Gruppe. Kommentiere GOLD."}
+ ]
+}
