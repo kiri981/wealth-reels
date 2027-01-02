@@ -1,0 +1,22 @@
+{
+ "cover": {"kicker": "MARKT", "title": "Gold 2026 in *3 Fakten*", "chart": "down"},
+ "music": "drive",
+ "scenes": [
+  {"type": "logo", "dur": 1.4},
+  {"type": "hook", "dur": 3.0, "text": "Januar: fast 5.600 $.", "accent": "Silvester: 3.574 $.", "icon": "down"},
+  {"type": "counter", "dur": 3.4, "label": "Fakt 1: Gold im Jahr 2026", "from": 0, "to": -17.2, "decimals": 1, "prefix": "", "suffix": " %", "color": "red", "sub": "ca. 4.318 → 3.574 $ · Quelle: aktiencheck"},
+  {"type": "counter", "dur": 3.4, "label": "Fakt 2: Rekord im Januar 2026", "from": 4000, "to": 5600, "decimals": 0, "prefix": "knapp ", "suffix": " $", "color": "gold", "sub": "seitdem ein Drittel tiefer · t-online"},
+  {"type": "counter", "dur": 3.4, "label": "Fakt 3: Notenbanken kauften", "from": 0, "to": 675, "decimals": 0, "prefix": "", "suffix": " t", "color": "green", "sub": "Jan.–Sept. 2026, trotz Kursrutsch · WGC"},
+  {"type": "cards", "dur": 4.0, "title": "Warum Gold fiel", "items": [
+    {"left": "Fed", "right": "2026 zweimal Zinsen erhöht", "hot": true},
+    {"left": "Dollar", "right": "Index 107,5 – rund +9 % im Jahr"},
+    {"left": "Renditen", "right": "hoch – Gold zahlt keinen Zins"}
+  ]},
+  {"type": "notify", "dur": 3.0, "title": "Keine Zeit, den Markt *selbst* zu analysieren?", "items": [
+    {"text": "Jahresschluss als Marke", "time": "3.574 $"},
+    {"text": "Nächster Fed-Entscheid", "time": "27.01."},
+    {"text": "Updates in der Gruppe", "time": "live"}
+  ]},
+  {"type": "cta", "dur": 2.8, "title": "Erst Bilanz ziehen. Dann planen.", "button": "Kommentiere GOLD"}
+ ]
+}
